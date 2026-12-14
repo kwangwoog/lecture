@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 272" role="img" aria-label="인코더-디코더와 트랜스포머 기반 모형">
+<defs><marker id="a09e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6b6b66"/></marker></defs>
+<rect x="30" y="40" width="160" height="70" rx="10" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="2"/><text x="110" y="70" font-size="14" font-weight="700" text-anchor="middle" fill="#1d1d1b">인코더</text><text x="110" y="90" font-size="11" text-anchor="middle" fill="#6b6b66">"나는 학생이다" → 숫자(벡터)</text>
+<line x1="190" y1="75" x2="258" y2="75" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a09e)"/><text x="224" y="66" font-size="11" text-anchor="middle" fill="#6b6b66">벡터</text>
+<rect x="260" y="40" width="160" height="70" rx="10" fill="#ffffff" stroke="#d9822b" stroke-width="2"/><text x="340" y="70" font-size="14" font-weight="700" text-anchor="middle" fill="#1d1d1b">디코더</text><text x="340" y="90" font-size="11" text-anchor="middle" fill="#6b6b66">벡터 → "I am a student"</text>
+<text x="450" y="60" font-size="12" fill="#1d1d1b">번역 같은 seq2seq 과제</text><text x="450" y="80" font-size="11" fill="#6b6b66">예전: RNN 기반 → 2017: 트랜스포머</text><text x="450" y="98" font-size="11" fill="#6b6b66">(어텐션 기반)</text>
+<rect x="30" y="140" width="90" height="28" rx="6" fill="#ffffff" stroke="#2f5d8a" stroke-width="2"/><text x="75" y="159" font-size="13" font-weight="700" text-anchor="middle" fill="#1d1d1b">BERT</text>
+<text x="140" y="159" font-size="12" fill="#1d1d1b">인코더만</text><text x="300" y="159" font-size="12" fill="#6b6b66">분류, 문장 간 관계 파악</text>
+<rect x="30" y="176" width="90" height="28" rx="6" fill="#ffffff" stroke="#6aa84f" stroke-width="2"/><text x="75" y="195" font-size="13" font-weight="700" text-anchor="middle" fill="#1d1d1b">BART</text>
+<text x="140" y="195" font-size="12" fill="#1d1d1b">인코더 + 디코더</text><text x="300" y="195" font-size="12" fill="#6b6b66">요약, 번역</text>
+<rect x="30" y="212" width="90" height="28" rx="6" fill="#ffffff" stroke="#d9822b" stroke-width="2"/><text x="75" y="231" font-size="13" font-weight="700" text-anchor="middle" fill="#1d1d1b">GPT</text>
+<text x="140" y="231" font-size="12" fill="#1d1d1b">디코더만</text><text x="300" y="231" font-size="12" fill="#6b6b66">텍스트 생성</text>
+<text x="340" y="262" font-size="11" text-anchor="middle" fill="#6b6b66">모두 트랜스포머 기반 · 트랜스포머 안에 레이어 정규화가 쓰인다</text>
+</svg>

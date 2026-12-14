@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 230" role="img" aria-label="역전파에서 출력층 쪽 미분값을 재사용하는 구조">
+<g font-size="14" text-anchor="middle">
+<rect x="20" y="30" width="640" height="56" rx="10" fill="#ffffff" stroke="#e4e3de"/>
+<text x="40" y="52" text-anchor="start" font-size="12" fill="#6b6b66">은닉→출력 가중치 (먼저 계산)</text>
+<text x="340" y="74" fill="#1d1d1b">∂J/∂w₁⁽²⁾ = <tspan fill="#d9822b" font-weight="700">(ŷ − y)·ŷ(1 − ŷ)</tspan> · h₁</text>
+<rect x="20" y="110" width="640" height="56" rx="10" fill="#ffffff" stroke="#e4e3de"/>
+<text x="40" y="132" text-anchor="start" font-size="12" fill="#6b6b66">입력→은닉 가중치 (그다음 계산)</text>
+<text x="340" y="154" fill="#1d1d1b">∂J/∂w₁,₁⁽¹⁾ = <tspan fill="#d9822b" font-weight="700">(ŷ − y)·ŷ(1 − ŷ)</tspan> · w₁⁽²⁾ · h₁(1 − h₁) · x₁</text>
+</g>
+<rect x="190" y="186" width="300" height="30" rx="15" fill="#eaf0f6" stroke="#d9822b" stroke-width="2"/>
+<text x="340" y="206" font-size="13" text-anchor="middle" fill="#d9822b" font-weight="700">공통 항 δᵒᵘᵗ = ∂J/∂zᵒᵘᵗ : 한 번만 계산</text>
+<path d="M300 186 L300 168" stroke="#d9822b" stroke-width="1.5" stroke-dasharray="4 3"/>
+<path d="M380 186 C 470 186, 470 96, 400 88" stroke="#d9822b" stroke-width="1.5" stroke-dasharray="4 3" fill="none"/>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 295" role="img" aria-label="여러 필터를 적용해 특성 맵을 쌓는 과정">
+<defs><marker id="a12" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6b6b66"/></marker></defs>
+<polygon points="20,80 32.0,68.0 152.0,68.0 140,80" fill="#ffffff" stroke="#2f5d8a" stroke-width="1.5" opacity="0.85"/>
+<polygon points="140,80 152.0,68.0 152.0,188.0 140,200" fill="#ffffff" stroke="#2f5d8a" stroke-width="1.5" opacity="0.7"/>
+<rect x="20" y="80" width="120" height="120" fill="#ffffff" stroke="#2f5d8a" stroke-width="1.5"/>
+<text x="80.0" y="218" font-size="12" text-anchor="middle" font-weight="700" fill="#1d1d1b">32×32×3</text>
+<text x="80.0" y="234" font-size="11" text-anchor="middle" fill="#6b6b66">원본</text>
+<line x1="175" y1="140" x2="225" y2="140" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a12)"/>
+<text x="200" y="120" font-size="11" text-anchor="middle" fill="#d9822b">5×5×3</text><text x="200" y="134" font-size="11" text-anchor="middle" fill="#d9822b">× 6개</text>
+<polygon points="235,90 259.0,66.0 364.0,66.0 340,90" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="1.5" opacity="0.85"/>
+<polygon points="340,90 364.0,66.0 364.0,171.0 340,195" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="1.5" opacity="0.7"/>
+<rect x="235" y="90" width="105" height="105" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="1.5"/>
+<text x="287.5" y="213" font-size="12" text-anchor="middle" font-weight="700" fill="#1d1d1b">28×28×6</text>
+<text x="287.5" y="229" font-size="11" text-anchor="middle" fill="#6b6b66">필터 6개 → 깊이 6</text>
+<line x1="375" y1="140" x2="425" y2="140" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a12)"/>
+<text x="400" y="120" font-size="11" text-anchor="middle" fill="#d9822b">5×5×6</text><text x="400" y="134" font-size="11" text-anchor="middle" fill="#d9822b">× 10개</text>
+<polygon points="440,100 480.0,60.0 570.0,60.0 530,100" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="1.5" opacity="0.85"/>
+<polygon points="530,100 570.0,60.0 570.0,150.0 530,190" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="1.5" opacity="0.7"/>
+<rect x="440" y="100" width="90" height="90" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="1.5"/>
+<text x="485.0" y="208" font-size="12" text-anchor="middle" font-weight="700" fill="#1d1d1b">24×24×10</text>
+<text x="485.0" y="224" font-size="11" text-anchor="middle" fill="#6b6b66">필터 10개 → 깊이 10</text>
+<g font-size="12" fill="#1d1d1b"><text x="20" y="262">· 필터 하나 → 깊이 1인 맵 하나. 필터 K개 → 깊이 방향으로 쌓아 <tspan font-weight="700">깊이 K</tspan>인 특성 맵</text><text x="20" y="282">· 다음 층 필터의 깊이 = 앞 특성 맵의 깊이 (6) · 파라미터 = (5·5·3+1)·6 = 456, (5·5·6+1)·10 = 1,510</text></g>
+</svg>

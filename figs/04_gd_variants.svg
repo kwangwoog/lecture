@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 270" role="img" aria-label="배치, 확률적, 미니배치 경사하강법의 수렴 경로 비교">
+<g transform="translate(10,40) scale(0.52)">
+<ellipse cx="200" cy="150" rx="28" ry="16" fill="none" stroke="#e4e3de" stroke-width="1.2"/>
+<ellipse cx="200" cy="150" rx="63" ry="36" fill="none" stroke="#e4e3de" stroke-width="1.2"/>
+<ellipse cx="200" cy="150" rx="98" ry="56" fill="none" stroke="#e4e3de" stroke-width="1.2"/>
+<ellipse cx="200" cy="150" rx="133" ry="76" fill="none" stroke="#e4e3de" stroke-width="1.2"/>
+<ellipse cx="200" cy="150" rx="168" ry="96" fill="none" stroke="#e4e3de" stroke-width="1.2"/>
+<circle cx="200" cy="150" r="4" fill="#1d1d1b"/>
+<polyline points="50.0,55.0 88.3,81.7 116.8,100.9 138.0,114.7 153.8,124.6 165.6,131.8 174.4,136.9 180.9,140.6 185.8,143.2 189.4,145.1" fill="none" stroke="#2f5d8a" stroke-width="2"/><circle cx="50.0" cy="55.0" r="2.2" fill="#2f5d8a"/><circle cx="88.3" cy="81.7" r="2.2" fill="#2f5d8a"/><circle cx="116.8" cy="100.9" r="2.2" fill="#2f5d8a"/><circle cx="138.0" cy="114.7" r="2.2" fill="#2f5d8a"/><circle cx="153.8" cy="124.6" r="2.2" fill="#2f5d8a"/><circle cx="165.6" cy="131.8" r="2.2" fill="#2f5d8a"/><circle cx="174.4" cy="136.9" r="2.2" fill="#2f5d8a"/><circle cx="180.9" cy="140.6" r="2.2" fill="#2f5d8a"/><circle cx="185.8" cy="143.2" r="2.2" fill="#2f5d8a"/><circle cx="189.4" cy="145.1" r="2.2" fill="#2f5d8a"/>
+</g>
+<rect x="10" y="40" width="220" height="156" fill="none" stroke="#e4e3de" rx="6"/>
+<text x="120.0" y="24" font-size="14" font-weight="700" text-anchor="middle" fill="#1d1d1b">배치 경사하강법</text>
+<text x="120.0" y="216" font-size="12" text-anchor="middle" fill="#1d1d1b">전체 n개로 1회 업데이트</text>
+<text x="120.0" y="234" font-size="11" text-anchor="middle" fill="#6b6b66">경로가 매끄럽지만 1회가 느리고 메모리 많이 씀</text>
+<g transform="translate(235,40) scale(0.52)">
+<ellipse cx="200" cy="150" rx="28" ry="16" fill="none" stroke="#e4e3de" stroke-width="1.2"/>
+<ellipse cx="200" cy="150" rx="63" ry="36" fill="none" stroke="#e4e3de" stroke-width="1.2"/>
+<ellipse cx="200" cy="150" rx="98" ry="56" fill="none" stroke="#e4e3de" stroke-width="1.2"/>
+<ellipse cx="200" cy="150" rx="133" ry="76" fill="none" stroke="#e4e3de" stroke-width="1.2"/>
+<ellipse cx="200" cy="150" rx="168" ry="96" fill="none" stroke="#e4e3de" stroke-width="1.2"/>
+<circle cx="200" cy="150" r="4" fill="#1d1d1b"/>
+<polyline points="50.0,55.0 72.7,66.1 80.9,74.6 86.1,84.4 93.0,89.4 109.5,88.8 111.7,90.3 126.1,99.0 136.3,104.4 135.4,108.0 145.8,115.7 156.1,114.5 168.5,117.1 166.9,125.9 169.3,123.4 193.2,127.2 194.9,132.5 190.2,134.5 206.4,132.9 198.8,131.0 183.8,131.5 184.0,138.2 179.0,141.7 185.6,147.3 197.0,149.6 183.8,157.3 200.5,155.7 185.3,152.9 206.6,162.2 202.2,163.7 213.8,158.7 201.0,157.2 198.3,154.9 181.7,152.1 177.9,149.8 196.4,145.0 186.7,143.5 208.6,146.5 199.0,153.7 201.0,149.5 214.7,143.4 207.6,144.7 203.5,142.7 201.9,139.1 208.7,141.7 197.0,142.5 206.5,139.6 190.5,142.3 205.9,143.6 206.9,145.3 191.5,149.7 179.0,154.5 189.2,151.7 178.3,148.3 176.6,147.9 177.1,145.9 181.0,145.3 176.7,145.7 170.7,144.0 152.2,143.4 161.0,145.4" fill="none" stroke="#c0504d" stroke-width="2"/><circle cx="50.0" cy="55.0" r="2.2" fill="#c0504d"/><circle cx="109.5" cy="88.8" r="2.2" fill="#c0504d"/><circle cx="145.8" cy="115.7" r="2.2" fill="#c0504d"/><circle cx="193.2" cy="127.2" r="2.2" fill="#c0504d"/><circle cx="183.8" cy="131.5" r="2.2" fill="#c0504d"/><circle cx="183.8" cy="157.3" r="2.2" fill="#c0504d"/><circle cx="213.8" cy="158.7" r="2.2" fill="#c0504d"/><circle cx="196.4" cy="145.0" r="2.2" fill="#c0504d"/><circle cx="214.7" cy="143.4" r="2.2" fill="#c0504d"/><circle cx="197.0" cy="142.5" r="2.2" fill="#c0504d"/><circle cx="191.5" cy="149.7" r="2.2" fill="#c0504d"/><circle cx="177.1" cy="145.9" r="2.2" fill="#c0504d"/><circle cx="161.0" cy="145.4" r="2.2" fill="#c0504d"/>
+</g>
+<rect x="235" y="40" width="220" height="156" fill="none" stroke="#e4e3de" rx="6"/>
+<text x="345.0" y="24" font-size="14" font-weight="700" text-anchor="middle" fill="#1d1d1b">확률적 경사하강법 (SGD)</text>
+<text x="345.0" y="216" font-size="12" text-anchor="middle" fill="#1d1d1b">무작위 1개로 1회 업데이트</text>
+<text x="345.0" y="234" font-size="11" text-anchor="middle" fill="#6b6b66">방향이 크게 흔들려 수렴이 느리거나 불안정</text>
+<g transform="translate(460,40) scale(0.52)">
+<ellipse cx="200" cy="150" rx="28" ry="16" fill="none" stroke="#e4e3de" stroke-width="1.2"/>
+<ellipse cx="200" cy="150" rx="63" ry="36" fill="none" stroke="#e4e3de" stroke-width="1.2"/>
+<ellipse cx="200" cy="150" rx="98" ry="56" fill="none" stroke="#e4e3de" stroke-width="1.2"/>
+<ellipse cx="200" cy="150" rx="133" ry="76" fill="none" stroke="#e4e3de" stroke-width="1.2"/>
+<ellipse cx="200" cy="150" rx="168" ry="96" fill="none" stroke="#e4e3de" stroke-width="1.2"/>
+<circle cx="200" cy="150" r="4" fill="#1d1d1b"/>
+<polyline points="50.0,55.0 80.7,73.4 108.0,89.5 110.6,111.2 138.8,119.2 147.8,125.3 162.2,128.8 167.4,135.2 152.7,137.4 167.2,140.6 175.9,142.9 204.8,146.0 195.0,150.6 196.6,147.5 189.7,143.3 206.8,145.9 208.4,144.9 197.1,154.5 188.1,158.1 184.5,161.0 186.1,154.7 190.3,153.1 185.2,151.9" fill="none" stroke="#2f5d8a" stroke-width="2"/><circle cx="50.0" cy="55.0" r="2.2" fill="#2f5d8a"/><circle cx="80.7" cy="73.4" r="2.2" fill="#2f5d8a"/><circle cx="108.0" cy="89.5" r="2.2" fill="#2f5d8a"/><circle cx="110.6" cy="111.2" r="2.2" fill="#2f5d8a"/><circle cx="138.8" cy="119.2" r="2.2" fill="#2f5d8a"/><circle cx="147.8" cy="125.3" r="2.2" fill="#2f5d8a"/><circle cx="162.2" cy="128.8" r="2.2" fill="#2f5d8a"/><circle cx="167.4" cy="135.2" r="2.2" fill="#2f5d8a"/><circle cx="152.7" cy="137.4" r="2.2" fill="#2f5d8a"/><circle cx="167.2" cy="140.6" r="2.2" fill="#2f5d8a"/><circle cx="175.9" cy="142.9" r="2.2" fill="#2f5d8a"/><circle cx="204.8" cy="146.0" r="2.2" fill="#2f5d8a"/><circle cx="195.0" cy="150.6" r="2.2" fill="#2f5d8a"/><circle cx="196.6" cy="147.5" r="2.2" fill="#2f5d8a"/><circle cx="189.7" cy="143.3" r="2.2" fill="#2f5d8a"/><circle cx="206.8" cy="145.9" r="2.2" fill="#2f5d8a"/><circle cx="208.4" cy="144.9" r="2.2" fill="#2f5d8a"/><circle cx="197.1" cy="154.5" r="2.2" fill="#2f5d8a"/><circle cx="188.1" cy="158.1" r="2.2" fill="#2f5d8a"/><circle cx="184.5" cy="161.0" r="2.2" fill="#2f5d8a"/><circle cx="186.1" cy="154.7" r="2.2" fill="#2f5d8a"/><circle cx="190.3" cy="153.1" r="2.2" fill="#2f5d8a"/><circle cx="185.2" cy="151.9" r="2.2" fill="#2f5d8a"/>
+</g>
+<rect x="460" y="40" width="220" height="156" fill="none" stroke="#e4e3de" rx="6"/>
+<text x="570.0" y="24" font-size="14" font-weight="700" text-anchor="middle" fill="#1d1d1b">미니배치 경사하강법</text>
+<text x="570.0" y="216" font-size="12" text-anchor="middle" fill="#1d1d1b">일부(m개)로 1회 업데이트</text>
+<text x="570.0" y="234" font-size="11" text-anchor="middle" fill="#6b6b66">둘의 절충 → 신경망에서 가장 많이 사용</text>
+<text x="340" y="260" font-size="11" text-anchor="middle" fill="#6b6b66">등고선 = 비용함수 J의 높이, 가운데 점 = 최솟값 (개념도)</text>
+</svg>

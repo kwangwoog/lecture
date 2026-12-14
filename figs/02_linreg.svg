@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" role="img" aria-label="선형회귀를 은닉층 없는 신경망으로 표현">
+<defs><marker id="a02l" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6b6b66"/></marker></defs>
+<g stroke="#6b6b66" stroke-width="1.4" fill="none" marker-end="url(#a02l)">
+<line x1="152" y1="40" x2="397" y2="122"/><line x1="152" y1="90" x2="396" y2="127"/>
+<line x1="152" y1="140" x2="396" y2="133"/><line x1="152" y1="190" x2="397" y2="138"/>
+<line x1="152" y1="235" x2="398" y2="144" stroke-dasharray="4 3"/>
+<line x1="442" y1="130" x2="500" y2="130"/>
+</g>
+<g font-size="12" fill="#2f5d8a" font-style="italic">
+<text x="270" y="72">β₁</text><text x="270" y="102">β₂</text><text x="270" y="131">β₃</text><text x="270" y="161">β₄</text><text x="270" y="200">β₀ (절편 = 편향)</text>
+</g>
+<g stroke="#2f5d8a" stroke-width="2" fill="#ffffff">
+<circle cx="130" cy="40" r="20"/><circle cx="130" cy="90" r="20"/><circle cx="130" cy="140" r="20"/><circle cx="130" cy="190" r="20"/>
+<circle cx="420" cy="130" r="22"/>
+</g>
+<circle cx="130" cy="235" r="20" fill="#ffffff" stroke="#6b6b66" stroke-width="2" stroke-dasharray="4 3"/>
+<g font-size="14" text-anchor="middle" fill="#1d1d1b" font-weight="600">
+<text x="130" y="45">x₁</text><text x="130" y="95">x₂</text><text x="130" y="145">x₃</text><text x="130" y="195">x₄</text><text x="130" y="240">1</text>
+<text x="420" y="135">Σ</text>
+</g>
+<text x="508" y="126" font-size="14" fill="#1d1d1b" font-weight="600">ŷ</text>
+<text x="508" y="144" font-size="11" fill="#6b6b66">그대로 출력</text>
+<text x="60" y="140" font-size="13" text-anchor="middle" fill="#1d1d1b" font-weight="700">입력층</text>
+<text x="420" y="178" font-size="13" text-anchor="middle" fill="#1d1d1b" font-weight="700">출력층</text>
+<text x="420" y="210" font-size="12" text-anchor="middle" fill="#6b6b66">ŷ = β₀ + β₁x₁ + β₂x₂ + β₃x₃ + β₄x₄</text>
+<text x="420" y="240" font-size="12" text-anchor="middle" fill="#c0504d">은닉층 없음 → 정보 추출 단계가 없다</text>
+</svg>

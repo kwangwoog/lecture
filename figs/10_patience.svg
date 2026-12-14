@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 260" role="img" aria-label="조기 종료의 patience 동작">
+<line x1="60" y1="220" x2="620" y2="220" stroke="#6b6b66"/>
+<line x1="60" y1="30" x2="60" y2="220" stroke="#6b6b66"/>
+<rect x="253.1" y="30" width="96.6" height="190" fill="#d9822b" opacity="0.10"/>
+<rect x="388.3" y="30" width="96.6" height="190" fill="#c0504d" opacity="0.10"/>
+<polyline points="60.0,70.0 79.3,70.0 98.6,70.0 117.9,70.0 137.2,70.0 156.6,98.6 175.9,141.4 195.2,170.0 214.5,184.3 233.8,191.4 253.1,198.6 272.4,190.0 291.7,181.4 311.0,177.1 330.3,187.1 349.7,201.4 369.0,204.3 388.3,210.0 407.6,197.1 426.9,188.6 446.2,178.6 465.5,170.0 484.8,161.4 504.1,152.9 523.4,141.4 542.8,130.0 562.1,120.0 581.4,112.9 600.7,101.4 620.0,91.4" fill="none" stroke="#d9822b" stroke-width="2.5"/>
+<circle cx="60.0" cy="70.0" r="2.5" fill="#d9822b"/>
+<circle cx="79.3" cy="70.0" r="2.5" fill="#d9822b"/>
+<circle cx="98.6" cy="70.0" r="2.5" fill="#d9822b"/>
+<circle cx="117.9" cy="70.0" r="2.5" fill="#d9822b"/>
+<circle cx="137.2" cy="70.0" r="2.5" fill="#d9822b"/>
+<circle cx="156.6" cy="98.6" r="2.5" fill="#d9822b"/>
+<circle cx="175.9" cy="141.4" r="2.5" fill="#d9822b"/>
+<circle cx="195.2" cy="170.0" r="2.5" fill="#d9822b"/>
+<circle cx="214.5" cy="184.3" r="2.5" fill="#d9822b"/>
+<circle cx="233.8" cy="191.4" r="2.5" fill="#d9822b"/>
+<circle cx="253.1" cy="198.6" r="2.5" fill="#d9822b"/>
+<circle cx="272.4" cy="190.0" r="2.5" fill="#d9822b"/>
+<circle cx="291.7" cy="181.4" r="2.5" fill="#d9822b"/>
+<circle cx="311.0" cy="177.1" r="2.5" fill="#d9822b"/>
+<circle cx="330.3" cy="187.1" r="2.5" fill="#d9822b"/>
+<circle cx="349.7" cy="201.4" r="2.5" fill="#d9822b"/>
+<circle cx="369.0" cy="204.3" r="2.5" fill="#d9822b"/>
+<circle cx="388.3" cy="210.0" r="2.5" fill="#d9822b"/>
+<circle cx="407.6" cy="197.1" r="2.5" fill="#d9822b"/>
+<circle cx="426.9" cy="188.6" r="2.5" fill="#d9822b"/>
+<circle cx="446.2" cy="178.6" r="2.5" fill="#d9822b"/>
+<circle cx="465.5" cy="170.0" r="2.5" fill="#d9822b"/>
+<circle cx="484.8" cy="161.4" r="2.5" fill="#d9822b"/>
+<circle cx="504.1" cy="152.9" r="2.5" fill="#d9822b"/>
+<circle cx="523.4" cy="141.4" r="2.5" fill="#d9822b"/>
+<circle cx="542.8" cy="130.0" r="2.5" fill="#d9822b"/>
+<circle cx="562.1" cy="120.0" r="2.5" fill="#d9822b"/>
+<circle cx="581.4" cy="112.9" r="2.5" fill="#d9822b"/>
+<circle cx="600.7" cy="101.4" r="2.5" fill="#d9822b"/>
+<circle cx="620.0" cy="91.4" r="2.5" fill="#d9822b"/>
+<text x="60.0" y="236" font-size="10" text-anchor="middle" fill="#6b6b66">1</text>
+<text x="98.6" y="236" font-size="10" text-anchor="middle" fill="#6b6b66">3</text>
+<text x="137.2" y="236" font-size="10" text-anchor="middle" fill="#6b6b66">5</text>
+<text x="175.9" y="236" font-size="10" text-anchor="middle" fill="#6b6b66">7</text>
+<text x="214.5" y="236" font-size="10" text-anchor="middle" fill="#6b6b66">9</text>
+<text x="253.1" y="236" font-size="10" text-anchor="middle" fill="#6b6b66">11</text>
+<text x="291.7" y="236" font-size="10" text-anchor="middle" fill="#6b6b66">13</text>
+<text x="330.3" y="236" font-size="10" text-anchor="middle" fill="#6b6b66">15</text>
+<text x="369.0" y="236" font-size="10" text-anchor="middle" fill="#6b6b66">17</text>
+<text x="407.6" y="236" font-size="10" text-anchor="middle" fill="#6b6b66">19</text>
+<text x="446.2" y="236" font-size="10" text-anchor="middle" fill="#6b6b66">21</text>
+<text x="484.8" y="236" font-size="10" text-anchor="middle" fill="#6b6b66">23</text>
+<text x="523.4" y="236" font-size="10" text-anchor="middle" fill="#6b6b66">25</text>
+<text x="562.1" y="236" font-size="10" text-anchor="middle" fill="#6b6b66">27</text>
+<text x="600.7" y="236" font-size="10" text-anchor="middle" fill="#6b6b66">29</text>
+<circle cx="253.1" cy="198.6" r="6" fill="none" stroke="#2f5d8a" stroke-width="2"/>
+<text x="253.1" y="220.6" font-size="11" text-anchor="middle" fill="#2f5d8a" font-weight="700">첫 지역 최솟값 (11)</text>
+<text x="301.4" y="44" font-size="11" text-anchor="middle" fill="#d9822b">5에폭 기다리는 중</text>
+<text x="301.4" y="58" font-size="10" text-anchor="middle" fill="#6b6b66">16에서 더 낮아짐 → 계속</text>
+<circle cx="388.3" cy="210.0" r="7" fill="#c0504d"/>
+<text x="388.3" y="196.0" font-size="11" text-anchor="middle" fill="#c0504d" font-weight="700">최종 선택 (18)</text>
+<text x="436.6" y="44" font-size="11" text-anchor="middle" fill="#c0504d">5에폭 동안 개선 없음</text>
+<text x="436.6" y="58" font-size="10" text-anchor="middle" fill="#6b6b66">→ 23에서 학습 종료</text>
+<text x="340.0" y="254" font-size="12" text-anchor="middle" fill="#6b6b66">에폭 · patience = 5 · 검증 손실(val_loss), 세로축은 0.42 이상을 잘라 확대</text>
+</svg>

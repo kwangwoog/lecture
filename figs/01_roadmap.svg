@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" role="img" aria-label="강좌 학습 지도: 기본 파트와 심화 파트">
+<defs><marker id="a01r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6b6b66"/></marker></defs>
+<rect x="10" y="40" width="660" height="120" rx="12" fill="none" stroke="#e4e3de" stroke-dasharray="5 4"/>
+<rect x="10" y="190" width="660" height="200" rx="12" fill="none" stroke="#e4e3de" stroke-dasharray="5 4"/>
+<text x="24" y="30" font-size="14" font-weight="700" fill="#1d1d1b">기본 파트</text>
+<text x="24" y="182" font-size="14" font-weight="700" fill="#1d1d1b">심화 파트</text>
+<g font-size="13" text-anchor="middle">
+<rect x="30" y="80" width="110" height="44" rx="8" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="2"/>
+<text x="85" y="100" fill="#1d1d1b" font-weight="700">신경망 원리</text><text x="85" y="116" fill="#6b6b66" font-size="11">2–6강</text>
+<rect x="180" y="80" width="110" height="44" rx="8" fill="#ffffff" stroke="#2f5d8a" stroke-width="2"/>
+<text x="235" y="100" fill="#1d1d1b" font-weight="700">FNN (MLP)</text><text x="235" y="116" fill="#6b6b66" font-size="11">7–10강</text>
+<rect x="330" y="60" width="100" height="40" rx="8" fill="#ffffff" stroke="#2f5d8a" stroke-width="2"/>
+<text x="380" y="78" fill="#1d1d1b" font-weight="700">CNN</text><text x="380" y="93" fill="#6b6b66" font-size="11">이미지·텍스트</text>
+<rect x="330" y="110" width="100" height="40" rx="8" fill="#ffffff" stroke="#2f5d8a" stroke-width="2"/>
+<text x="380" y="128" fill="#1d1d1b" font-weight="700">RNN</text><text x="380" y="143" fill="#6b6b66" font-size="11">시퀀스 데이터</text>
+<rect x="480" y="80" width="170" height="44" rx="8" fill="#ffffff" stroke="#6b6b66" stroke-width="1.5"/>
+<text x="565" y="100" fill="#1d1d1b" font-weight="700">오토인코더</text><text x="565" y="116" fill="#6b6b66" font-size="11">자기지도 · 차원 축소 (34강)</text>
+<!-- advanced -->
+<rect x="30" y="215" width="190" height="50" rx="8" fill="#ffffff" stroke="#2f5d8a" stroke-width="2"/>
+<text x="125" y="236" fill="#1d1d1b" font-weight="700">사전학습 CNN 아키텍처</text><text x="125" y="253" fill="#6b6b66" font-size="11">VGG·ResNet·전이학습 (14–17강)</text>
+<rect x="30" y="285" width="190" height="50" rx="8" fill="#ffffff" stroke="#2f5d8a" stroke-width="2"/>
+<text x="125" y="306" fill="#1d1d1b" font-weight="700">객체 탐지</text><text x="125" y="323" fill="#6b6b66" font-size="11">SSD · R-CNN 계열 (18–21강)</text>
+<rect x="248" y="250" width="174" height="50" rx="8" fill="#ffffff" stroke="#2f5d8a" stroke-width="2"/>
+<text x="335" y="271" fill="#1d1d1b" font-weight="700">LSTM · GRU · seq2seq</text><text x="335" y="288" fill="#6b6b66" font-size="11">24–29강</text>
+<rect x="450" y="215" width="200" height="50" rx="8" fill="#ffffff" stroke="#2f5d8a" stroke-width="2"/>
+<text x="550" y="236" fill="#1d1d1b" font-weight="700">어텐션 → 트랜스포머</text><text x="550" y="253" fill="#6b6b66" font-size="11">30–32강</text>
+<rect x="450" y="290" width="200" height="50" rx="8" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="2"/>
+<text x="550" y="311" fill="#1d1d1b" font-weight="700">BERT</text><text x="550" y="328" fill="#6b6b66" font-size="11">(GPT·BART는 소개만) 33강</text>
+</g>
+<g stroke="#6b6b66" stroke-width="1.5" fill="none" marker-end="url(#a01r)">
+<line x1="140" y1="102" x2="178" y2="102"/>
+<line x1="290" y1="95" x2="328" y2="82"/><line x1="290" y1="110" x2="328" y2="128"/>
+<path d="M330 82 C 300 82, 310 175, 140 175 C 125 175, 125 195, 125 213"/>
+<line x1="125" y1="265" x2="125" y2="283"/>
+<line x1="370" y1="150" x2="345" y2="248"/>
+<line x1="422" y1="266" x2="448" y2="248"/>
+<line x1="550" y1="265" x2="550" y2="288"/>
+</g>
+<text x="340" y="375" font-size="12" text-anchor="middle" fill="#6b6b66">VAE · GAN 같은 생성 모형과 세그멘테이션은 이 강좌 범위 밖</text>
+</svg>

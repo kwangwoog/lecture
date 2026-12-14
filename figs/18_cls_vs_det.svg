@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 250" role="img" aria-label="이미지 분류와 객체 탐지">
+<rect x="20" y="40" width="200" height="160" fill="#eef3ea" stroke="#6b6b66"/>
+<ellipse cx="120" cy="126.4" rx="48.0" ry="38.400000000000006" fill="#c9a27a" stroke="#8a6a4a"/><polygon points="86.4,100.8 98.4,70.07999999999998 115.2,93.12" fill="#c9a27a" stroke="#8a6a4a"/><polygon points="153.6,100.8 141.6,70.07999999999998 124.8,93.12" fill="#c9a27a" stroke="#8a6a4a"/><circle cx="103.2" cy="120" r="4.800000000000001" fill="#333"/><circle cx="136.8" cy="120" r="4.800000000000001" fill="#333"/>
+<text x="120" y="28" font-size="13" text-anchor="middle" font-weight="700" fill="#1d1d1b">이미지 분류</text>
+<text x="120" y="222" font-size="13" text-anchor="middle" fill="#2f5d8a" font-weight="700">"고양이"</text>
+<text x="120" y="240" font-size="11" text-anchor="middle" fill="#6b6b66">물체 1개가 무엇인지</text>
+<rect x="270" y="40" width="390" height="160" fill="#eef3ea" stroke="#6b6b66"/>
+<ellipse cx="330" cy="123.6" rx="27.0" ry="21.6" fill="#c9a27a" stroke="#8a6a4a"/><polygon points="311.1,109.2 317.85,91.92 327.3,104.88" fill="#c9a27a" stroke="#8a6a4a"/><polygon points="348.9,109.2 342.15,91.92 332.7,104.88" fill="#c9a27a" stroke="#8a6a4a"/><circle cx="320.55" cy="120" r="2.7" fill="#333"/><circle cx="339.45" cy="120" r="2.7" fill="#333"/>
+<ellipse cx="410" cy="138.2" rx="24.0" ry="19.200000000000003" fill="#d8b38a" stroke="#8a6a4a"/><polygon points="393.2,125.4 399.2,110.03999999999999 407.6,121.56" fill="#d8b38a" stroke="#8a6a4a"/><polygon points="426.8,125.4 420.8,110.03999999999999 412.4,121.56" fill="#d8b38a" stroke="#8a6a4a"/><circle cx="401.6" cy="135" r="2.4000000000000004" fill="#333"/><circle cx="418.4" cy="135" r="2.4000000000000004" fill="#333"/>
+<ellipse cx="540" cy="124.4" rx="35.2" ry="28.6" fill="#9c7b5c" stroke="#5e4630"/><ellipse cx="510.08" cy="122.2" rx="8.8" ry="19.8" fill="#6e5440"/><ellipse cx="569.92" cy="122.2" rx="8.8" ry="19.8" fill="#6e5440"/><circle cx="529.44" cy="117.8" r="3.3000000000000003" fill="#222"/><circle cx="550.56" cy="117.8" r="3.3000000000000003" fill="#222"/><ellipse cx="540" cy="131.0" rx="6.6000000000000005" ry="4.4" fill="#222"/>
+<rect x="610" y="85" width="30" height="75" rx="10" fill="#e6a6b8" stroke="#a86078"/>
+<rect x="298" y="90" width="64" height="60" fill="none" stroke="#d9822b" stroke-width="2.5"/><rect x="298" y="74" width="34" height="16" fill="#d9822b"/><text x="303" y="86" font-size="11" fill="#fff" font-weight="700">cat</text>
+<rect x="383" y="110" width="56" height="50" fill="none" stroke="#d9822b" stroke-width="2.5"/><rect x="383" y="94" width="34" height="16" fill="#d9822b"/><text x="388" y="106" font-size="11" fill="#fff" font-weight="700">cat</text>
+<rect x="495" y="85" width="92" height="72" fill="none" stroke="#2f5d8a" stroke-width="2.5"/><rect x="495" y="69" width="34" height="16" fill="#2f5d8a"/><text x="500" y="81" font-size="11" fill="#fff" font-weight="700">dog</text>
+<rect x="604" y="80" width="42" height="86" fill="none" stroke="#6aa84f" stroke-width="2.5"/><rect x="604" y="64" width="34" height="16" fill="#6aa84f"/><text x="609" y="76" font-size="11" fill="#fff" font-weight="700">toy</text>
+<text x="465" y="28" font-size="13" text-anchor="middle" font-weight="700" fill="#1d1d1b">객체 탐지</text>
+<text x="465" y="222" font-size="13" text-anchor="middle" fill="#2f5d8a" font-weight="700">물체마다 경계 상자(위치) + 클래스</text>
+<text x="465" y="240" font-size="11" text-anchor="middle" fill="#6b6b66">여러 물체 · 종류가 같을 수도(고양이 2), 다를 수도 있다</text>
+</svg>

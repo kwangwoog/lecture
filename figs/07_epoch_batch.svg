@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 250" role="img" aria-label="에폭, 미니배치, 셔플의 관계">
+<text x="20" y="28" font-size="14" font-weight="700" fill="#1d1d1b">에폭 1</text>
+<text x="20" y="128" font-size="14" font-weight="700" fill="#1d1d1b">에폭 2</text>
+<g font-size="10" text-anchor="middle">
+<!-- epoch 1 batches -->
+<g fill="#eaf0f6" stroke="#2f5d8a" stroke-width="1.5">
+<rect x="20" y="40" width="54" height="34" rx="4"/><rect x="78" y="40" width="54" height="34" rx="4"/><rect x="136" y="40" width="54" height="34" rx="4"/><rect x="194" y="40" width="54" height="34" rx="4"/>
+<rect x="400" y="40" width="54" height="34" rx="4"/><rect x="458" y="40" width="54" height="34" rx="4"/>
+<rect x="516" y="40" width="22" height="34" rx="4" fill="#f3e3d3" stroke="#d9822b"/>
+</g>
+<text x="47" y="56" fill="#1d1d1b">1–10</text><text x="105" y="56" fill="#1d1d1b">11–20</text><text x="163" y="56" fill="#1d1d1b">21–30</text><text x="221" y="56" fill="#1d1d1b">31–40</text>
+<text x="427" y="56" fill="#1d1d1b">381–390</text><text x="485" y="56" fill="#1d1d1b">391–400</text><text x="527" y="56" fill="#1d1d1b">4개</text>
+<text x="47" y="68" fill="#6b6b66">업데이트1</text><text x="105" y="68" fill="#6b6b66">2</text><text x="163" y="68" fill="#6b6b66">3</text><text x="221" y="68" fill="#6b6b66">4</text>
+<text x="427" y="68" fill="#6b6b66">39</text><text x="485" y="68" fill="#6b6b66">40</text><text x="527" y="68" fill="#6b6b66">41</text>
+<text x="325" y="62" font-size="18" fill="#6b6b66">· · ·</text>
+<!-- epoch 2 shuffled -->
+<g fill="#ffffff" stroke="#2f5d8a" stroke-width="1.5">
+<rect x="20" y="140" width="54" height="34" rx="4"/><rect x="78" y="140" width="54" height="34" rx="4"/><rect x="136" y="140" width="54" height="34" rx="4"/><rect x="194" y="140" width="54" height="34" rx="4"/>
+<rect x="400" y="140" width="54" height="34" rx="4"/><rect x="458" y="140" width="54" height="34" rx="4"/>
+<rect x="516" y="140" width="22" height="34" rx="4" fill="#f3e3d3" stroke="#d9822b"/>
+</g>
+<text x="47" y="161" fill="#1d1d1b">#87, #3…</text><text x="105" y="161" fill="#1d1d1b">#251…</text><text x="163" y="161" fill="#1d1d1b">#14…</text><text x="221" y="161" fill="#1d1d1b">#399…</text>
+<text x="325" y="162" font-size="18" fill="#6b6b66">· · ·</text>
+</g>
+<path d="M560 70 C 620 80, 620 130, 560 150" stroke="#6b6b66" stroke-width="1.5" fill="none" stroke-dasharray="4 3"/>
+<text x="600" y="114" font-size="12" fill="#2f5d8a" font-weight="700">셔플</text>
+<g font-size="12" fill="#1d1d1b">
+<text x="20" y="208">학습 관측치 404개, <tspan font-weight="700">batch_size=10</tspan> → 에폭당 업데이트 ⌈404/10⌉ = <tspan font-weight="700">41회</tspan> (마지막 배치는 남은 4개로; Keras는 버리지 않음)</text>
+<text x="20" y="230">validation_split=0.2이면 학습용 323개 → ⌈323/10⌉ = <tspan font-weight="700">33회</tspan> · 에폭마다 순서를 섞어 다른 조합으로 학습</text>
+</g>
+</svg>

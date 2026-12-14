@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 246" role="img" aria-label="장기 의존성 문제">
+<rect x="30" y="155.6" width="44" height="14.4" fill="#c0504d" opacity="0.42"/>
+<text x="52" y="188" font-size="11" text-anchor="middle" fill="#1d1d1b">never</text>
+<rect x="92" y="154.8" width="44" height="15.2" fill="#d9822b" opacity="0.43"/>
+<text x="114" y="188" font-size="11" text-anchor="middle" fill="#1d1d1b">have</text>
+<rect x="154" y="151.7" width="44" height="18.3" fill="#d9822b" opacity="0.44"/>
+<text x="176" y="188" font-size="11" text-anchor="middle" fill="#1d1d1b">I</text>
+<rect x="216" y="146.2" width="44" height="23.8" fill="#d9822b" opacity="0.47"/>
+<text x="238" y="188" font-size="11" text-anchor="middle" fill="#1d1d1b">seen</text>
+<rect x="278" y="137.9" width="44" height="32.1" fill="#d9822b" opacity="0.51"/>
+<text x="300" y="188" font-size="11" text-anchor="middle" fill="#1d1d1b">such</text>
+<rect x="340" y="126.6" width="44" height="43.4" fill="#d9822b" opacity="0.57"/>
+<text x="362" y="188" font-size="11" text-anchor="middle" fill="#1d1d1b">a</text>
+<rect x="402" y="112.3" width="44" height="57.7" fill="#d9822b" opacity="0.64"/>
+<text x="424" y="188" font-size="11" text-anchor="middle" fill="#1d1d1b">long</text>
+<rect x="464" y="94.9" width="44" height="75.1" fill="#d9822b" opacity="0.73"/>
+<text x="486" y="188" font-size="11" text-anchor="middle" fill="#1d1d1b">and</text>
+<rect x="526" y="74.1" width="44" height="95.9" fill="#d9822b" opacity="0.83"/>
+<text x="548" y="188" font-size="11" text-anchor="middle" fill="#1d1d1b">slow</text>
+<rect x="588" y="50.0" width="44" height="120.0" fill="#d9822b" opacity="0.95"/>
+<text x="610" y="188" font-size="11" text-anchor="middle" fill="#1d1d1b">movie</text>
+<line x1="25" y1="170" x2="655" y2="170" stroke="#6b6b66"/>
+<text x="340" y="30" font-size="13" text-anchor="middle" font-weight="700" fill="#1d1d1b">마지막 은닉 상태에 남아 있는 각 단어의 정보 (개념도)</text>
+<text x="30" y="214" font-size="12" fill="#1d1d1b">· 마지막 단어의 정보는 가장 많이, <tspan fill="#c0504d" font-weight="700">앞쪽 단어의 정보는 조금(또는 거의 없이)</tspan> 남는다</text>
+<text x="30" y="234" font-size="12" fill="#1d1d1b">· 감성을 결정하는 단어가 앞에 있으면 마지막 은닉 상태만으로는 잘 맞히지 못한다 → <tspan font-weight="700">장기 의존성 문제</tspan> (→ LSTM)</text>
+</svg>

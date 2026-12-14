@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 312" role="img" aria-label="BERT 은닉 상태 선택">
+<defs><marker id="a33w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6b6b66"/></marker></defs>
+<text x="20" y="22" font-size="12.5" text-anchor="start" fill="#1d1d1b" font-weight="700">단어 임베딩으로 쓸 벡터 고르기 (output_hidden_states=True → 토큰마다 13개)</text>
+<rect x="60" y="250" width="160" height="22" rx="5" fill="#f8dcdc" stroke="#c0504d" stroke-width="1.5"/><text x="140.0" y="265.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b" font-weight="700">임베딩 출력 (0)</text>
+<rect x="60" y="224" width="160" height="22" rx="5" fill="#ffffff" stroke="#6b6b66" stroke-width="1.5"/><text x="140.0" y="239.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b" font-weight="700">블록 1</text>
+<rect x="60" y="198" width="160" height="22" rx="5" fill="#ffffff" stroke="#6b6b66" stroke-width="1.5"/><text x="140.0" y="213.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b" font-weight="700">블록 2</text>
+<text x="140" y="188" font-size="14" text-anchor="middle" fill="#6b6b66">⋮</text>
+<rect x="60" y="146" width="160" height="22" rx="5" fill="#e8f3e2" stroke="#6aa84f" stroke-width="1.5"/><text x="140.0" y="161.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b" font-weight="700">블록 9</text>
+<rect x="60" y="120" width="160" height="22" rx="5" fill="#e8f3e2" stroke="#6aa84f" stroke-width="1.5"/><text x="140.0" y="135.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b" font-weight="700">블록 10</text>
+<rect x="60" y="94" width="160" height="22" rx="5" fill="#e8f3e2" stroke="#6aa84f" stroke-width="1.5"/><text x="140.0" y="109.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b" font-weight="700">블록 11</text>
+<rect x="60" y="68" width="160" height="22" rx="5" fill="#e8f3e2" stroke="#6aa84f" stroke-width="1.5"/><text x="140.0" y="83.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b" font-weight="700">블록 12</text>
+<text x="230" y="266" font-size="10.5" text-anchor="start" fill="#c0504d">✗ 세 임베딩을 더한 것뿐(셀프 어텐션 미적용) → 단어 임베딩으로 부적합</text>
+<path d="M222,74 L240,74 L240,170 L222,170" fill="none" stroke="#6aa84f" stroke-width="2"/>
+<line x1="240" y1="122" x2="290" y2="122" stroke="#6aa84f" stroke-width="1.5" marker-end="url(#a33w)"/>
+<rect x="295" y="90" width="180" height="30" rx="5" fill="#ffffff" stroke="#6aa84f" stroke-width="1.5"/><text x="385.0" y="109.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b" font-weight="700">이어 붙이기: 768×4 = 3072</text>
+<rect x="295" y="126" width="180" height="30" rx="5" fill="#ffffff" stroke="#6aa84f" stroke-width="1.5"/><text x="385.0" y="145.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b" font-weight="700">합 또는 평균: 768</text>
+<text x="490" y="104" font-size="10.5" text-anchor="start" fill="#1d1d1b">논문에서 성능이 가장 좋았던</text>
+<text x="490" y="120" font-size="10.5" text-anchor="start" fill="#6aa84f" font-weight="700">방법: 마지막 4개 블록 사용</text>
+<text x="490" y="140" font-size="10.5" text-anchor="start" fill="#6b6b66">(마지막 블록 하나만 써도 OK)</text>
+<text x="20" y="300" font-size="11" text-anchor="start" fill="#1d1d1b">같은 철자라도 문맥에 따라 벡터가 달라진다: bank(은행)–bank(은행) 코사인 유사도 0.93 > bank(은행)–bank(강둑) 약 0.6</text>
+</svg>

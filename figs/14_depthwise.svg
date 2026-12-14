@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 245" role="img" aria-label="depthwise separable convolution">
+<defs><marker id="a14d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6b6b66"/></marker></defs>
+<rect x="30" y="60" width="90" height="90" fill="#e06666" opacity="0.8" stroke="#ffffff"/>
+<rect x="40" y="50" width="90" height="90" fill="#f6b26b" opacity="0.8" stroke="#ffffff"/>
+<rect x="50" y="40" width="90" height="90" fill="#6aa84f" opacity="0.8" stroke="#ffffff"/>
+<rect x="60" y="30" width="90" height="90" fill="#3d85c6" opacity="0.8" stroke="#ffffff"/>
+<rect x="70" y="20" width="90" height="90" fill="#8e7cc3" opacity="0.8" stroke="#ffffff"/>
+<text x="95" y="180" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="700">입력 (깊이 5)</text>
+<line x1="180" y1="100" x2="215" y2="100" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a14d)"/>
+<rect x="225" y="80" width="18" height="18" fill="#e06666" stroke="#1d1d1b" stroke-width="0.5"/>
+<rect x="225" y="110" width="18" height="40" fill="#e06666" opacity="0.6"/>
+<rect x="247" y="80" width="18" height="18" fill="#f6b26b" stroke="#1d1d1b" stroke-width="0.5"/>
+<rect x="247" y="110" width="18" height="40" fill="#f6b26b" opacity="0.6"/>
+<rect x="269" y="80" width="18" height="18" fill="#6aa84f" stroke="#1d1d1b" stroke-width="0.5"/>
+<rect x="269" y="110" width="18" height="40" fill="#6aa84f" opacity="0.6"/>
+<rect x="291" y="80" width="18" height="18" fill="#3d85c6" stroke="#1d1d1b" stroke-width="0.5"/>
+<rect x="291" y="110" width="18" height="40" fill="#3d85c6" opacity="0.6"/>
+<rect x="313" y="80" width="18" height="18" fill="#8e7cc3" stroke="#1d1d1b" stroke-width="0.5"/>
+<rect x="313" y="110" width="18" height="40" fill="#8e7cc3" opacity="0.6"/>
+<text x="279" y="70" font-size="11" text-anchor="middle" fill="#1d1d1b">채널마다 깊이 1 필터 하나</text>
+<text x="279" y="180" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="700">① depthwise conv</text>
+<text x="279" y="196" font-size="11" text-anchor="middle" fill="#6b6b66">채널별로 따로 공간 정보 추출</text>
+<line x1="345" y1="100" x2="395" y2="100" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a14d)"/>
+<rect x="405" y="85" width="14" height="30" fill="#f6e7c8" stroke="#d9822b" stroke-width="2"/>
+<text x="412" y="70" font-size="11" text-anchor="middle" fill="#d9822b">1×1×5</text>
+<line x1="425" y1="100" x2="465" y2="100" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a14d)"/>
+<rect x="475" y="75" width="70" height="70" fill="#eaf0f6" stroke="#2f5d8a"/>
+<rect x="483" y="67" width="70" height="70" fill="#eaf0f6" stroke="#2f5d8a"/>
+<rect x="491" y="59" width="70" height="70" fill="#eaf0f6" stroke="#2f5d8a"/>
+<text x="450" y="180" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="700">② pointwise conv (1×1)</text>
+<text x="450" y="196" font-size="11" text-anchor="middle" fill="#6b6b66">채널을 섞으며 깊이 조절(병목)</text>
+<text x="340" y="232" font-size="12" text-anchor="middle" fill="#1d1d1b">MobileNet: 일반 합성곱(필터 깊이 = 입력 깊이)을 두 단계로 쪼개 파라미터와 연산량을 크게 줄인다 → 모바일 기기용</text>
+</svg>

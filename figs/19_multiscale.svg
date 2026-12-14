@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 280" role="img" aria-label="멀티스케일 객체 탐지">
+<rect x="40" y="40" width="240" height="180" fill="#eef3ea" stroke="#6b6b66"/>
+<ellipse cx="100" cy="162.4" rx="18.0" ry="14.399999999999999" fill="#c9a27a" stroke="#8a6a4a"/><polygon points="87.4,152.8 91.9,141.28 98.2,149.92000000000002" fill="#c9a27a" stroke="#8a6a4a"/><polygon points="112.6,152.8 108.1,141.28 101.8,149.92000000000002" fill="#c9a27a" stroke="#8a6a4a"/><circle cx="93.7" cy="160" r="1.7999999999999998" fill="#333"/><circle cx="106.3" cy="160" r="1.7999999999999998" fill="#333"/>
+<ellipse cx="200" cy="115.4" rx="43.2" ry="35.1" fill="#9c7b5c" stroke="#5e4630"/><ellipse cx="163.28" cy="112.7" rx="10.8" ry="24.3" fill="#6e5440"/><ellipse cx="236.72" cy="112.7" rx="10.8" ry="24.3" fill="#6e5440"/><circle cx="187.04" cy="107.3" r="4.050000000000001" fill="#222"/><circle cx="212.96" cy="107.3" r="4.050000000000001" fill="#222"/><ellipse cx="200" cy="123.5" rx="8.100000000000001" ry="5.4" fill="#222"/>
+<line x1="70.0" y1="40" x2="70.0" y2="220" stroke="#1d1d1b" stroke-opacity="0.25"/>
+<line x1="40" y1="62.5" x2="280" y2="62.5" stroke="#1d1d1b" stroke-opacity="0.25"/>
+<line x1="100.0" y1="40" x2="100.0" y2="220" stroke="#1d1d1b" stroke-opacity="0.25"/>
+<line x1="40" y1="85.0" x2="280" y2="85.0" stroke="#1d1d1b" stroke-opacity="0.25"/>
+<line x1="130.0" y1="40" x2="130.0" y2="220" stroke="#1d1d1b" stroke-opacity="0.25"/>
+<line x1="40" y1="107.5" x2="280" y2="107.5" stroke="#1d1d1b" stroke-opacity="0.25"/>
+<line x1="160.0" y1="40" x2="160.0" y2="220" stroke="#1d1d1b" stroke-opacity="0.25"/>
+<line x1="40" y1="130.0" x2="280" y2="130.0" stroke="#1d1d1b" stroke-opacity="0.25"/>
+<line x1="190.0" y1="40" x2="190.0" y2="220" stroke="#1d1d1b" stroke-opacity="0.25"/>
+<line x1="40" y1="152.5" x2="280" y2="152.5" stroke="#1d1d1b" stroke-opacity="0.25"/>
+<line x1="220.0" y1="40" x2="220.0" y2="220" stroke="#1d1d1b" stroke-opacity="0.25"/>
+<line x1="40" y1="175.0" x2="280" y2="175.0" stroke="#1d1d1b" stroke-opacity="0.25"/>
+<line x1="250.0" y1="40" x2="250.0" y2="220" stroke="#1d1d1b" stroke-opacity="0.25"/>
+<line x1="40" y1="197.5" x2="280" y2="197.5" stroke="#1d1d1b" stroke-opacity="0.25"/>
+<text x="160" y="30" font-size="13" text-anchor="middle" font-weight="700" fill="#1d1d1b">8×8 특성 맵 (큰 맵)</text>
+<text x="160" y="240" font-size="11" text-anchor="middle" fill="#6b6b66">셀이 작다 → 앵커가 작다 → 작은 물체(고양이)</text>
+<rect x="70.0" y="152.5" width="60.0" height="49.5" fill="none" stroke="#d9822b" stroke-width="2.5" stroke-dasharray="5 3"/>
+<rect x="400" y="40" width="240" height="180" fill="#eef3ea" stroke="#6b6b66"/>
+<ellipse cx="460" cy="162.4" rx="18.0" ry="14.399999999999999" fill="#c9a27a" stroke="#8a6a4a"/><polygon points="447.4,152.8 451.9,141.28 458.2,149.92000000000002" fill="#c9a27a" stroke="#8a6a4a"/><polygon points="472.6,152.8 468.1,141.28 461.8,149.92000000000002" fill="#c9a27a" stroke="#8a6a4a"/><circle cx="453.7" cy="160" r="1.7999999999999998" fill="#333"/><circle cx="466.3" cy="160" r="1.7999999999999998" fill="#333"/>
+<ellipse cx="560" cy="115.4" rx="43.2" ry="35.1" fill="#9c7b5c" stroke="#5e4630"/><ellipse cx="523.28" cy="112.7" rx="10.8" ry="24.3" fill="#6e5440"/><ellipse cx="596.72" cy="112.7" rx="10.8" ry="24.3" fill="#6e5440"/><circle cx="547.04" cy="107.3" r="4.050000000000001" fill="#222"/><circle cx="572.96" cy="107.3" r="4.050000000000001" fill="#222"/><ellipse cx="560" cy="123.5" rx="8.100000000000001" ry="5.4" fill="#222"/>
+<line x1="460.0" y1="40" x2="460.0" y2="220" stroke="#1d1d1b" stroke-opacity="0.25"/>
+<line x1="400" y1="85.0" x2="640" y2="85.0" stroke="#1d1d1b" stroke-opacity="0.25"/>
+<line x1="520.0" y1="40" x2="520.0" y2="220" stroke="#1d1d1b" stroke-opacity="0.25"/>
+<line x1="400" y1="130.0" x2="640" y2="130.0" stroke="#1d1d1b" stroke-opacity="0.25"/>
+<line x1="580.0" y1="40" x2="580.0" y2="220" stroke="#1d1d1b" stroke-opacity="0.25"/>
+<line x1="400" y1="175.0" x2="640" y2="175.0" stroke="#1d1d1b" stroke-opacity="0.25"/>
+<text x="520" y="30" font-size="13" text-anchor="middle" font-weight="700" fill="#1d1d1b">4×4 특성 맵 (작은 맵)</text>
+<text x="520" y="240" font-size="11" text-anchor="middle" fill="#6b6b66">셀이 크다 → 앵커가 크다 → 큰 물체(강아지)</text>
+<rect x="460" y="70" width="200" height="90" fill="none" stroke="#2f5d8a" stroke-width="2.5" stroke-dasharray="5 3"/>
+<text x="340" y="268" font-size="12" text-anchor="middle" fill="#1d1d1b">크기가 다른 특성 맵 여러 개로 크기가 다른 물체를 함께 찾는다 = <tspan font-weight="700">멀티스케일 탐지</tspan> (SSD의 가장 큰 특징)</text>
+</svg>

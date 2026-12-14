@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 190" role="img" aria-label="셀프 어텐션으로 지시대명사 해석">
+<rect x="20" y="120" width="39.5" height="30" rx="5" fill="#ffffff" stroke="#2f5d8a" stroke-width="1.5"/>
+<text x="39.75" y="140" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="700">The</text>
+<rect x="69.5" y="120" width="39.5" height="30" rx="5" fill="#ffffff" stroke="#2f5d8a" stroke-width="1.5"/>
+<text x="89.25" y="140" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="700">dog</text>
+<rect x="119.0" y="120" width="39.5" height="30" rx="5" fill="#ffffff" stroke="#2f5d8a" stroke-width="1.5"/>
+<text x="138.75" y="140" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="700">ate</text>
+<rect x="168.5" y="120" width="39.5" height="30" rx="5" fill="#ffffff" stroke="#2f5d8a" stroke-width="1.5"/>
+<text x="188.25" y="140" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="700">the</text>
+<rect x="218.0" y="120" width="56.5" height="30" rx="5" fill="#ffffff" stroke="#2f5d8a" stroke-width="1.5"/>
+<text x="246.25" y="140" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="700">apple</text>
+<rect x="284.5" y="120" width="73.5" height="30" rx="5" fill="#ffffff" stroke="#2f5d8a" stroke-width="1.5"/>
+<text x="321.25" y="140" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="700">because</text>
+<rect x="368.0" y="120" width="31.0" height="30" rx="5" fill="#f6e7c8" stroke="#d9822b" stroke-width="1.5"/>
+<text x="383.5" y="140" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="700">it</text>
+<rect x="409.0" y="120" width="39.5" height="30" rx="5" fill="#ffffff" stroke="#2f5d8a" stroke-width="1.5"/>
+<text x="428.75" y="140" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="700">was</text>
+<rect x="458.5" y="120" width="65.0" height="30" rx="5" fill="#ffffff" stroke="#2f5d8a" stroke-width="1.5"/>
+<text x="491.0" y="140" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="700">hungry</text>
+<path d="M383.5,118 Q211.625,39.2 39.75,118" fill="none" stroke="#c0504d" stroke-width="1.0" opacity="0.27"/>
+<path d="M383.5,118 Q236.375,15.2 89.25,118" fill="none" stroke="#c0504d" stroke-width="6.4" opacity="0.87"/>
+<path d="M383.5,118 Q261.125,38.0 138.75,118" fill="none" stroke="#c0504d" stroke-width="1.2" opacity="0.30"/>
+<path d="M383.5,118 Q285.875,39.2 188.25,118" fill="none" stroke="#c0504d" stroke-width="1.0" opacity="0.27"/>
+<path d="M383.5,118 Q314.875,34.0 246.25,118" fill="none" stroke="#c0504d" stroke-width="2.1" opacity="0.40"/>
+<path d="M383.5,118 Q352.375,38.8 321.25,118" fill="none" stroke="#c0504d" stroke-width="1.1" opacity="0.28"/>
+<path d="M383.5,118 Q406.125,39.2 428.75,118" fill="none" stroke="#c0504d" stroke-width="1.0" opacity="0.27"/>
+<path d="M383.5,118 Q437.25,38.8 491.0,118" fill="none" stroke="#c0504d" stroke-width="1.1" opacity="0.28"/>
+<text x="89.25" y="175" font-size="11.5" text-anchor="middle" fill="#c0504d" font-weight="700">가중치 큼 → ‘it’ = dog</text>
+<text x="20" y="22" font-size="12" text-anchor="start" fill="#1d1d1b" font-weight="700">셀프 어텐션: 입력 문장 안의 단어들 사이의 관계를 파악한다 (선 굵기 = 가중치, 예시 값)</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 275" role="img" aria-label="컬러 이미지에 3차원 필터 적용">
+<defs><marker id="a12" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6b6b66"/></marker></defs>
+<polygon points="30,70 50.0,50.0 190.0,50.0 170,70" fill="#ffffff" stroke="#2f5d8a" stroke-width="1.5" opacity="0.85"/>
+<polygon points="170,70 190.0,50.0 190.0,190.0 170,210" fill="#ffffff" stroke="#2f5d8a" stroke-width="1.5" opacity="0.7"/>
+<rect x="30" y="70" width="140" height="140" fill="#ffffff" stroke="#2f5d8a" stroke-width="1.5"/>
+<text x="100.0" y="228" font-size="12" text-anchor="middle" font-weight="700" fill="#1d1d1b">입력 32×32×3</text>
+<text x="100.0" y="244" font-size="11" text-anchor="middle" fill="#6b6b66">컬러 이미지</text>
+<polygon points="60,95 80.0,75.0 120.0,75.0 100,95" fill="#eaf0f6" stroke="#d9822b" stroke-width="1.5" opacity="0.85"/>
+<polygon points="100,95 120.0,75.0 120.0,115.0 100,135" fill="#eaf0f6" stroke="#d9822b" stroke-width="1.5" opacity="0.7"/>
+<rect x="60" y="95" width="40" height="40" fill="#eaf0f6" stroke="#d9822b" stroke-width="1.5"/>
+<polygon points="240,100 260.0,80.0 320.0,80.0 300,100" fill="#eaf0f6" stroke="#d9822b" stroke-width="1.5" opacity="0.85"/>
+<polygon points="300,100 320.0,80.0 320.0,140.0 300,160" fill="#eaf0f6" stroke="#d9822b" stroke-width="1.5" opacity="0.7"/>
+<rect x="240" y="100" width="60" height="60" fill="#eaf0f6" stroke="#d9822b" stroke-width="1.5"/>
+<text x="270.0" y="178" font-size="12" text-anchor="middle" font-weight="700" fill="#1d1d1b">필터 5×5×3</text>
+<text x="270.0" y="194" font-size="11" text-anchor="middle" fill="#6b6b66">가중치 75개 + 편향 1</text>
+<line x1="340" y1="130" x2="400" y2="130" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a12)"/>
+<text x="370" y="118" font-size="11" text-anchor="middle" fill="#6b6b66">내적+b, f</text>
+<polygon points="420,75 424.0,71.0 536.0,71.0 532,75" fill="#ffffff" stroke="#2f5d8a" stroke-width="1.5" opacity="0.85"/>
+<polygon points="532,75 536.0,71.0 536.0,183.0 532,187" fill="#ffffff" stroke="#2f5d8a" stroke-width="1.5" opacity="0.7"/>
+<rect x="420" y="75" width="112" height="112" fill="#ffffff" stroke="#2f5d8a" stroke-width="1.5"/>
+<text x="476.0" y="205" font-size="12" text-anchor="middle" font-weight="700" fill="#1d1d1b">특성 맵 28×28×1</text>
+<text x="476.0" y="221" font-size="11" text-anchor="middle" fill="#6b6b66">깊이는 항상 1</text>
+<rect x="420" y="75" width="12" height="12" fill="#d9822b"/>
+<text x="340" y="262" font-size="12" text-anchor="middle" fill="#1d1d1b">필터의 깊이 = 입력의 깊이(3). 한 위치에서 5×5×3 = 75개 칸의 내적 → <tspan font-weight="700">숫자 하나</tspan> · (32 − 5)/1 + 1 = 28</text>
+</svg>

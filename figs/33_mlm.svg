@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 282" role="img" aria-label="Masked LM 마스킹 규칙">
+<defs><marker id="a33m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6b6b66"/></marker></defs>
+<text x="20" y="22" font-size="12.5" text-anchor="start" fill="#1d1d1b" font-weight="700">Masked LM: 전처리에서 토큰의 15%를 골라 아래처럼 바꾸고, 원래 단어를 맞히게 한다</text>
+<rect x="20" y="110" width="140" height="40" rx="5" fill="#ffffff" stroke="#6b6b66" stroke-width="1.5"/><text x="90.0" y="134.0" font-size="11.5" text-anchor="middle" fill="#1d1d1b" font-weight="700">my dog is cute</text>
+<text x="90" y="168" font-size="10.5" text-anchor="middle" fill="#6b6b66">‘cute’가 15%에 선택됨</text>
+<line x1="160" y1="130" x2="230" y2="67" stroke="#c0504d" stroke-width="1.5" marker-end="url(#a33m)"/>
+<text x="205" y="58" font-size="11" text-anchor="middle" fill="#c0504d" font-weight="700">80%</text>
+<rect x="235" y="50" width="170" height="34" rx="5" fill="#ffffff" stroke="#c0504d" stroke-width="1.5"/><text x="320.0" y="71.0" font-size="11.5" text-anchor="middle" fill="#1d1d1b" font-weight="700">my dog is [MASK]</text>
+<text x="415" y="72" font-size="11" text-anchor="start" fill="#1d1d1b">[MASK]로 대체</text>
+<line x1="160" y1="130" x2="230" y2="137" stroke="#d9822b" stroke-width="1.5" marker-end="url(#a33m)"/>
+<text x="205" y="150" font-size="11" text-anchor="middle" fill="#d9822b" font-weight="700">10%</text>
+<rect x="235" y="120" width="170" height="34" rx="5" fill="#ffffff" stroke="#d9822b" stroke-width="1.5"/><text x="320.0" y="141.0" font-size="11.5" text-anchor="middle" fill="#1d1d1b" font-weight="700">my dog is you</text>
+<text x="415" y="142" font-size="11" text-anchor="start" fill="#1d1d1b">임의의 다른 토큰</text>
+<line x1="160" y1="130" x2="230" y2="207" stroke="#6aa84f" stroke-width="1.5" marker-end="url(#a33m)"/>
+<text x="205" y="220" font-size="11" text-anchor="middle" fill="#6aa84f" font-weight="700">10%</text>
+<rect x="235" y="190" width="170" height="34" rx="5" fill="#ffffff" stroke="#6aa84f" stroke-width="1.5"/><text x="320.0" y="211.0" font-size="11.5" text-anchor="middle" fill="#1d1d1b" font-weight="700">my dog is cute</text>
+<text x="415" y="212" font-size="11" text-anchor="start" fill="#1d1d1b">그대로 둠</text>
+<text x="20" y="250" font-size="11" text-anchor="start" fill="#1d1d1b">· 출력: 그 위치의 마지막 은닉 상태(768) → softmax(노드 수 = 어휘 크기 ≈ 3만) → 교차 엔트로피</text>
+<text x="20" y="270" font-size="11" text-anchor="start" fill="#1d1d1b">· 80/10/10을 쓰는 이유: 사전 학습에만 있고 미세 조정에는 없는 [MASK] 토큰의 불일치(mismatch) 완화</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 330" role="img" aria-label="BERT 구조와 과제별 출력 사용">
+<defs><marker id="a33" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6b6b66"/></marker></defs>
+<text x="90" y="318" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="700">[CLS]</text>
+<line x1="90" y1="304" x2="90" y2="282" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a33)"/>
+<text x="170" y="318" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="700">tok₁</text>
+<line x1="170" y1="304" x2="170" y2="282" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a33)"/>
+<text x="250" y="318" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="700">tok₂</text>
+<line x1="250" y1="304" x2="250" y2="282" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a33)"/>
+<text x="330" y="318" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="700">…</text>
+<line x1="330" y1="304" x2="330" y2="282" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a33)"/>
+<text x="410" y="318" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="700">[SEP]</text>
+<line x1="410" y1="304" x2="410" y2="282" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a33)"/>
+<rect x="50" y="240" width="400" height="40" rx="8" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="1.8"/>
+<text x="250" y="265" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="700">인코더 블록 1</text>
+<line x1="250" y1="240" x2="250" y2="222" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a33)"/>
+<rect x="50" y="180" width="400" height="40" rx="8" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="1.8"/>
+<text x="250" y="205" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="700">인코더 블록 2  ⋯</text>
+<line x1="250" y1="180" x2="250" y2="162" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a33)"/>
+<rect x="50" y="120" width="400" height="40" rx="8" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="1.8"/>
+<text x="250" y="145" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="700">인코더 블록 12</text>
+<text x="470" y="300" font-size="10.5" text-anchor="start" fill="#6b6b66">← 입력 임베딩(토큰마다 768)</text>
+<line x1="90" y1="120" x2="90" y2="96" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a33)"/>
+<rect x="68" y="66" width="44" height="28" rx="5" fill="#f6e7c8" stroke="#d9822b" stroke-width="1.5"/><text x="90.0" y="84.0" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="700">C</text>
+<line x1="170" y1="120" x2="170" y2="96" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a33)"/>
+<rect x="148" y="66" width="44" height="28" rx="5" fill="#ffffff" stroke="#6b6b66" stroke-width="1.5"/><text x="170.0" y="84.0" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="700">T₁</text>
+<line x1="250" y1="120" x2="250" y2="96" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a33)"/>
+<rect x="228" y="66" width="44" height="28" rx="5" fill="#ffffff" stroke="#6b6b66" stroke-width="1.5"/><text x="250.0" y="84.0" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="700">T₂</text>
+<line x1="330" y1="120" x2="330" y2="96" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a33)"/>
+<rect x="308" y="66" width="44" height="28" rx="5" fill="#ffffff" stroke="#6b6b66" stroke-width="1.5"/><text x="330.0" y="84.0" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="700">…</text>
+<line x1="410" y1="120" x2="410" y2="96" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a33)"/>
+<rect x="388" y="66" width="44" height="28" rx="5" fill="#ffffff" stroke="#6b6b66" stroke-width="1.5"/><text x="410.0" y="84.0" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="700">T_n</text>
+<text x="250" y="56" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="700">마지막 블록의 은닉 상태 (토큰마다 768차원)</text>
+<path d="M90,66 C90,30 470,30 500,52" fill="none" stroke="#d9822b" stroke-width="1.8" marker-end="url(#a33)"/>
+<rect x="500" y="40" width="185" height="38" rx="5" fill="#f6e7c8" stroke="#d9822b" stroke-width="1.5"/><text x="592.5" y="63.0" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="700">문서 분류·NLI·NSP</text>
+<text x="592" y="94" font-size="10.5" text-anchor="middle" fill="#d9822b">[CLS]의 C만 사용</text>
+<line x1="452" y1="80" x2="500" y2="135" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a33)"/>
+<rect x="500" y="122" width="185" height="38" rx="5" fill="#ffffff" stroke="#6aa84f" stroke-width="1.5"/><text x="592.5" y="145.0" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="700">NER·MLM (토큰 분류)</text>
+<text x="592" y="176" font-size="10.5" text-anchor="middle" fill="#6aa84f">각 토큰의 Tᵢ 사용</text>
+<text x="470" y="222" font-size="11" text-anchor="start" fill="#1d1d1b">Base: L=12, H=768, A=12, 110M</text>
+<text x="470" y="242" font-size="11" text-anchor="start" fill="#1d1d1b">Large: L=24, H=1024, A=16, 340M</text>
+<text x="470" y="262" font-size="10.5" text-anchor="start" fill="#6b6b66">(Transformer: 6, 512, 8)</text>
+</svg>

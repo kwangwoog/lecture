@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" role="img" aria-label="얕은 신경망과 심층 신경망 비교">
+<g stroke="#e4e3de" stroke-width="1.2">
+<!-- shallow: x=60,150,240 -->
+<path d="M60 70L150 55M60 70L150 105M60 70L150 155M60 130L150 55M60 130L150 105M60 130L150 155M150 55L240 100M150 105L240 100M150 155L240 100"/>
+<!-- deep: x=360,430,500,570 -->
+<path d="M360 70L430 55M360 70L430 105M360 70L430 155M360 130L430 55M360 130L430 105M360 130L430 155
+M430 55L500 55M430 55L500 105M430 55L500 155M430 105L500 55M430 105L500 105M430 105L500 155M430 155L500 55M430 155L500 105M430 155L500 155
+M500 55L570 100M500 105L570 100M500 155L570 100"/>
+</g>
+<g stroke="#2f5d8a" stroke-width="2" fill="#ffffff">
+<circle cx="60" cy="70" r="12"/><circle cx="60" cy="130" r="12"/>
+<circle cx="240" cy="100" r="12"/>
+<circle cx="360" cy="70" r="12"/><circle cx="360" cy="130" r="12"/>
+<circle cx="570" cy="100" r="12"/>
+</g>
+<g stroke="#2f5d8a" stroke-width="2" fill="#eaf0f6">
+<circle cx="150" cy="55" r="12"/><circle cx="150" cy="105" r="12"/><circle cx="150" cy="155" r="12"/>
+<circle cx="430" cy="55" r="12"/><circle cx="430" cy="105" r="12"/><circle cx="430" cy="155" r="12"/>
+<circle cx="500" cy="55" r="12"/><circle cx="500" cy="105" r="12"/><circle cx="500" cy="155" r="12"/>
+</g>
+<g text-anchor="middle" fill="#1d1d1b">
+<text x="150" y="25" font-size="15" font-weight="700">얕은 신경망 (shallow)</text>
+<text x="465" y="25" font-size="15" font-weight="700">심층 신경망 (deep) = 딥러닝</text>
+<text x="150" y="195" font-size="13" fill="#6b6b66">은닉층 1개</text>
+<text x="465" y="195" font-size="13" fill="#6b6b66">은닉층 2개 이상 (요즘은 수백 개까지)</text>
+<text x="320" y="222" font-size="12" fill="#6b6b66">색칠된 노드 = 은닉 노드: 정답 예측에 필요한 정보를 단계적으로 추출</text>
+</g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 280" role="img" aria-label="사전학습 모형을 쓰는 방법">
+<defs><marker id="a14u" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6b6b66"/></marker></defs>
+<rect x="240" y="10" width="200" height="44" rx="7" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="2"/><text x="340.0" y="32.0" font-size="12" font-weight="700" text-anchor="middle" fill="#1d1d1b">이미지 분류</text><text x="340.0" y="48.0" font-size="10" text-anchor="middle" fill="#6b6b66">어떤 방법을 쓸까?</text>
+<line x1="300" y1="54" x2="150" y2="90" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a14u)"/>
+<line x1="380" y1="54" x2="520" y2="90" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a14u)"/>
+<rect x="40" y="92" width="220" height="56" rx="7" fill="#ffffff" stroke="#6b6b66" stroke-width="2"/><text x="150.0" y="120.0" font-size="12" font-weight="700" text-anchor="middle" fill="#1d1d1b">① 직접 만들어 처음부터 학습</text><text x="150.0" y="136.0" font-size="10" text-anchor="middle" fill="#6b6b66">정교한 모형 만들기 어려움 · 데이터·시간 많이 필요</text>
+<rect x="420" y="92" width="220" height="56" rx="7" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="2"/><text x="530.0" y="120.0" font-size="12" font-weight="700" text-anchor="middle" fill="#1d1d1b">② 사전학습 모형 사용</text><text x="530.0" y="136.0" font-size="10" text-anchor="middle" fill="#6b6b66">실무에서 주로 사용</text>
+<line x1="480" y1="148" x2="380" y2="182" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a14u)"/>
+<line x1="580" y1="148" x2="580" y2="182" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a14u)"/>
+<rect x="270" y="184" width="200" height="70" rx="7" fill="#ffffff" stroke="#6aa84f" stroke-width="2"/><text x="370.0" y="219.0" font-size="12" font-weight="700" text-anchor="middle" fill="#1d1d1b">②-a 그대로 사용</text><text x="370.0" y="235.0" font-size="10" text-anchor="middle" fill="#6b6b66">구조·파라미터 변경 없음</text>
+<text x="370" y="270" font-size="11" text-anchor="middle" fill="#6aa84f">내 과제가 사전학습 과제와 거의 같을 때</text>
+<rect x="490" y="184" width="180" height="70" rx="7" fill="#ffffff" stroke="#d9822b" stroke-width="2"/><text x="580.0" y="219.0" font-size="12" font-weight="700" text-anchor="middle" fill="#1d1d1b">②-b 전이학습</text><text x="580.0" y="235.0" font-size="10" text-anchor="middle" fill="#6b6b66">구조 일부 변경 / 파라미터 일부·전체 재학습</text>
+<text x="580" y="270" font-size="11" text-anchor="middle" fill="#d9822b">과제가 다를 때</text>
+</svg>

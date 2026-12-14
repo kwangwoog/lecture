@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 260" role="img" aria-label="평탄화로 인한 공간 정보 손실">
+<defs><marker id="a11" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6b6b66"/></marker></defs>
+<rect x="40" y="60" width="46" height="46" fill="#ffffff" stroke="#e4e3de"/>
+<text x="63.0" y="88.0" font-size="15" text-anchor="middle" fill="#1d1d1b">a</text>
+<rect x="86" y="60" width="46" height="46" fill="#ffffff" stroke="#e4e3de"/>
+<text x="109.0" y="88.0" font-size="15" text-anchor="middle" fill="#1d1d1b">b</text>
+<rect x="132" y="60" width="46" height="46" fill="#ffffff" stroke="#e4e3de"/>
+<text x="155.0" y="88.0" font-size="15" text-anchor="middle" fill="#1d1d1b">c</text>
+<rect x="40" y="106" width="46" height="46" fill="#ffffff" stroke="#e4e3de"/>
+<text x="63.0" y="134.0" font-size="15" text-anchor="middle" fill="#1d1d1b">d</text>
+<rect x="86" y="106" width="46" height="46" fill="#ffffff" stroke="#e4e3de"/>
+<text x="109.0" y="134.0" font-size="15" text-anchor="middle" fill="#1d1d1b">e</text>
+<rect x="132" y="106" width="46" height="46" fill="#ffffff" stroke="#e4e3de"/>
+<text x="155.0" y="134.0" font-size="15" text-anchor="middle" fill="#1d1d1b">f</text>
+<rect x="40" y="152" width="46" height="46" fill="#ffffff" stroke="#e4e3de"/>
+<text x="63.0" y="180.0" font-size="15" text-anchor="middle" fill="#1d1d1b">g</text>
+<rect x="86" y="152" width="46" height="46" fill="#ffffff" stroke="#e4e3de"/>
+<text x="109.0" y="180.0" font-size="15" text-anchor="middle" fill="#1d1d1b">h</text>
+<rect x="132" y="152" width="46" height="46" fill="#ffffff" stroke="#e4e3de"/>
+<text x="155.0" y="180.0" font-size="15" text-anchor="middle" fill="#1d1d1b">i</text>
+<rect x="86" y="106" width="46" height="46" fill="none" stroke="#c0504d" stroke-width="3"/>
+<rect x="90" y="64" width="38" height="38" fill="none" stroke="#d9822b" stroke-width="2" stroke-dasharray="4 3"/>
+<rect x="44" y="110" width="38" height="38" fill="none" stroke="#d9822b" stroke-width="2" stroke-dasharray="4 3"/>
+<rect x="136" y="110" width="38" height="38" fill="none" stroke="#d9822b" stroke-width="2" stroke-dasharray="4 3"/>
+<rect x="90" y="156" width="38" height="38" fill="none" stroke="#d9822b" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="109" y="40" font-size="13" text-anchor="middle" font-weight="700" fill="#1d1d1b">2차원 이미지</text>
+<text x="109" y="222" font-size="11" text-anchor="middle" fill="#6b6b66">e의 위·아래·좌·우 이웃: b, h, d, f</text>
+<line x1="190" y1="129" x2="240" y2="129" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a11)"/>
+<rect x="250" y="108" width="44" height="42" fill="#ffffff" stroke="#e4e3de" stroke-width="1"/>
+<text x="272" y="135" font-size="15" text-anchor="middle" fill="#1d1d1b">a</text>
+<rect x="294" y="108" width="44" height="42" fill="#ffffff" stroke="#d9822b" stroke-width="3"/>
+<text x="316" y="135" font-size="15" text-anchor="middle" fill="#1d1d1b">b</text>
+<rect x="338" y="108" width="44" height="42" fill="#ffffff" stroke="#e4e3de" stroke-width="1"/>
+<text x="360" y="135" font-size="15" text-anchor="middle" fill="#1d1d1b">c</text>
+<rect x="382" y="108" width="44" height="42" fill="#ffffff" stroke="#d9822b" stroke-width="3"/>
+<text x="404" y="135" font-size="15" text-anchor="middle" fill="#1d1d1b">d</text>
+<rect x="426" y="108" width="44" height="42" fill="#ffffff" stroke="#c0504d" stroke-width="3"/>
+<text x="448" y="135" font-size="15" text-anchor="middle" fill="#1d1d1b">e</text>
+<rect x="470" y="108" width="44" height="42" fill="#ffffff" stroke="#d9822b" stroke-width="3"/>
+<text x="492" y="135" font-size="15" text-anchor="middle" fill="#1d1d1b">f</text>
+<rect x="514" y="108" width="44" height="42" fill="#ffffff" stroke="#e4e3de" stroke-width="1"/>
+<text x="536" y="135" font-size="15" text-anchor="middle" fill="#1d1d1b">g</text>
+<rect x="558" y="108" width="44" height="42" fill="#ffffff" stroke="#d9822b" stroke-width="3"/>
+<text x="580" y="135" font-size="15" text-anchor="middle" fill="#1d1d1b">h</text>
+<rect x="602" y="108" width="44" height="42" fill="#ffffff" stroke="#e4e3de" stroke-width="1"/>
+<text x="624" y="135" font-size="15" text-anchor="middle" fill="#1d1d1b">i</text>
+<path d="M294 152 C 294 190, 426 190, 426 152" fill="none" stroke="#d9822b" stroke-width="1.5"/>
+<text x="360" y="200" font-size="11" text-anchor="middle" fill="#d9822b">b와 e: 3칸 떨어짐</text>
+<path d="M426 152 C 426 190, 558 190, 558 152" fill="none" stroke="#d9822b" stroke-width="1.5"/>
+<text x="492" y="218" font-size="11" text-anchor="middle" fill="#d9822b">e와 h: 3칸 떨어짐</text>
+<text x="446" y="88" font-size="13" text-anchor="middle" font-weight="700" fill="#1d1d1b">FNN 입력용 1차원 벡터</text>
+<text x="340" y="248" font-size="12" text-anchor="middle" fill="#1d1d1b">위아래로 붙어 있던 픽셀이 떨어지고, 행의 끝과 다음 행의 처음이 붙는다 → <tspan font-weight="700">공간 정보 손실</tspan></text>
+</svg>

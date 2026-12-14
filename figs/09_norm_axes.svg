@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 260" role="img" aria-label="배치 정규화와 레이어 정규화가 정규화하는 방향">
+<text x="160" y="24" font-size="14" font-weight="700" text-anchor="middle" fill="#1d1d1b">배치 정규화 (Batch Norm)</text>
+<rect x="60" y="60" width="40" height="28" fill="#ffffff" stroke="#e4e3de" stroke-width="1"/>
+<rect x="100" y="60" width="40" height="28" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="2"/>
+<rect x="140" y="60" width="40" height="28" fill="#ffffff" stroke="#e4e3de" stroke-width="1"/>
+<rect x="180" y="60" width="40" height="28" fill="#ffffff" stroke="#e4e3de" stroke-width="1"/>
+<rect x="220" y="60" width="40" height="28" fill="#ffffff" stroke="#e4e3de" stroke-width="1"/>
+<rect x="60" y="88" width="40" height="28" fill="#ffffff" stroke="#e4e3de" stroke-width="1"/>
+<rect x="100" y="88" width="40" height="28" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="2"/>
+<rect x="140" y="88" width="40" height="28" fill="#ffffff" stroke="#e4e3de" stroke-width="1"/>
+<rect x="180" y="88" width="40" height="28" fill="#ffffff" stroke="#e4e3de" stroke-width="1"/>
+<rect x="220" y="88" width="40" height="28" fill="#ffffff" stroke="#e4e3de" stroke-width="1"/>
+<rect x="60" y="116" width="40" height="28" fill="#ffffff" stroke="#e4e3de" stroke-width="1"/>
+<rect x="100" y="116" width="40" height="28" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="2"/>
+<rect x="140" y="116" width="40" height="28" fill="#ffffff" stroke="#e4e3de" stroke-width="1"/>
+<rect x="180" y="116" width="40" height="28" fill="#ffffff" stroke="#e4e3de" stroke-width="1"/>
+<rect x="220" y="116" width="40" height="28" fill="#ffffff" stroke="#e4e3de" stroke-width="1"/>
+<rect x="60" y="144" width="40" height="28" fill="#ffffff" stroke="#e4e3de" stroke-width="1"/>
+<rect x="100" y="144" width="40" height="28" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="2"/>
+<rect x="140" y="144" width="40" height="28" fill="#ffffff" stroke="#e4e3de" stroke-width="1"/>
+<rect x="180" y="144" width="40" height="28" fill="#ffffff" stroke="#e4e3de" stroke-width="1"/>
+<rect x="220" y="144" width="40" height="28" fill="#ffffff" stroke="#e4e3de" stroke-width="1"/>
+<rect x="60" y="172" width="40" height="28" fill="#ffffff" stroke="#e4e3de" stroke-width="1"/>
+<rect x="100" y="172" width="40" height="28" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="2"/>
+<rect x="140" y="172" width="40" height="28" fill="#ffffff" stroke="#e4e3de" stroke-width="1"/>
+<rect x="180" y="172" width="40" height="28" fill="#ffffff" stroke="#e4e3de" stroke-width="1"/>
+<rect x="220" y="172" width="40" height="28" fill="#ffffff" stroke="#e4e3de" stroke-width="1"/>
+<text x="54" y="132.8" font-size="11" text-anchor="end" fill="#6b6b66" transform="rotate(-90 54 132.8)">관측치 (배치)</text>
+<text x="160.0" y="52" font-size="11" text-anchor="middle" fill="#6b6b66">노드(피처) →</text>
+<rect x="100" y="60" width="40" height="140" fill="none" stroke="#d9822b" stroke-width="3"/>
+<text x="160" y="224" font-size="12" text-anchor="middle" fill="#1d1d1b">같은 노드에 대해 배치 안 관측치들의 평균·분산으로</text>
+<text x="160" y="242" font-size="12" text-anchor="middle" fill="#6b6b66">주로 이미지(CNN)에서 사용</text>
+<text x="500" y="24" font-size="14" font-weight="700" text-anchor="middle" fill="#1d1d1b">레이어 정규화 (Layer Norm)</text>
+<rect x="400" y="60" width="40" height="28" fill="#ffffff" stroke="#e4e3de" stroke-width="1"/>
+<rect x="440" y="60" width="40" height="28" fill="#ffffff" stroke="#e4e3de" stroke-width="1"/>
+<rect x="480" y="60" width="40" height="28" fill="#ffffff" stroke="#e4e3de" stroke-width="1"/>
+<rect x="520" y="60" width="40" height="28" fill="#ffffff" stroke="#e4e3de" stroke-width="1"/>
+<rect x="560" y="60" width="40" height="28" fill="#ffffff" stroke="#e4e3de" stroke-width="1"/>
+<rect x="400" y="88" width="40" height="28" fill="#ffffff" stroke="#e4e3de" stroke-width="1"/>
+<rect x="440" y="88" width="40" height="28" fill="#ffffff" stroke="#e4e3de" stroke-width="1"/>
+<rect x="480" y="88" width="40" height="28" fill="#ffffff" stroke="#e4e3de" stroke-width="1"/>
+<rect x="520" y="88" width="40" height="28" fill="#ffffff" stroke="#e4e3de" stroke-width="1"/>
+<rect x="560" y="88" width="40" height="28" fill="#ffffff" stroke="#e4e3de" stroke-width="1"/>
+<rect x="400" y="116" width="40" height="28" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="2"/>
+<rect x="440" y="116" width="40" height="28" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="2"/>
+<rect x="480" y="116" width="40" height="28" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="2"/>
+<rect x="520" y="116" width="40" height="28" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="2"/>
+<rect x="560" y="116" width="40" height="28" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="2"/>
+<rect x="400" y="144" width="40" height="28" fill="#ffffff" stroke="#e4e3de" stroke-width="1"/>
+<rect x="440" y="144" width="40" height="28" fill="#ffffff" stroke="#e4e3de" stroke-width="1"/>
+<rect x="480" y="144" width="40" height="28" fill="#ffffff" stroke="#e4e3de" stroke-width="1"/>
+<rect x="520" y="144" width="40" height="28" fill="#ffffff" stroke="#e4e3de" stroke-width="1"/>
+<rect x="560" y="144" width="40" height="28" fill="#ffffff" stroke="#e4e3de" stroke-width="1"/>
+<rect x="400" y="172" width="40" height="28" fill="#ffffff" stroke="#e4e3de" stroke-width="1"/>
+<rect x="440" y="172" width="40" height="28" fill="#ffffff" stroke="#e4e3de" stroke-width="1"/>
+<rect x="480" y="172" width="40" height="28" fill="#ffffff" stroke="#e4e3de" stroke-width="1"/>
+<rect x="520" y="172" width="40" height="28" fill="#ffffff" stroke="#e4e3de" stroke-width="1"/>
+<rect x="560" y="172" width="40" height="28" fill="#ffffff" stroke="#e4e3de" stroke-width="1"/>
+<text x="394" y="132.8" font-size="11" text-anchor="end" fill="#6b6b66" transform="rotate(-90 394 132.8)">관측치 (배치)</text>
+<text x="500.0" y="52" font-size="11" text-anchor="middle" fill="#6b6b66">노드(피처) →</text>
+<rect x="400" y="116" width="200" height="28" fill="none" stroke="#d9822b" stroke-width="3"/>
+<text x="500" y="224" font-size="12" text-anchor="middle" fill="#1d1d1b">같은 관측치에 대해 층 안 노드들의 평균·분산으로</text>
+<text x="500" y="242" font-size="12" text-anchor="middle" fill="#6b6b66">주로 텍스트, 트랜스포머에서 사용</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 290" role="img" aria-label="교사 강요와 shifted right 입력">
+<defs><marker id="a32" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6b6b66"/></marker></defs>
+<defs><marker id="a32r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#c0504d"/></marker></defs>
+<text x="20" y="22" font-size="13" text-anchor="start" fill="#1d1d1b" font-weight="700">교사 강요(teacher forcing): 학습 때 디코더 입력으로 예측값이 아닌 정답을 쓴다</text>
+<rect x="150" y="120" width="100" height="36" rx="6" fill="#efe9f8" stroke="#8e7cc3" stroke-width="1.8"/><text x="200.0" y="142.0" font-size="11.5" text-anchor="middle" fill="#1d1d1b" font-weight="700">디코더</text>
+<line x1="200" y1="196" x2="200" y2="158" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a32)"/>
+<rect x="160" y="198" width="80" height="28" rx="5" fill="#eaf0f6" stroke="#2f5d8a"/>
+<text x="200" y="217" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="700">&lt;sos&gt;</text>
+<line x1="200" y1="120" x2="200" y2="86" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a32)"/>
+<text x="200" y="76" font-size="12" text-anchor="middle" fill="#6aa84f" font-weight="700">today</text>
+<path d="M230,72 C265,72 262,212 287,212" fill="none" stroke="#6aa84f" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#a32)"/>
+<rect x="280" y="120" width="100" height="36" rx="6" fill="#efe9f8" stroke="#8e7cc3" stroke-width="1.8"/><text x="330.0" y="142.0" font-size="11.5" text-anchor="middle" fill="#1d1d1b" font-weight="700">디코더</text>
+<line x1="330" y1="196" x2="330" y2="158" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a32)"/>
+<rect x="290" y="198" width="80" height="28" rx="5" fill="#eaf0f6" stroke="#2f5d8a"/>
+<text x="330" y="217" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="700">today</text>
+<line x1="330" y1="120" x2="330" y2="86" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a32)"/>
+<text x="330" y="76" font-size="12" text-anchor="middle" fill="#6aa84f" font-weight="700">is</text>
+<path d="M360,72 C395,72 392,212 417,212" fill="none" stroke="#6aa84f" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#a32)"/>
+<rect x="410" y="120" width="100" height="36" rx="6" fill="#efe9f8" stroke="#8e7cc3" stroke-width="1.8"/><text x="460.0" y="142.0" font-size="11.5" text-anchor="middle" fill="#1d1d1b" font-weight="700">디코더</text>
+<line x1="460" y1="196" x2="460" y2="158" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a32)"/>
+<rect x="420" y="198" width="80" height="28" rx="5" fill="#eaf0f6" stroke="#2f5d8a"/>
+<text x="460" y="217" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="700">is</text>
+<line x1="460" y1="120" x2="460" y2="86" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a32)"/>
+<text x="460" y="76" font-size="12" text-anchor="middle" fill="#6aa84f" font-weight="700">Friday</text>
+<path d="M490,72 C525,72 522,212 547,212" fill="none" stroke="#6aa84f" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#a32)"/>
+<rect x="540" y="120" width="100" height="36" rx="6" fill="#efe9f8" stroke="#8e7cc3" stroke-width="1.8"/><text x="590.0" y="142.0" font-size="11.5" text-anchor="middle" fill="#1d1d1b" font-weight="700">디코더</text>
+<line x1="590" y1="196" x2="590" y2="158" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a32)"/>
+<rect x="550" y="198" width="80" height="28" rx="5" fill="#eaf0f6" stroke="#2f5d8a"/>
+<text x="590" y="217" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="700">Friday</text>
+<line x1="590" y1="120" x2="590" y2="86" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a32)"/>
+<text x="590" y="76" font-size="12" text-anchor="middle" fill="#6aa84f" font-weight="700">&lt;eos&gt;</text>
+<text x="20" y="76" font-size="11.5" text-anchor="start" fill="#6aa84f" font-weight="700">정답(목표)</text>
+<text x="20" y="217" font-size="11.5" text-anchor="start" fill="#2f5d8a" font-weight="700">디코더 입력</text>
+<text x="20" y="233" font-size="10.5" text-anchor="start" fill="#6b6b66">= 정답을 오른쪽으로</text>
+<text x="20" y="247" font-size="10.5" text-anchor="start" fill="#6b6b66">한 칸 (shifted right)</text>
+<text x="150" y="275" font-size="11" text-anchor="start" fill="#c0504d">실제 예측이 yesterday처럼 틀려도, 다음 단계 입력은 정답 단어(today)를 쓴다 → 잘못된 예측이 이어지지 않는다</text>
+</svg>

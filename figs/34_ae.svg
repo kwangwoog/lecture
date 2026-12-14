@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 304" role="img" aria-label="오토인코더 구조">
+<defs><marker id="a34" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6b6b66"/></marker></defs>
+<path d="M132,75.0 L168,75.0 L168,225.0 L132,225.0 Z" fill="#ffffff" stroke="#2f5d8a" stroke-width="1.8"/>
+<text x="150" y="154" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="700">784</text>
+<text x="150" y="243.0" font-size="11.5" text-anchor="middle" fill="#2f5d8a" font-weight="700">입력 x</text>
+<path d="M222,100.0 L258,100.0 L258,200.0 L222,200.0 Z" fill="#ffffff" stroke="#2f5d8a" stroke-width="1.8"/>
+<text x="240" y="154" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="700">128</text>
+<path d="M312,128.0 L348,128.0 L348,172.0 L312,172.0 Z" fill="#f6e7c8" stroke="#d9822b" stroke-width="1.8"/>
+<text x="330" y="154" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="700">32</text>
+<text x="330" y="190.0" font-size="11.5" text-anchor="middle" fill="#d9822b" font-weight="700">코드 z</text>
+<path d="M402,100.0 L438,100.0 L438,200.0 L402,200.0 Z" fill="#ffffff" stroke="#8e7cc3" stroke-width="1.8"/>
+<text x="420" y="154" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="700">128</text>
+<path d="M492,75.0 L528,75.0 L528,225.0 L492,225.0 Z" fill="#ffffff" stroke="#8e7cc3" stroke-width="1.8"/>
+<text x="510" y="154" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="700">784</text>
+<text x="510" y="243.0" font-size="11.5" text-anchor="middle" fill="#8e7cc3" font-weight="700">출력 x̂</text>
+<path d="M168,75.0 L222,100.0 M168,225.0 L222,200.0" stroke="#e4e3de" stroke-width="1.2" fill="none"/>
+<path d="M258,100.0 L312,128.0 M258,200.0 L312,172.0" stroke="#e4e3de" stroke-width="1.2" fill="none"/>
+<path d="M348,128.0 L402,100.0 M348,172.0 L402,200.0" stroke="#e4e3de" stroke-width="1.2" fill="none"/>
+<path d="M438,100.0 L492,75.0 M438,200.0 L492,225.0" stroke="#e4e3de" stroke-width="1.2" fill="none"/>
+<rect x="120" y="40" width="200" height="26" rx="5" fill="#eaf0f6" stroke="#2f5d8a"/><text x="220" y="58" font-size="11.5" text-anchor="middle" fill="#2f5d8a" font-weight="700">인코더: 차원 축소</text>
+<rect x="340" y="40" width="200" height="26" rx="5" fill="#efe9f8" stroke="#8e7cc3"/><text x="440" y="58" font-size="11.5" text-anchor="middle" fill="#8e7cc3" font-weight="700">디코더: 복원(생성)</text>
+<rect x="20" y="108" width="84" height="84" fill="#000"/>
+<rect x="44" y="114" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="50" y="114" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="56" y="114" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="62" y="114" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="68" y="114" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="74" y="114" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="38" y="120" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="44" y="120" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="50" y="120" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="56" y="120" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="62" y="120" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="68" y="120" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="74" y="120" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="80" y="120" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="32" y="126" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="38" y="126" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="74" y="126" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="80" y="126" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="86" y="126" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="80" y="132" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="86" y="132" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="74" y="138" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="80" y="138" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="86" y="138" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="50" y="144" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="56" y="144" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="62" y="144" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="68" y="144" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="74" y="144" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="50" y="150" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="56" y="150" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="62" y="150" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="68" y="150" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="74" y="150" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="80" y="150" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="80" y="156" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="86" y="156" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="86" y="162" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="92" y="162" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="32" y="168" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="38" y="168" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="80" y="168" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="86" y="168" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="92" y="168" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="32" y="174" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="38" y="174" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="44" y="174" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="50" y="174" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="56" y="174" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="62" y="174" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="68" y="174" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="74" y="174" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="80" y="174" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="86" y="174" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="38" y="180" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="44" y="180" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="50" y="180" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="56" y="180" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="62" y="180" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="68" y="180" width="6" height="6" fill="rgb(255,255,255)"/>
+<rect x="74" y="180" width="6" height="6" fill="rgb(255,255,255)"/>
+<line x1="106" y1="150" x2="128" y2="150" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a34)"/>
+<rect x="556" y="108" width="84" height="84" fill="#000"/>
+<rect x="580" y="114" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="586" y="114" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="592" y="114" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="598" y="114" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="604" y="114" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="610" y="114" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="574" y="120" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="580" y="120" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="586" y="120" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="592" y="120" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="598" y="120" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="604" y="120" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="610" y="120" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="616" y="120" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="568" y="126" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="574" y="126" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="610" y="126" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="616" y="126" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="622" y="126" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="616" y="132" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="622" y="132" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="610" y="138" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="616" y="138" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="622" y="138" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="586" y="144" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="592" y="144" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="598" y="144" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="604" y="144" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="610" y="144" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="586" y="150" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="592" y="150" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="598" y="150" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="604" y="150" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="610" y="150" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="616" y="150" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="616" y="156" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="622" y="156" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="622" y="162" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="628" y="162" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="568" y="168" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="574" y="168" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="616" y="168" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="622" y="168" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="628" y="168" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="568" y="174" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="574" y="174" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="580" y="174" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="586" y="174" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="592" y="174" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="598" y="174" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="604" y="174" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="610" y="174" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="616" y="174" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="622" y="174" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="574" y="180" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="580" y="180" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="586" y="180" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="592" y="180" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="598" y="180" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="604" y="180" width="6" height="6" fill="rgb(234,234,234)"/>
+<rect x="610" y="180" width="6" height="6" fill="rgb(234,234,234)"/>
+<line x1="532" y1="150" x2="552" y2="150" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a34)"/>
+<text x="63" y="212" font-size="10.5" text-anchor="middle" fill="#6b6b66">28×28 → 784</text>
+<text x="598" y="212" font-size="10.5" text-anchor="middle" fill="#6b6b66">복원된 이미지</text>
+<text x="20" y="272" font-size="11.5" text-anchor="start" fill="#1d1d1b">· 정답 = 입력 자신: 비용 = MSE(x, x̂) 또는 교차 엔트로피 → 레이블 불필요(self-supervised)</text>
+<text x="20" y="292" font-size="11.5" text-anchor="start" fill="#1d1d1b">· 학습 후 인코더만 떼어 내 32차원 코드(잠재 벡터)를 유사도·군집·분류에 사용 (은닉층 크기 128은 예시)</text>
+</svg>

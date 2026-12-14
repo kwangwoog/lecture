@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 250" role="img" aria-label="연쇄법칙: 가중치 변화가 비용함수에 전달되는 경로와 역방향 계산">
+<defs>
+<marker id="a04c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#2f5d8a"/></marker>
+<marker id="a04b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#d9822b"/></marker>
+</defs>
+<text x="340" y="24" font-size="13" text-anchor="middle" fill="#6b6b66">순방향: w가 바뀌면 → z가 바뀌고 → ŷ가 바뀌고 → J가 바뀐다</text>
+<g font-size="15" text-anchor="middle" font-weight="700" fill="#1d1d1b">
+<rect x="30" y="70" width="110" height="50" rx="10" fill="#eaf0f6" stroke="#d9822b" stroke-width="2"/><text x="85" y="101">w₁⁽²⁾</text>
+<rect x="200" y="70" width="110" height="50" rx="10" fill="#ffffff" stroke="#2f5d8a" stroke-width="2"/><text x="255" y="101">zᵒᵘᵗ</text>
+<rect x="370" y="70" width="110" height="50" rx="10" fill="#ffffff" stroke="#2f5d8a" stroke-width="2"/><text x="425" y="101">ŷ</text>
+<rect x="540" y="70" width="110" height="50" rx="10" fill="#ffffff" stroke="#2f5d8a" stroke-width="2"/><text x="595" y="101">J</text>
+</g>
+<g stroke="#2f5d8a" stroke-width="2" marker-end="url(#a04c)">
+<line x1="140" y1="85" x2="198" y2="85"/><line x1="310" y1="85" x2="368" y2="85"/><line x1="480" y1="85" x2="538" y2="85"/>
+</g>
+<g stroke="#d9822b" stroke-width="2" marker-end="url(#a04b)" stroke-dasharray="5 3">
+<line x1="538" y1="108" x2="482" y2="108"/><line x1="368" y1="108" x2="312" y2="108"/><line x1="198" y1="108" x2="142" y2="108"/>
+</g>
+<g font-size="12" text-anchor="middle" fill="#1d1d1b">
+<text x="170" y="62">zᵒᵘᵗ = w₁⁽²⁾h₁ + w₂⁽²⁾h₂</text><text x="340" y="62">ŷ = σ(zᵒᵘᵗ)</text><text x="510" y="62">J = ½(y − ŷ)²</text>
+</g>
+<g font-size="13" text-anchor="middle" fill="#d9822b" font-weight="700">
+<text x="510" y="146">∂J/∂ŷ</text><text x="510" y="164" font-size="12">= ŷ − y</text>
+<text x="340" y="146">∂ŷ/∂zᵒᵘᵗ</text><text x="340" y="164" font-size="12">= ŷ(1 − ŷ)</text>
+<text x="170" y="146">∂zᵒᵘᵗ/∂w₁⁽²⁾</text><text x="170" y="164" font-size="12">= h₁</text>
+</g>
+<text x="340" y="200" font-size="15" text-anchor="middle" fill="#1d1d1b">∂J/∂w₁⁽²⁾ = (ŷ − y) · ŷ(1 − ŷ) · h₁</text>
+<text x="340" y="228" font-size="12" text-anchor="middle" fill="#6b6b66">역방향(점선): 뒤(J)에서부터 앞쪽으로 미분값을 곱해 나간다 → 오차 역전파 (backpropagation)</text>
+</svg>

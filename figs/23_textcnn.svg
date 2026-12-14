@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 306" role="img" aria-label="텍스트에 적용한 1차원 합성곱">
+<defs><marker id="a23c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6b6b66"/></marker></defs>
+<text x="112" y="65" font-size="11" text-anchor="end" fill="#1d1d1b">the</text>
+<rect x="120" y="50" width="35" height="22" fill="#ffffff" stroke="#6b6b66" stroke-width="0.5"/>
+<text x="138" y="65" font-size="9" text-anchor="middle" fill="#1d1d1b">-0.5</text>
+<rect x="155" y="50" width="35" height="22" fill="#ffffff" stroke="#6b6b66" stroke-width="0.5"/>
+<text x="173" y="65" font-size="9" text-anchor="middle" fill="#1d1d1b">0.1</text>
+<rect x="190" y="50" width="35" height="22" fill="#ffffff" stroke="#6b6b66" stroke-width="0.5"/>
+<text x="208" y="65" font-size="9" text-anchor="middle" fill="#1d1d1b">-0.3</text>
+<rect x="226" y="50" width="35" height="22" fill="#ffffff" stroke="#6b6b66" stroke-width="0.5"/>
+<text x="243" y="65" font-size="9" text-anchor="middle" fill="#1d1d1b">0.2</text>
+<rect x="261" y="50" width="35" height="22" fill="#ffffff" stroke="#6b6b66" stroke-width="0.5"/>
+<text x="278" y="65" font-size="9" text-anchor="middle" fill="#1d1d1b">0.3</text>
+<text x="112" y="87" font-size="11" text-anchor="end" fill="#1d1d1b">movie</text>
+<rect x="120" y="72" width="35" height="22" fill="#ffffff" stroke="#6b6b66" stroke-width="0.5"/>
+<text x="138" y="87" font-size="9" text-anchor="middle" fill="#1d1d1b">-0.9</text>
+<rect x="155" y="72" width="35" height="22" fill="#ffffff" stroke="#6b6b66" stroke-width="0.5"/>
+<text x="173" y="87" font-size="9" text-anchor="middle" fill="#1d1d1b">-1.0</text>
+<rect x="190" y="72" width="35" height="22" fill="#ffffff" stroke="#6b6b66" stroke-width="0.5"/>
+<text x="208" y="87" font-size="9" text-anchor="middle" fill="#1d1d1b">0.7</text>
+<rect x="226" y="72" width="35" height="22" fill="#ffffff" stroke="#6b6b66" stroke-width="0.5"/>
+<text x="243" y="87" font-size="9" text-anchor="middle" fill="#1d1d1b">-0.5</text>
+<rect x="261" y="72" width="35" height="22" fill="#ffffff" stroke="#6b6b66" stroke-width="0.5"/>
+<text x="278" y="87" font-size="9" text-anchor="middle" fill="#1d1d1b">-0.5</text>
+<text x="112" y="109" font-size="11" text-anchor="end" fill="#1d1d1b">was</text>
+<rect x="120" y="94" width="35" height="22" fill="#ffffff" stroke="#6b6b66" stroke-width="0.5"/>
+<text x="138" y="109" font-size="9" text-anchor="middle" fill="#1d1d1b">1.0</text>
+<rect x="155" y="94" width="35" height="22" fill="#ffffff" stroke="#6b6b66" stroke-width="0.5"/>
+<text x="173" y="109" font-size="9" text-anchor="middle" fill="#1d1d1b">-0.1</text>
+<rect x="190" y="94" width="35" height="22" fill="#ffffff" stroke="#6b6b66" stroke-width="0.5"/>
+<text x="208" y="109" font-size="9" text-anchor="middle" fill="#1d1d1b">0.7</text>
+<rect x="226" y="94" width="35" height="22" fill="#ffffff" stroke="#6b6b66" stroke-width="0.5"/>
+<text x="243" y="109" font-size="9" text-anchor="middle" fill="#1d1d1b">0.1</text>
+<rect x="261" y="94" width="35" height="22" fill="#ffffff" stroke="#6b6b66" stroke-width="0.5"/>
+<text x="278" y="109" font-size="9" text-anchor="middle" fill="#1d1d1b">0.3</text>
+<text x="112" y="131" font-size="11" text-anchor="end" fill="#1d1d1b">interesting</text>
+<rect x="120" y="116" width="35" height="22" fill="#ffffff" stroke="#6b6b66" stroke-width="0.5"/>
+<text x="138" y="131" font-size="9" text-anchor="middle" fill="#1d1d1b">-0.7</text>
+<rect x="155" y="116" width="35" height="22" fill="#ffffff" stroke="#6b6b66" stroke-width="0.5"/>
+<text x="173" y="131" font-size="9" text-anchor="middle" fill="#1d1d1b">0.3</text>
+<rect x="190" y="116" width="35" height="22" fill="#ffffff" stroke="#6b6b66" stroke-width="0.5"/>
+<text x="208" y="131" font-size="9" text-anchor="middle" fill="#1d1d1b">0.7</text>
+<rect x="226" y="116" width="35" height="22" fill="#ffffff" stroke="#6b6b66" stroke-width="0.5"/>
+<text x="243" y="131" font-size="9" text-anchor="middle" fill="#1d1d1b">0.1</text>
+<rect x="261" y="116" width="35" height="22" fill="#ffffff" stroke="#6b6b66" stroke-width="0.5"/>
+<text x="278" y="131" font-size="9" text-anchor="middle" fill="#1d1d1b">0.5</text>
+<text x="112" y="153" font-size="11" text-anchor="end" fill="#1d1d1b">and</text>
+<rect x="120" y="138" width="35" height="22" fill="#ffffff" stroke="#6b6b66" stroke-width="0.5"/>
+<text x="138" y="153" font-size="9" text-anchor="middle" fill="#1d1d1b">0.3</text>
+<rect x="155" y="138" width="35" height="22" fill="#ffffff" stroke="#6b6b66" stroke-width="0.5"/>
+<text x="173" y="153" font-size="9" text-anchor="middle" fill="#1d1d1b">-0.9</text>
+<rect x="190" y="138" width="35" height="22" fill="#ffffff" stroke="#6b6b66" stroke-width="0.5"/>
+<text x="208" y="153" font-size="9" text-anchor="middle" fill="#1d1d1b">0.5</text>
+<rect x="226" y="138" width="35" height="22" fill="#ffffff" stroke="#6b6b66" stroke-width="0.5"/>
+<text x="243" y="153" font-size="9" text-anchor="middle" fill="#1d1d1b">0.2</text>
+<rect x="261" y="138" width="35" height="22" fill="#ffffff" stroke="#6b6b66" stroke-width="0.5"/>
+<text x="278" y="153" font-size="9" text-anchor="middle" fill="#1d1d1b">-0.4</text>
+<text x="112" y="175" font-size="11" text-anchor="end" fill="#1d1d1b">enjoyable</text>
+<rect x="120" y="160" width="35" height="22" fill="#ffffff" stroke="#6b6b66" stroke-width="0.5"/>
+<text x="138" y="175" font-size="9" text-anchor="middle" fill="#1d1d1b">-0.9</text>
+<rect x="155" y="160" width="35" height="22" fill="#ffffff" stroke="#6b6b66" stroke-width="0.5"/>
+<text x="173" y="175" font-size="9" text-anchor="middle" fill="#1d1d1b">0.7</text>
+<rect x="190" y="160" width="35" height="22" fill="#ffffff" stroke="#6b6b66" stroke-width="0.5"/>
+<text x="208" y="175" font-size="9" text-anchor="middle" fill="#1d1d1b">-0.1</text>
+<rect x="226" y="160" width="35" height="22" fill="#ffffff" stroke="#6b6b66" stroke-width="0.5"/>
+<text x="243" y="175" font-size="9" text-anchor="middle" fill="#1d1d1b">0.4</text>
+<rect x="261" y="160" width="35" height="22" fill="#ffffff" stroke="#6b6b66" stroke-width="0.5"/>
+<text x="278" y="175" font-size="9" text-anchor="middle" fill="#1d1d1b">0.8</text>
+<text x="112" y="197" font-size="11" text-anchor="end" fill="#6b6b66">0</text>
+<rect x="120" y="182" width="35" height="22" fill="#e4e3de" stroke="#6b6b66" stroke-width="0.5"/>
+<text x="138" y="197" font-size="9" text-anchor="middle" fill="#1d1d1b">0</text>
+<rect x="155" y="182" width="35" height="22" fill="#e4e3de" stroke="#6b6b66" stroke-width="0.5"/>
+<text x="173" y="197" font-size="9" text-anchor="middle" fill="#1d1d1b">0</text>
+<rect x="190" y="182" width="35" height="22" fill="#e4e3de" stroke="#6b6b66" stroke-width="0.5"/>
+<text x="208" y="197" font-size="9" text-anchor="middle" fill="#1d1d1b">0</text>
+<rect x="226" y="182" width="35" height="22" fill="#e4e3de" stroke="#6b6b66" stroke-width="0.5"/>
+<text x="243" y="197" font-size="9" text-anchor="middle" fill="#1d1d1b">0</text>
+<rect x="261" y="182" width="35" height="22" fill="#e4e3de" stroke="#6b6b66" stroke-width="0.5"/>
+<text x="278" y="197" font-size="9" text-anchor="middle" fill="#1d1d1b">0</text>
+<text x="112" y="219" font-size="11" text-anchor="end" fill="#6b6b66">0</text>
+<rect x="120" y="204" width="35" height="22" fill="#e4e3de" stroke="#6b6b66" stroke-width="0.5"/>
+<text x="138" y="219" font-size="9" text-anchor="middle" fill="#1d1d1b">0</text>
+<rect x="155" y="204" width="35" height="22" fill="#e4e3de" stroke="#6b6b66" stroke-width="0.5"/>
+<text x="173" y="219" font-size="9" text-anchor="middle" fill="#1d1d1b">0</text>
+<rect x="190" y="204" width="35" height="22" fill="#e4e3de" stroke="#6b6b66" stroke-width="0.5"/>
+<text x="208" y="219" font-size="9" text-anchor="middle" fill="#1d1d1b">0</text>
+<rect x="226" y="204" width="35" height="22" fill="#e4e3de" stroke="#6b6b66" stroke-width="0.5"/>
+<text x="243" y="219" font-size="9" text-anchor="middle" fill="#1d1d1b">0</text>
+<rect x="261" y="204" width="35" height="22" fill="#e4e3de" stroke="#6b6b66" stroke-width="0.5"/>
+<text x="278" y="219" font-size="9" text-anchor="middle" fill="#1d1d1b">0</text>
+<rect x="118" y="70" width="180" height="70" fill="none" stroke="#d9822b" stroke-width="3"/>
+<text x="208" y="40" font-size="12" text-anchor="middle" font-weight="700" fill="#1d1d1b">문서 N×M×1 (N=8 단어, M=5 임베딩)</text>
+<text x="208" y="244" font-size="11" text-anchor="middle" fill="#6b6b66">짧은 문서는 0으로 패딩 · 채널(깊이)=1</text>
+<line x1="310" y1="120" x2="360" y2="120" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a23c)"/>
+<text x="335" y="108" font-size="11" text-anchor="middle" fill="#d9822b">필터 K×M</text><text x="335" y="138" font-size="11" text-anchor="middle" fill="#d9822b">(3×5)</text>
+<rect x="380" y="70" width="26" height="22" fill="#eaf0f6" stroke="#d9822b" stroke-width="1.5"/>
+<rect x="380" y="92" width="26" height="22" fill="#eaf0f6" stroke="#d9822b" stroke-width="1.5"/>
+<rect x="380" y="114" width="26" height="22" fill="#eaf0f6" stroke="#d9822b" stroke-width="1.5"/>
+<rect x="380" y="136" width="26" height="22" fill="#eaf0f6" stroke="#d9822b" stroke-width="1.5"/>
+<rect x="380" y="158" width="26" height="22" fill="#eaf0f6" stroke="#d9822b" stroke-width="1.5"/>
+<rect x="380" y="180" width="26" height="22" fill="#eaf0f6" stroke="#d9822b" stroke-width="1.5"/>
+<text x="393" y="62" font-size="10" text-anchor="middle" fill="#d9822b">필터1</text>
+<rect x="410" y="70" width="26" height="22" fill="#eaf0f6" stroke="#8e7cc3" stroke-width="1.5"/>
+<rect x="410" y="92" width="26" height="22" fill="#eaf0f6" stroke="#8e7cc3" stroke-width="1.5"/>
+<rect x="410" y="114" width="26" height="22" fill="#eaf0f6" stroke="#8e7cc3" stroke-width="1.5"/>
+<rect x="410" y="136" width="26" height="22" fill="#eaf0f6" stroke="#8e7cc3" stroke-width="1.5"/>
+<rect x="410" y="158" width="26" height="22" fill="#eaf0f6" stroke="#8e7cc3" stroke-width="1.5"/>
+<rect x="410" y="180" width="26" height="22" fill="#eaf0f6" stroke="#8e7cc3" stroke-width="1.5"/>
+<text x="423" y="62" font-size="10" text-anchor="middle" fill="#8e7cc3">필터2</text>
+<text x="410" y="220" font-size="11" text-anchor="middle" fill="#1d1d1b">(8 − 3)/1 + 1 = 6</text>
+<text x="410" y="236" font-size="11" text-anchor="middle" fill="#6b6b66">필터마다 길이 6 벡터</text>
+<g font-size="12" fill="#1d1d1b"><text x="480" y="70" font-weight="700">텍스트용 CNN (Conv1D)</text><text x="480" y="94">· 필터 가로 = 임베딩 차원 M (고정)</text><text x="480" y="114">· 정하는 것은 K(몇 단어씩 볼지)뿐</text><text x="480" y="134">· 필터가 <tspan font-weight="700">아래로만</tspan> 이동 → 1D</text><text x="480" y="154">· 출력 길이 = (N − K)/S + 1</text><text x="480" y="174">· 필터 여러 개 → 깊이 방향으로 쌓기</text><text x="480" y="194">· 다음: MaxPooling1D (합성곱 X)</text><text x="480" y="214">  → Flatten/Dense → softmax</text><text x="480" y="244" fill="#6b6b66" font-size="11">IMDB 예: 500×128</text><text x="480" y="260" fill="#6b6b66" font-size="11">→ Conv1D(32, 7) → 494×32</text><text x="480" y="276" fill="#6b6b66" font-size="11">→ MaxPooling1D(5) → 98×32</text><text x="480" y="296" fill="#6b6b66" font-size="11">Yoon Kim(2014, NYU)이 제안</text></g>
+</svg>

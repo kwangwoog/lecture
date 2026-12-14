@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 355" role="img" aria-label="옵티마이저 계보">
+<defs><marker id="a06o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6b6b66"/></marker></defs>
+<rect x="250" y="10" width="180" height="50" rx="8" fill="#ffffff" stroke="#2f5d8a" stroke-width="2"/><text x="340.0" y="32" font-size="14" font-weight="700" text-anchor="middle" fill="#1d1d1b">기본 경사하강법</text><text x="340.0" y="50" font-size="11" text-anchor="middle" fill="#6b6b66">θ ← θ − η∇J</text>
+<text x="120" y="96" font-size="12" text-anchor="middle" fill="#c0504d" font-weight="700">문제 ① 과거 업데이트 무시</text>
+<text x="560" y="96" font-size="12" text-anchor="middle" fill="#c0504d" font-weight="700">문제 ② 학습률 고정</text>
+<line x1="300" y1="60" x2="140" y2="110" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a06o)"/>
+<line x1="380" y1="60" x2="540" y2="110" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a06o)"/>
+<rect x="40" y="110" width="180" height="50" rx="8" fill="#ffffff" stroke="#2f5d8a" stroke-width="2"/><text x="130.0" y="132" font-size="14" font-weight="700" text-anchor="middle" fill="#1d1d1b">Momentum</text><text x="130.0" y="150" font-size="11" text-anchor="middle" fill="#6b6b66">이전 업데이트를 누적</text>
+<rect x="460" y="110" width="200" height="50" rx="8" fill="#ffffff" stroke="#2f5d8a" stroke-width="2"/><text x="560.0" y="132" font-size="14" font-weight="700" text-anchor="middle" fill="#1d1d1b">AdaGrad</text><text x="560.0" y="150" font-size="11" text-anchor="middle" fill="#6b6b66">기울기² 누적합으로 η 조절</text>
+<line x1="560" y1="160" x2="560" y2="190" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a06o)"/>
+<rect x="460" y="190" width="200" height="50" rx="8" fill="#ffffff" stroke="#2f5d8a" stroke-width="2"/><text x="560.0" y="212" font-size="14" font-weight="700" text-anchor="middle" fill="#1d1d1b">RMSProp</text><text x="560.0" y="230" font-size="11" text-anchor="middle" fill="#6b6b66">누적합 → 이동평균</text>
+<line x1="560" y1="240" x2="560" y2="270" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a06o)"/>
+<rect x="460" y="270" width="200" height="50" rx="8" fill="#ffffff" stroke="#2f5d8a" stroke-width="2"/><text x="560.0" y="292" font-size="14" font-weight="700" text-anchor="middle" fill="#1d1d1b">AdaDelta</text><text x="560.0" y="310" font-size="11" text-anchor="middle" fill="#6b6b66">분자의 η도 업데이트 크기로</text>
+<line x1="130" y1="160" x2="300" y2="270" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a06o)"/>
+<line x1="470" y1="225" x2="380" y2="270" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a06o)"/>
+<rect x="250" y="270" width="180" height="50" rx="8" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="2"/><text x="340.0" y="292" font-size="14" font-weight="700" text-anchor="middle" fill="#1d1d1b">Adam</text><text x="340.0" y="310" font-size="11" text-anchor="middle" fill="#6b6b66">Momentum + RMSProp</text>
+<text x="340" y="345" font-size="12" text-anchor="middle" fill="#1d1d1b">실무에서 주로 쓰는 것: <tspan font-weight="700" fill="#2f5d8a">Adam, RMSProp</tspan> (간혹 AdaDelta)</text>
+</svg>

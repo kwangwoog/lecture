@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 260" role="img" aria-label="객체 탐지기의 두 가지 사용 방식과 응용">
+<defs><marker id="a20u" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6b6b66"/></marker></defs>
+<rect x="10" y="20" width="320" height="120" rx="10" fill="#ffffff" stroke="#6aa84f" stroke-width="2"/>
+<text x="170" y="44" font-size="13" text-anchor="middle" font-weight="700" fill="#1d1d1b">① 사전학습된 탐지기 그대로 사용</text>
+<text x="170" y="68" font-size="12" text-anchor="middle" fill="#1d1d1b">PASCAL VOC로 학습된 SSD 체크포인트</text>
+<text x="170" y="88" font-size="12" text-anchor="middle" fill="#1d1d1b">→ 내 이미지에 detect()만 실행</text>
+<text x="170" y="114" font-size="11" text-anchor="middle" fill="#6b6b66">찾을 물체가 학습 클래스(사람, 고양이, 개, 차 …)에 있을 때</text>
+<rect x="350" y="20" width="320" height="120" rx="10" fill="#ffffff" stroke="#d9822b" stroke-width="2"/>
+<text x="510" y="44" font-size="13" text-anchor="middle" font-weight="700" fill="#1d1d1b">② 내 데이터로 새로 학습</text>
+<text x="510" y="68" font-size="12" text-anchor="middle" fill="#1d1d1b">어노테이션 도구로 상자 + 클래스 레이블 제작</text>
+<text x="510" y="88" font-size="12" text-anchor="middle" fill="#1d1d1b">→ train.py로 학습 → detect()로 추론</text>
+<text x="510" y="114" font-size="11" text-anchor="middle" fill="#6b6b66">학습 클래스에 없는 물체(예: 마스크)를 찾을 때</text>
+<text x="340" y="172" font-size="13" text-anchor="middle" font-weight="700" fill="#1d1d1b">응용 예: 사진 속 인물의 감정 분석</text>
+<rect x="20" y="186" width="145" height="40" rx="8" fill="#eef3ea" stroke="#6b6b66" stroke-width="2"/><text x="92" y="211" font-size="12" text-anchor="middle" font-weight="700" fill="#1d1d1b">이미지</text>
+<line x1="165" y1="206" x2="185" y2="206" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a20u)"/>
+<rect x="185" y="186" width="145" height="40" rx="8" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="2"/><text x="257" y="211" font-size="12" text-anchor="middle" font-weight="700" fill="#1d1d1b">얼굴 탐지</text>
+<line x1="330" y1="206" x2="350" y2="206" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a20u)"/>
+<rect x="350" y="186" width="145" height="40" rx="8" fill="#f6e7c8" stroke="#d9822b" stroke-width="2"/><text x="422" y="211" font-size="12" text-anchor="middle" font-weight="700" fill="#1d1d1b">상자 좌표로 얼굴만 자르기</text>
+<line x1="495" y1="206" x2="515" y2="206" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a20u)"/>
+<rect x="515" y="186" width="145" height="40" rx="8" fill="#e8f3e2" stroke="#6aa84f" stroke-width="2"/><text x="587" y="211" font-size="12" text-anchor="middle" font-weight="700" fill="#1d1d1b">감정 분류</text>
+<text x="340" y="248" font-size="11" text-anchor="middle" fill="#6b6b66">얼굴 탐지는 SSD 같은 탐지기를 써도 되고, OpenCV의 내장 얼굴 탐지 기능으로 간단히 할 수도 있다 · 자르기도 OpenCV로</text>
+</svg>

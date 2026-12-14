@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" role="img" aria-label="MNIST용 CNN의 층별 출력 크기와 파라미터 수">
+<defs><marker id="a13" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6b6b66"/></marker></defs>
+<g font-size="12" text-anchor="middle">
+<rect x="10" y="60" width="90" height="90" rx="6" fill="#ffffff" stroke="#2f5d8a" stroke-width="2"/>
+<text x="55" y="100" font-weight="700" fill="#1d1d1b">입력</text><text x="55" y="118" fill="#1d1d1b">28×28×1</text>
+<rect x="125" y="50" width="110" height="110" rx="6" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="2"/>
+<text x="180" y="86" font-weight="700" fill="#1d1d1b">Conv2D</text><text x="180" y="104" fill="#1d1d1b">32개, 3×3, ReLU</text><text x="180" y="124" fill="#1d1d1b">→ 26×26×32</text><text x="180" y="142" fill="#d9822b" font-weight="700">320</text>
+<rect x="260" y="65" width="90" height="80" rx="6" fill="#ffffff" stroke="#d9822b" stroke-width="2"/>
+<text x="305" y="92" font-weight="700" fill="#1d1d1b">MaxPool</text><text x="305" y="110" fill="#1d1d1b">2×2</text><text x="305" y="128" fill="#1d1d1b">→ 13×13×32</text>
+<rect x="375" y="70" width="80" height="70" rx="6" fill="#ffffff" stroke="#6aa84f" stroke-width="2"/>
+<text x="415" y="96" font-weight="700" fill="#1d1d1b">Flatten</text><text x="415" y="116" fill="#1d1d1b">→ 5,408</text>
+<rect x="480" y="60" width="95" height="90" rx="6" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="2"/>
+<text x="527" y="92" font-weight="700" fill="#1d1d1b">Dense 128</text><text x="527" y="110" fill="#1d1d1b">ReLU</text><text x="527" y="132" fill="#d9822b" font-weight="700">692,352</text>
+<rect x="595" y="70" width="80" height="70" rx="6" fill="#ffffff" stroke="#2f5d8a" stroke-width="2"/>
+<text x="635" y="96" font-weight="700" fill="#1d1d1b">Dense 10</text><text x="635" y="112" fill="#1d1d1b">softmax</text><text x="635" y="130" fill="#d9822b" font-weight="700">1,290</text>
+</g>
+<g stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a13)">
+<line x1="100" y1="105" x2="123" y2="105"/><line x1="235" y1="105" x2="258" y2="105"/><line x1="350" y1="105" x2="373" y2="105"/><line x1="455" y1="105" x2="478" y2="105"/><line x1="575" y1="105" x2="593" y2="105"/>
+</g>
+<g font-size="12" fill="#1d1d1b">
+<text x="10" y="198">· Conv2D: (28 − 3)/1 + 1 = 26, 깊이 = 필터 수 32 · 파라미터 (3·3·<tspan font-weight="700">1</tspan> + 1)·32 = <tspan font-weight="700">320</tspan></text>
+<text x="10" y="220">· MaxPool: stride 기본값 = 2 → (26 − 2)/2 + 1 = 13 · 파라미터 0</text>
+<text x="10" y="242">· Flatten: 13·13·32 = 5,408 · Dense: (5,408 + 1)·128 = <tspan font-weight="700">692,352</tspan> · 출력: (128 + 1)·10 = 1,290</text>
+<text x="10" y="272" fill="#c0504d" font-weight="700">총 693,962개 중 99.7%가 Dense(FC) 층에 있다. 합성곱 층의 파라미터는 아주 적다.</text>
+</g>
+<text x="340" y="30" font-size="13" text-anchor="middle" font-weight="700" fill="#1d1d1b">주황 숫자 = 그 층의 파라미터 수</text>
+</svg>

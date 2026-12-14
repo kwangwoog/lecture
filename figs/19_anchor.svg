@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 245" role="img" aria-label="앵커 박스와 오프셋">
+<defs><marker id="a19a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6b6b66"/></marker></defs>
+<rect x="20" y="30" width="300" height="200" fill="#eef3ea" stroke="#6b6b66"/>
+<ellipse cx="185" cy="141.4" rx="51.2" ry="41.6" fill="#9c7b5c" stroke="#5e4630"/><ellipse cx="141.48" cy="138.2" rx="12.8" ry="28.8" fill="#6e5440"/><ellipse cx="228.52" cy="138.2" rx="12.8" ry="28.8" fill="#6e5440"/><circle cx="169.64" cy="131.8" r="4.800000000000001" fill="#222"/><circle cx="200.36" cy="131.8" r="4.800000000000001" fill="#222"/><ellipse cx="185" cy="151.0" rx="9.600000000000001" ry="6.4" fill="#222"/>
+<rect x="120" y="80" width="135" height="105" fill="none" stroke="#6aa84f" stroke-width="3"/>
+<text x="122" y="74" font-size="12" fill="#6aa84f" font-weight="700">정답 상자 (GT BB)</text>
+<rect x="140" y="100" width="90" height="70" fill="none" stroke="#c0504d" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="145" y="196" font-size="12" fill="#c0504d" font-weight="700">앵커 박스</text>
+<circle cx="185" cy="135" r="3.5" fill="#c0504d"/><circle cx="187.5" cy="132.5" r="3.5" fill="#6aa84f"/>
+<line x1="140" y1="100" x2="120" y2="80" stroke="#d9822b" stroke-width="1.5" marker-end="url(#a19a)"/>
+<line x1="230" y1="170" x2="255" y2="185" stroke="#d9822b" stroke-width="1.5" marker-end="url(#a19a)"/>
+<g font-size="12" fill="#1d1d1b"><text x="345" y="60" font-weight="700">앵커 박스(기본 상자)에서 출발한다</text><text x="345" y="84">· 빈 이미지에서 위치·크기·모양이 제각각인</text><text x="355" y="102">상자를 바로 찾기는 어렵다</text><text x="345" y="126">· 미리 깔아 둔 앵커 박스를 기준으로</text><text x="355" y="144">정답 상자가 <tspan fill="#d9822b" font-weight="700">얼마나 떨어져 있는지(offset)</tspan>를 예측</text><text x="345" y="168">· 학습: 정답 offset vs 예측 offset의 차이 → 비용함수</text><text x="345" y="196" fill="#6b6b66" font-size="11">SSD: default/anchor box · YOLO·Faster R-CNN 등에서는</text><text x="345" y="212" fill="#6b6b66" font-size="11">prior/anchor box라고도 부른다 (역할은 같다)</text></g>
+</svg>

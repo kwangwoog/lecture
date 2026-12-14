@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 258" role="img" aria-label="어느 층의 출력을 피처로 쓸 것인가">
+<defs><marker id="a16w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6b6b66"/></marker></defs>
+<defs><linearGradient id="g16" x1="0" x2="1"><stop offset="0" stop-color="#3d85c6" stop-opacity="0.25"/><stop offset="1" stop-color="#d9822b" stop-opacity="0.35"/></linearGradient></defs>
+<rect x="40" y="60" width="600" height="40" rx="6" fill="url(#g16)"/>
+<text x="80" y="85" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="700">block1</text>
+<text x="155" y="85" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="700">block2</text>
+<text x="230" y="85" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="700">block3</text>
+<text x="305" y="85" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="700">block4</text>
+<text x="380" y="85" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="700">block5_pool</text>
+<text x="455" y="85" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="700">fc1</text>
+<text x="530" y="85" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="700">fc2</text>
+<text x="605" y="85" font-size="11" text-anchor="middle" fill="#c0504d" font-weight="700">predictions</text>
+<text x="45" y="50" font-size="12" fill="#2f5d8a" font-weight="700">← 입력에 가까움: 일반적인 특징 (색, 경계)</text>
+<text x="635" y="50" font-size="12" text-anchor="end" fill="#d9822b" font-weight="700">출력에 가까움: 과제에 특화된 특징 →</text>
+<path d="M598 108 L 640 140" stroke="#c0504d" stroke-width="2"/><path d="M640 108 L 598 140" stroke="#c0504d" stroke-width="2"/>
+<text x="619" y="160" font-size="11" text-anchor="middle" fill="#c0504d">예측 확률은 피처로 쓰지 않는다</text>
+<g font-size="12" fill="#1d1d1b"><text x="40" y="200">· 내 과제가 사전학습 과제와 <tspan font-weight="700">비슷할수록</tspan> → <tspan fill="#d9822b" font-weight="700">출력 쪽</tspan> 층의 출력(fc2 등)을 피처로</text><text x="40" y="222">· 과제가 <tspan font-weight="700">다를수록</tspan> → <tspan fill="#2f5d8a" font-weight="700">입력 쪽</tspan> 층까지만 재사용</text><text x="40" y="244">· 실제로는 여러 층을 시도해 보고 성능이 가장 좋은 층을 고른다</text></g>
+</svg>

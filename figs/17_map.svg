@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 282" role="img" aria-label="이미지 분류 방법 전체 정리">
+<defs><marker id="a17m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6b6b66"/></marker></defs>
+<rect x="255" y="10" width="170" height="40" rx="8" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="2"/><text x="340.0" y="27.0" font-size="12" text-anchor="middle" font-weight="700" fill="#1d1d1b">CNN 이미지 분류</text>
+<line x1="300" y1="50" x2="130" y2="75" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a17m)"/>
+<line x1="380" y1="50" x2="470" y2="75" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a17m)"/>
+<rect x="30" y="77" width="200" height="44" rx="8" fill="#ffffff" stroke="#6b6b66" stroke-width="2"/><text x="130.0" y="96.0" font-size="12" text-anchor="middle" font-weight="700" fill="#1d1d1b">처음부터 직접 학습</text><text x="130.0" y="112.0" font-size="10" text-anchor="middle" fill="#6b6b66">13강 · 실무에서 드묾</text>
+<rect x="370" y="77" width="200" height="44" rx="8" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="2"/><text x="470.0" y="96.0" font-size="12" text-anchor="middle" font-weight="700" fill="#1d1d1b">사전학습 모형</text><text x="470.0" y="112.0" font-size="10" text-anchor="middle" fill="#6b6b66">14–17강</text>
+<line x1="420" y1="121" x2="200" y2="150" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a17m)"/>
+<line x1="470" y1="121" x2="470" y2="150" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a17m)"/>
+<rect x="110" y="152" width="180" height="44" rx="8" fill="#ffffff" stroke="#6aa84f" stroke-width="2"/><text x="200.0" y="171.0" font-size="12" text-anchor="middle" font-weight="700" fill="#1d1d1b">그대로 사용</text><text x="200.0" y="187.0" font-size="10" text-anchor="middle" fill="#6b6b66">15강 · 과제가 같을 때</text>
+<rect x="380" y="152" width="180" height="44" rx="8" fill="#ffffff" stroke="#d9822b" stroke-width="2"/><text x="470.0" y="171.0" font-size="12" text-anchor="middle" font-weight="700" fill="#1d1d1b">전이학습</text><text x="470.0" y="187.0" font-size="10" text-anchor="middle" fill="#6b6b66">과제가 다를 때</text>
+<line x1="470" y1="196" x2="130" y2="225" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a17m)"/>
+<rect x="30" y="227" width="200" height="44" rx="8" fill="#ffffff" stroke="#6b6b66" stroke-width="2"/><text x="130.0" y="246.0" font-size="12" text-anchor="middle" font-weight="700" fill="#1d1d1b">① 특징 추출 + 전통 ML</text><text x="130.0" y="262.0" font-size="10" text-anchor="middle" fill="#6b6b66">16강 · 데이터 적을 때</text>
+<line x1="470" y1="196" x2="345" y2="225" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a17m)"/>
+<rect x="245" y="227" width="200" height="44" rx="8" fill="#ffffff" stroke="#2f5d8a" stroke-width="2"/><text x="345.0" y="246.0" font-size="12" text-anchor="middle" font-weight="700" fill="#1d1d1b">② 탑 교체 (파라미터 고정)</text><text x="345.0" y="262.0" font-size="10" text-anchor="middle" fill="#6b6b66">16강 · trainable=False</text>
+<line x1="470" y1="196" x2="560" y2="225" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a17m)"/>
+<rect x="460" y="227" width="200" height="44" rx="8" fill="#e8f3e2" stroke="#6aa84f" stroke-width="2"/><text x="560.0" y="246.0" font-size="12" text-anchor="middle" font-weight="700" fill="#1d1d1b">③ 미세 조정</text><text x="560.0" y="262.0" font-size="10" text-anchor="middle" fill="#6b6b66">17강 · 가장 많이 씀</text>
+</svg>

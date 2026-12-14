@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 244" role="img" aria-label="언어 모형에서의 장기 의존 문제">
+<defs><marker id="a24" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6b6b66"/></marker></defs>
+<defs><marker id="a24r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#c0504d"/></marker></defs>
+<rect x="12" y="150" width="56" height="34" rx="6" fill="#ffffff" stroke="#2f5d8a" stroke-width="2"/>
+<text x="40" y="172" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="700">I</text>
+<line x1="68" y1="167" x2="78" y2="167" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a24)"/>
+<rect x="78" y="150" width="56" height="34" rx="6" fill="#ffffff" stroke="#2f5d8a" stroke-width="2"/>
+<text x="106" y="172" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="700">live</text>
+<line x1="134" y1="167" x2="144" y2="167" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a24)"/>
+<rect x="144" y="150" width="56" height="34" rx="6" fill="#ffffff" stroke="#2f5d8a" stroke-width="2"/>
+<text x="172" y="172" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="700">in</text>
+<line x1="200" y1="167" x2="210" y2="167" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a24)"/>
+<rect x="210" y="150" width="56" height="34" rx="6" fill="#f6e7c8" stroke="#d9822b" stroke-width="2"/>
+<text x="238" y="172" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="700">Korea</text>
+<line x1="266" y1="167" x2="276" y2="167" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a24)"/>
+<rect x="276" y="150" width="56" height="34" rx="6" fill="#ffffff" stroke="#2f5d8a" stroke-width="2"/>
+<text x="304" y="172" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="700">…</text>
+<line x1="332" y1="167" x2="342" y2="167" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a24)"/>
+<rect x="342" y="150" width="56" height="34" rx="6" fill="#ffffff" stroke="#2f5d8a" stroke-width="2"/>
+<text x="370" y="172" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="700">I'm</text>
+<line x1="398" y1="167" x2="408" y2="167" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a24)"/>
+<rect x="408" y="150" width="56" height="34" rx="6" fill="#ffffff" stroke="#2f5d8a" stroke-width="2"/>
+<text x="436" y="172" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="700">good</text>
+<line x1="464" y1="167" x2="474" y2="167" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a24)"/>
+<rect x="474" y="150" width="56" height="34" rx="6" fill="#ffffff" stroke="#2f5d8a" stroke-width="2"/>
+<text x="502" y="172" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="700">at</text>
+<line x1="530" y1="167" x2="540" y2="167" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a24)"/>
+<rect x="540" y="150" width="56" height="34" rx="6" fill="#ffffff" stroke="#2f5d8a" stroke-width="2"/>
+<text x="568" y="172" font-size="10.5" text-anchor="middle" fill="#1d1d1b" font-weight="700">speaking</text>
+<line x1="596" y1="167" x2="606" y2="167" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a24)"/>
+<rect x="606" y="150" width="56" height="34" rx="6" fill="#ffffff" stroke="#c0504d" stroke-width="2"/>
+<text x="634" y="172" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="700">?</text>
+<rect x="216" y="200" width="44" height="12" rx="3" fill="#d9822b" opacity="1.00"/>
+<rect x="282" y="200" width="44" height="12" rx="3" fill="#d9822b" opacity="0.82"/>
+<rect x="348" y="200" width="44" height="12" rx="3" fill="#d9822b" opacity="0.64"/>
+<rect x="414" y="200" width="44" height="12" rx="3" fill="#d9822b" opacity="0.46"/>
+<rect x="480" y="200" width="44" height="12" rx="3" fill="#d9822b" opacity="0.28"/>
+<rect x="546" y="200" width="44" height="12" rx="3" fill="#d9822b" opacity="0.12"/>
+<text x="216" y="232" font-size="11" text-anchor="start" fill="#6b6b66">‘Korea’ 정보가 시점마다 희미해진다(주황 막대) → 마지막 은닉 상태에는 조금만 남는다</text>
+<path d="M238,146 C298,70 574,70 634,146" fill="none" stroke="#c0504d" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#a24r)"/>
+<text x="436.0" y="86" font-size="12" text-anchor="middle" fill="#c0504d" font-weight="700">빈칸(Korean)을 맞히려면 멀리 앞의 ‘Korea’가 필요</text>
+<text x="20" y="26" font-size="13" text-anchor="start" fill="#1d1d1b" font-weight="700">장기 의존 문제 (long-term dependency)</text>
+<text x="20" y="46" font-size="11.5" text-anchor="start" fill="#6b6b66">심플 RNN의 은닉 상태에는 최근 단어 정보가 가장 많이, 오래전 단어 정보가 가장 적게 저장된다</text>
+</svg>

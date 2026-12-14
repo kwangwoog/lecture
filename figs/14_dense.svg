@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 218" role="img" aria-label="DenseNet의 dense block">
+<defs><marker id="a14n" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6b6b66"/></marker></defs>
+<rect x="30" y="60" width="16" height="90" fill="#2f5d8a" opacity="0.75" stroke="#ffffff"/>
+<text x="38" y="170" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="700">깊이 4</text>
+<line x1="54" y1="105" x2="152" y2="105" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a14n)"/>
+<text x="103.0" y="95" font-size="10" text-anchor="middle" fill="#6b6b66">3×3 × 4개</text>
+<text x="103.0" y="125" font-size="10" text-anchor="middle" fill="#6b6b66">+ 이어 붙임</text>
+<rect x="160" y="60" width="16" height="90" fill="#2f5d8a" opacity="0.75" stroke="#ffffff"/>
+<rect x="176" y="60" width="16" height="90" fill="#6aa84f" opacity="0.75" stroke="#ffffff"/>
+<text x="176" y="170" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="700">깊이 8</text>
+<line x1="200" y1="105" x2="282" y2="105" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a14n)"/>
+<text x="241.0" y="95" font-size="10" text-anchor="middle" fill="#6b6b66">3×3 × 4개</text>
+<text x="241.0" y="125" font-size="10" text-anchor="middle" fill="#6b6b66">+ 이어 붙임</text>
+<rect x="290" y="60" width="16" height="90" fill="#2f5d8a" opacity="0.75" stroke="#ffffff"/>
+<rect x="306" y="60" width="16" height="90" fill="#6aa84f" opacity="0.75" stroke="#ffffff"/>
+<rect x="322" y="60" width="16" height="90" fill="#d9822b" opacity="0.75" stroke="#ffffff"/>
+<text x="314" y="170" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="700">깊이 12</text>
+<line x1="346" y1="105" x2="412" y2="105" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a14n)"/>
+<text x="379.0" y="95" font-size="10" text-anchor="middle" fill="#6b6b66">3×3 × 4개</text>
+<text x="379.0" y="125" font-size="10" text-anchor="middle" fill="#6b6b66">+ 이어 붙임</text>
+<rect x="420" y="60" width="16" height="90" fill="#2f5d8a" opacity="0.75" stroke="#ffffff"/>
+<rect x="436" y="60" width="16" height="90" fill="#6aa84f" opacity="0.75" stroke="#ffffff"/>
+<rect x="452" y="60" width="16" height="90" fill="#d9822b" opacity="0.75" stroke="#ffffff"/>
+<rect x="468" y="60" width="16" height="90" fill="#c0504d" opacity="0.75" stroke="#ffffff"/>
+<text x="452" y="170" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="700">깊이 16</text>
+<text x="340" y="30" font-size="13" text-anchor="middle" font-weight="700" fill="#1d1d1b">Dense block: 앞의 모든 출력을 버리지 않고 깊이 방향으로 이어 붙인다 (growth rate k = 4)</text>
+<text x="340" y="205" font-size="12" text-anchor="middle" fill="#1d1d1b">ResNet은 더하기(F(x) + x), DenseNet은 <tspan font-weight="700">이어 붙이기(concatenate)</tspan> · 각 층은 이전 모든 층의 출력을 입력으로 받는다</text>
+</svg>

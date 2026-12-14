@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 275" role="img" aria-label="숫자로 계산한 합성곱">
+<rect x="20" y="50" width="34" height="34" fill="#ffffff" stroke="#e4e3de"/>
+<text x="37.0" y="71.0" font-size="12" text-anchor="middle" fill="#1d1d1b">10</text>
+<rect x="54" y="50" width="34" height="34" fill="#eaf0f6" stroke="#e4e3de"/>
+<text x="71.0" y="71.0" font-size="12" text-anchor="middle" fill="#1d1d1b">10</text>
+<rect x="88" y="50" width="34" height="34" fill="#eaf0f6" stroke="#e4e3de"/>
+<text x="105.0" y="71.0" font-size="12" text-anchor="middle" fill="#1d1d1b">10</text>
+<rect x="122" y="50" width="34" height="34" fill="#eaf0f6" stroke="#e4e3de"/>
+<text x="139.0" y="71.0" font-size="12" text-anchor="middle" fill="#1d1d1b">80</text>
+<rect x="156" y="50" width="34" height="34" fill="#ffffff" stroke="#e4e3de"/>
+<text x="173.0" y="71.0" font-size="12" text-anchor="middle" fill="#1d1d1b">80</text>
+<rect x="20" y="84" width="34" height="34" fill="#ffffff" stroke="#e4e3de"/>
+<text x="37.0" y="105.0" font-size="12" text-anchor="middle" fill="#1d1d1b">10</text>
+<rect x="54" y="84" width="34" height="34" fill="#eaf0f6" stroke="#e4e3de"/>
+<text x="71.0" y="105.0" font-size="12" text-anchor="middle" fill="#1d1d1b">10</text>
+<rect x="88" y="84" width="34" height="34" fill="#eaf0f6" stroke="#e4e3de"/>
+<text x="105.0" y="105.0" font-size="12" text-anchor="middle" fill="#1d1d1b">10</text>
+<rect x="122" y="84" width="34" height="34" fill="#eaf0f6" stroke="#e4e3de"/>
+<text x="139.0" y="105.0" font-size="12" text-anchor="middle" fill="#1d1d1b">80</text>
+<rect x="156" y="84" width="34" height="34" fill="#ffffff" stroke="#e4e3de"/>
+<text x="173.0" y="105.0" font-size="12" text-anchor="middle" fill="#1d1d1b">80</text>
+<rect x="20" y="118" width="34" height="34" fill="#ffffff" stroke="#e4e3de"/>
+<text x="37.0" y="139.0" font-size="12" text-anchor="middle" fill="#1d1d1b">10</text>
+<rect x="54" y="118" width="34" height="34" fill="#eaf0f6" stroke="#e4e3de"/>
+<text x="71.0" y="139.0" font-size="12" text-anchor="middle" fill="#1d1d1b">10</text>
+<rect x="88" y="118" width="34" height="34" fill="#eaf0f6" stroke="#e4e3de"/>
+<text x="105.0" y="139.0" font-size="12" text-anchor="middle" fill="#1d1d1b">10</text>
+<rect x="122" y="118" width="34" height="34" fill="#eaf0f6" stroke="#e4e3de"/>
+<text x="139.0" y="139.0" font-size="12" text-anchor="middle" fill="#1d1d1b">80</text>
+<rect x="156" y="118" width="34" height="34" fill="#ffffff" stroke="#e4e3de"/>
+<text x="173.0" y="139.0" font-size="12" text-anchor="middle" fill="#1d1d1b">80</text>
+<rect x="20" y="152" width="34" height="34" fill="#ffffff" stroke="#e4e3de"/>
+<text x="37.0" y="173.0" font-size="12" text-anchor="middle" fill="#1d1d1b">10</text>
+<rect x="54" y="152" width="34" height="34" fill="#ffffff" stroke="#e4e3de"/>
+<text x="71.0" y="173.0" font-size="12" text-anchor="middle" fill="#1d1d1b">10</text>
+<rect x="88" y="152" width="34" height="34" fill="#ffffff" stroke="#e4e3de"/>
+<text x="105.0" y="173.0" font-size="12" text-anchor="middle" fill="#1d1d1b">10</text>
+<rect x="122" y="152" width="34" height="34" fill="#ffffff" stroke="#e4e3de"/>
+<text x="139.0" y="173.0" font-size="12" text-anchor="middle" fill="#1d1d1b">80</text>
+<rect x="156" y="152" width="34" height="34" fill="#ffffff" stroke="#e4e3de"/>
+<text x="173.0" y="173.0" font-size="12" text-anchor="middle" fill="#1d1d1b">80</text>
+<rect x="20" y="186" width="34" height="34" fill="#ffffff" stroke="#e4e3de"/>
+<text x="37.0" y="207.0" font-size="12" text-anchor="middle" fill="#1d1d1b">10</text>
+<rect x="54" y="186" width="34" height="34" fill="#ffffff" stroke="#e4e3de"/>
+<text x="71.0" y="207.0" font-size="12" text-anchor="middle" fill="#1d1d1b">10</text>
+<rect x="88" y="186" width="34" height="34" fill="#ffffff" stroke="#e4e3de"/>
+<text x="105.0" y="207.0" font-size="12" text-anchor="middle" fill="#1d1d1b">10</text>
+<rect x="122" y="186" width="34" height="34" fill="#ffffff" stroke="#e4e3de"/>
+<text x="139.0" y="207.0" font-size="12" text-anchor="middle" fill="#1d1d1b">80</text>
+<rect x="156" y="186" width="34" height="34" fill="#ffffff" stroke="#e4e3de"/>
+<text x="173.0" y="207.0" font-size="12" text-anchor="middle" fill="#1d1d1b">80</text>
+<rect x="54" y="50" width="102" height="102" fill="none" stroke="#d9822b" stroke-width="3"/>
+<text x="105" y="36" font-size="13" text-anchor="middle" font-weight="700" fill="#1d1d1b">입력 이미지 5×5</text>
+<text x="210" y="140" font-size="22" text-anchor="middle" fill="#6b6b66">⊛</text>
+<rect x="235" y="84" width="34" height="34" fill="#ffffff" stroke="#e4e3de"/>
+<text x="252.0" y="105.33333333333333" font-size="13" text-anchor="middle" fill="#1d1d1b">-1</text>
+<rect x="269" y="84" width="34" height="34" fill="#ffffff" stroke="#e4e3de"/>
+<text x="286.0" y="105.33333333333333" font-size="13" text-anchor="middle" fill="#1d1d1b">0</text>
+<rect x="303" y="84" width="34" height="34" fill="#ffffff" stroke="#e4e3de"/>
+<text x="320.0" y="105.33333333333333" font-size="13" text-anchor="middle" fill="#1d1d1b">1</text>
+<rect x="235" y="118" width="34" height="34" fill="#ffffff" stroke="#e4e3de"/>
+<text x="252.0" y="139.33333333333334" font-size="13" text-anchor="middle" fill="#1d1d1b">-1</text>
+<rect x="269" y="118" width="34" height="34" fill="#ffffff" stroke="#e4e3de"/>
+<text x="286.0" y="139.33333333333334" font-size="13" text-anchor="middle" fill="#1d1d1b">0</text>
+<rect x="303" y="118" width="34" height="34" fill="#ffffff" stroke="#e4e3de"/>
+<text x="320.0" y="139.33333333333334" font-size="13" text-anchor="middle" fill="#1d1d1b">1</text>
+<rect x="235" y="152" width="34" height="34" fill="#ffffff" stroke="#e4e3de"/>
+<text x="252.0" y="173.33333333333334" font-size="13" text-anchor="middle" fill="#1d1d1b">-1</text>
+<rect x="269" y="152" width="34" height="34" fill="#ffffff" stroke="#e4e3de"/>
+<text x="286.0" y="173.33333333333334" font-size="13" text-anchor="middle" fill="#1d1d1b">0</text>
+<rect x="303" y="152" width="34" height="34" fill="#ffffff" stroke="#e4e3de"/>
+<text x="320.0" y="173.33333333333334" font-size="13" text-anchor="middle" fill="#1d1d1b">1</text>
+<text x="286" y="70" font-size="13" text-anchor="middle" font-weight="700" fill="#1d1d1b">필터 3×3</text>
+<text x="286" y="206" font-size="11" text-anchor="middle" fill="#6b6b66">(세로 경계 검출)</text>
+<text x="365" y="140" font-size="18" text-anchor="middle" fill="#6b6b66">=</text>
+<rect x="390" y="84" width="40" height="40" fill="#ffffff" stroke="#e4e3de"/>
+<text x="410.0" y="108.0" font-size="12" text-anchor="middle" fill="#1d1d1b">0</text>
+<rect x="430" y="84" width="40" height="40" fill="#eaf0f6" stroke="#e4e3de"/>
+<text x="450.0" y="108.0" font-size="12" text-anchor="middle" fill="#1d1d1b">210</text>
+<rect x="470" y="84" width="40" height="40" fill="#ffffff" stroke="#e4e3de"/>
+<text x="490.0" y="108.0" font-size="12" text-anchor="middle" fill="#1d1d1b">210</text>
+<rect x="390" y="124" width="40" height="40" fill="#ffffff" stroke="#e4e3de"/>
+<text x="410.0" y="148.0" font-size="12" text-anchor="middle" fill="#1d1d1b">0</text>
+<rect x="430" y="124" width="40" height="40" fill="#ffffff" stroke="#e4e3de"/>
+<text x="450.0" y="148.0" font-size="12" text-anchor="middle" fill="#1d1d1b">210</text>
+<rect x="470" y="124" width="40" height="40" fill="#ffffff" stroke="#e4e3de"/>
+<text x="490.0" y="148.0" font-size="12" text-anchor="middle" fill="#1d1d1b">210</text>
+<rect x="390" y="164" width="40" height="40" fill="#ffffff" stroke="#e4e3de"/>
+<text x="410.0" y="188.0" font-size="12" text-anchor="middle" fill="#1d1d1b">0</text>
+<rect x="430" y="164" width="40" height="40" fill="#ffffff" stroke="#e4e3de"/>
+<text x="450.0" y="188.0" font-size="12" text-anchor="middle" fill="#1d1d1b">210</text>
+<rect x="470" y="164" width="40" height="40" fill="#ffffff" stroke="#e4e3de"/>
+<text x="490.0" y="188.0" font-size="12" text-anchor="middle" fill="#1d1d1b">210</text>
+<rect x="430" y="84" width="40" height="40" fill="none" stroke="#d9822b" stroke-width="3"/>
+<text x="450" y="70" font-size="13" text-anchor="middle" font-weight="700" fill="#1d1d1b">합성곱 결과 z</text>
+<text x="545" y="132" font-size="11" text-anchor="middle" fill="#6b6b66">+b</text><text x="545" y="148" font-size="11" text-anchor="middle" fill="#6b6b66">ReLU →</text>
+<rect x="572" y="84" width="34" height="34" fill="#ffffff" stroke="#e4e3de"/>
+<text x="589.0" y="105.0" font-size="12" text-anchor="middle" fill="#1d1d1b">0</text>
+<rect x="606" y="84" width="34" height="34" fill="#ffffff" stroke="#e4e3de"/>
+<text x="623.0" y="105.0" font-size="12" text-anchor="middle" fill="#1d1d1b">160</text>
+<rect x="640" y="84" width="34" height="34" fill="#ffffff" stroke="#e4e3de"/>
+<text x="657.0" y="105.0" font-size="12" text-anchor="middle" fill="#1d1d1b">160</text>
+<rect x="572" y="118" width="34" height="34" fill="#ffffff" stroke="#e4e3de"/>
+<text x="589.0" y="139.0" font-size="12" text-anchor="middle" fill="#1d1d1b">0</text>
+<rect x="606" y="118" width="34" height="34" fill="#ffffff" stroke="#e4e3de"/>
+<text x="623.0" y="139.0" font-size="12" text-anchor="middle" fill="#1d1d1b">160</text>
+<rect x="640" y="118" width="34" height="34" fill="#ffffff" stroke="#e4e3de"/>
+<text x="657.0" y="139.0" font-size="12" text-anchor="middle" fill="#1d1d1b">160</text>
+<rect x="572" y="152" width="34" height="34" fill="#ffffff" stroke="#e4e3de"/>
+<text x="589.0" y="173.0" font-size="12" text-anchor="middle" fill="#1d1d1b">0</text>
+<rect x="606" y="152" width="34" height="34" fill="#ffffff" stroke="#e4e3de"/>
+<text x="623.0" y="173.0" font-size="12" text-anchor="middle" fill="#1d1d1b">160</text>
+<rect x="640" y="152" width="34" height="34" fill="#ffffff" stroke="#e4e3de"/>
+<text x="657.0" y="173.0" font-size="12" text-anchor="middle" fill="#1d1d1b">160</text>
+<text x="623" y="70" font-size="13" text-anchor="middle" font-weight="700" fill="#1d1d1b">특성 맵</text>
+<text x="623" y="206" font-size="11" text-anchor="middle" fill="#6b6b66">b = −50</text>
+<text x="340" y="242" font-size="12" text-anchor="middle" fill="#1d1d1b">주황 칸: (−1)(10+10+10) + 0·(10+10+10) + (1)(80+80+80) = <tspan font-weight="700">210</tspan> → max(0, 210 − 50) = <tspan font-weight="700">160</tspan></text>
+<text x="340" y="262" font-size="11" text-anchor="middle" fill="#6b6b66">어두운(10) 영역과 밝은(80) 영역의 경계에서만 큰 값 → 필터가 "세로 경계"라는 공간적 특징을 뽑아낸다</text>
+</svg>

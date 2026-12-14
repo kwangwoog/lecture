@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 230" role="img" aria-label="클래스별 폴더 구조로 학습 데이터를 준비하는 방법">
+<defs><marker id="a13f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6b6b66"/></marker></defs>
+<g font-size="13" fill="#1d1d1b">
+<path d="M20 40 h40 l8 8 h70 v24 h-118z" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="1.5"/><text x="30" y="65" font-weight="700">data/</text>
+<path d="M60 95 h40 l8 8 h70 v24 h-118z" fill="#ffffff" stroke="#d9822b" stroke-width="1.5"/><text x="70" y="120" font-weight="700">cats/</text>
+<path d="M60 150 h40 l8 8 h70 v24 h-118z" fill="#ffffff" stroke="#2f5d8a" stroke-width="1.5"/><text x="70" y="175" font-weight="700">dogs/</text>
+<path d="M40 72 v40 h18 M40 112 v55 h18" stroke="#6b6b66" fill="none"/>
+<text x="190" y="120" fill="#6b6b66" font-size="12">cat001.jpg … (1,000장)</text>
+<text x="190" y="175" fill="#6b6b66" font-size="12">dog001.jpg … (1,000장)</text>
+</g>
+<g stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a13f)"><line x1="345" y1="116" x2="395" y2="116"/><line x1="345" y1="171" x2="395" y2="171"/></g>
+<g font-size="12" fill="#1d1d1b">
+<text x="405" y="112">glob → load_img(64×64) → img_to_array</text><text x="405" y="128" fill="#d9822b" font-weight="700">레이블 1 (고양이)</text>
+<text x="405" y="167">glob → load_img(64×64) → img_to_array</text><text x="405" y="183" fill="#2f5d8a" font-weight="700">레이블 0 (강아지)</text>
+</g>
+<text x="340" y="216" font-size="12" text-anchor="middle" fill="#6b6b66">클래스마다 폴더를 나눠 두면 폴더 이름만으로 레이블을 자동으로 만들 수 있다 · 크기가 제각각인 사진은 같은 크기로 맞춰 불러온다</text>
+</svg>

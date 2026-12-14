@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 342" role="img" aria-label="RNN 기반 seq2seq 인코더-디코더">
+<defs><marker id="a29" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6b6b66"/></marker></defs>
+<defs><marker id="a29g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6aa84f"/></marker></defs>
+<defs><marker id="a29r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#c0504d"/></marker></defs>
+<rect x="10" y="40" width="262" height="230" rx="14" fill="none" stroke="#2f5d8a" stroke-dasharray="6 4"/>
+<text x="141" y="32" font-size="13" text-anchor="middle" fill="#2f5d8a" font-weight="700">인코더 (RNN)</text>
+<rect x="330" y="40" width="360" height="230" rx="14" fill="none" stroke="#8e7cc3" stroke-dasharray="6 4"/>
+<text x="510" y="32" font-size="13" text-anchor="middle" fill="#8e7cc3" font-weight="700">디코더 (RNN, 언어 모형 역할)</text>
+<rect x="26" y="150" width="64" height="34" rx="7" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="2"/><text x="58.0" y="171.0" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="700">RNN</text>
+<line x1="58" y1="230" x2="58" y2="186" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a29)"/>
+<text x="58" y="248" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="700">오늘은</text>
+<line x1="90" y1="167" x2="106" y2="167" stroke="#6aa84f" stroke-width="2" marker-end="url(#a29g)"/>
+<rect x="106" y="150" width="64" height="34" rx="7" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="2"/><text x="138.0" y="171.0" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="700">RNN</text>
+<line x1="138" y1="230" x2="138" y2="186" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a29)"/>
+<text x="138" y="248" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="700">금요일</text>
+<line x1="170" y1="167" x2="186" y2="167" stroke="#6aa84f" stroke-width="2" marker-end="url(#a29g)"/>
+<rect x="186" y="150" width="64" height="34" rx="7" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="2"/><text x="218.0" y="171.0" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="700">RNN</text>
+<line x1="218" y1="230" x2="218" y2="186" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a29)"/>
+<text x="218" y="248" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="700">입니다</text>
+<text x="22" y="140" font-size="10" text-anchor="start" fill="#6b6b66">h₀=0</text>
+<line x1="250" y1="167" x2="352" y2="167" stroke="#6aa84f" stroke-width="3" marker-end="url(#a29g)"/>
+<text x="301" y="158" font-size="12" text-anchor="middle" fill="#6aa84f" font-weight="700">h₂</text>
+<text x="301" y="192" font-size="10" text-anchor="middle" fill="#6aa84f">문장 전체의</text>
+<text x="301" y="205" font-size="10" text-anchor="middle" fill="#6aa84f">숫자 벡터</text>
+<rect x="352" y="150" width="64" height="34" rx="7" fill="#efe9f8" stroke="#8e7cc3" stroke-width="2"/><text x="384.0" y="171.0" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="700">RNN</text>
+<line x1="384" y1="230" x2="384" y2="186" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a29)"/>
+<text x="384" y="248" font-size="11.5" text-anchor="middle" fill="#1d1d1b" font-weight="700">&lt;sos&gt;</text>
+<line x1="384" y1="150" x2="384" y2="116" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a29)"/>
+<rect x="354" y="88" width="60" height="26" rx="5" fill="#ffffff" stroke="#6b6b66"/>
+<text x="384" y="105" font-size="10" text-anchor="middle" fill="#6b6b66">softmax</text>
+<line x1="384" y1="88" x2="384" y2="70" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a29)"/>
+<text x="384" y="62" font-size="12" text-anchor="middle" fill="#c0504d" font-weight="700">today</text>
+<line x1="416" y1="167" x2="436" y2="167" stroke="#6aa84f" stroke-width="2" marker-end="url(#a29g)"/>
+<rect x="436" y="150" width="64" height="34" rx="7" fill="#efe9f8" stroke="#8e7cc3" stroke-width="2"/><text x="468.0" y="171.0" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="700">RNN</text>
+<line x1="468" y1="230" x2="468" y2="186" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a29)"/>
+<text x="468" y="248" font-size="11.5" text-anchor="middle" fill="#c0504d" font-weight="700">today</text>
+<line x1="468" y1="150" x2="468" y2="116" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a29)"/>
+<rect x="438" y="88" width="60" height="26" rx="5" fill="#ffffff" stroke="#6b6b66"/>
+<text x="468" y="105" font-size="10" text-anchor="middle" fill="#6b6b66">softmax</text>
+<line x1="468" y1="88" x2="468" y2="70" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a29)"/>
+<text x="468" y="62" font-size="12" text-anchor="middle" fill="#c0504d" font-weight="700">is</text>
+<line x1="500" y1="167" x2="520" y2="167" stroke="#6aa84f" stroke-width="2" marker-end="url(#a29g)"/>
+<rect x="520" y="150" width="64" height="34" rx="7" fill="#efe9f8" stroke="#8e7cc3" stroke-width="2"/><text x="552.0" y="171.0" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="700">RNN</text>
+<line x1="552" y1="230" x2="552" y2="186" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a29)"/>
+<text x="552" y="248" font-size="11.5" text-anchor="middle" fill="#c0504d" font-weight="700">is</text>
+<line x1="552" y1="150" x2="552" y2="116" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a29)"/>
+<rect x="522" y="88" width="60" height="26" rx="5" fill="#ffffff" stroke="#6b6b66"/>
+<text x="552" y="105" font-size="10" text-anchor="middle" fill="#6b6b66">softmax</text>
+<line x1="552" y1="88" x2="552" y2="70" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a29)"/>
+<text x="552" y="62" font-size="12" text-anchor="middle" fill="#c0504d" font-weight="700">Friday</text>
+<line x1="584" y1="167" x2="604" y2="167" stroke="#6aa84f" stroke-width="2" marker-end="url(#a29g)"/>
+<rect x="604" y="150" width="64" height="34" rx="7" fill="#efe9f8" stroke="#8e7cc3" stroke-width="2"/><text x="636.0" y="171.0" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="700">RNN</text>
+<line x1="636" y1="230" x2="636" y2="186" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a29)"/>
+<text x="636" y="248" font-size="11.5" text-anchor="middle" fill="#c0504d" font-weight="700">Friday</text>
+<line x1="636" y1="150" x2="636" y2="116" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a29)"/>
+<rect x="606" y="88" width="60" height="26" rx="5" fill="#ffffff" stroke="#6b6b66"/>
+<text x="636" y="105" font-size="10" text-anchor="middle" fill="#6b6b66">softmax</text>
+<line x1="636" y1="88" x2="636" y2="70" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a29)"/>
+<text x="636" y="62" font-size="12" text-anchor="middle" fill="#c0504d" font-weight="700">&lt;eos&gt;</text>
+<text x="20" y="290" font-size="11.5" text-anchor="start" fill="#1d1d1b">· 인코더: 한 도메인의 시퀀스(한글)를 숫자 벡터로 만든다(인코딩). 마지막 은닉 상태 h₂가 디코더로 전달된다</text>
+<text x="20" y="310" font-size="11.5" text-anchor="start" fill="#1d1d1b">· 디코더: 그 벡터와 &lt;sos&gt;에서 시작해 다른 도메인의 시퀀스(영어)를 단어 하나씩 생성한다. 출력층 노드 수 = 단어 수 N</text>
+<text x="20" y="330" font-size="11.5" text-anchor="start" fill="#c0504d">· 빨간 글자: 앞 시점에서 예측한 단어가 다음 시점의 입력이 된다</text>
+</svg>

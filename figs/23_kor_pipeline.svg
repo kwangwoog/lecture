@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 206" role="img" aria-label="한글 텍스트 전처리 과정">
+<defs><marker id="a23p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6b6b66"/></marker></defs>
+<rect x="10" y="40" width="100" height="78" rx="8" fill="#ffffff" stroke="#6b6b66" stroke-width="2"/>
+<text x="60" y="64" font-size="11.5" text-anchor="middle" font-weight="700" fill="#1d1d1b">영화평 + 평점</text>
+<text x="60" y="84" font-size="9.5" text-anchor="middle" fill="#6b6b66">id · 리뷰 · 평점</text>
+<line x1="110" y1="79" x2="122" y2="79" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a23p)"/>
+<rect x="122" y="40" width="100" height="78" rx="8" fill="#ffffff" stroke="#d9822b" stroke-width="2"/>
+<text x="172" y="64" font-size="11.5" text-anchor="middle" font-weight="700" fill="#1d1d1b">레이블링</text>
+<text x="172" y="84" font-size="9.5" text-anchor="middle" fill="#6b6b66">평점 높음 → 긍정(1)</text>
+<text x="172" y="98" font-size="9.5" text-anchor="middle" fill="#6b6b66">평점 낮음 → 부정(0)</text>
+<line x1="222" y1="79" x2="234" y2="79" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a23p)"/>
+<rect x="234" y="40" width="100" height="78" rx="8" fill="#ffffff" stroke="#2f5d8a" stroke-width="2"/>
+<text x="284" y="64" font-size="11.5" text-anchor="middle" font-weight="700" fill="#1d1d1b">상위 빈도 단어</text>
+<text x="284" y="84" font-size="9.5" text-anchor="middle" fill="#6b6b66">Counter</text>
+<text x="284" y="98" font-size="9.5" text-anchor="middle" fill="#6b6b66">.most_common</text>
+<text x="284" y="112" font-size="9.5" text-anchor="middle" fill="#6b6b66">(예: 1만 개)</text>
+<line x1="334" y1="79" x2="346" y2="79" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a23p)"/>
+<rect x="346" y="40" width="100" height="78" rx="8" fill="#ffffff" stroke="#2f5d8a" stroke-width="2"/>
+<text x="396" y="64" font-size="11.5" text-anchor="middle" font-weight="700" fill="#1d1d1b">인덱스 부여</text>
+<text x="396" y="84" font-size="9.5" text-anchor="middle" fill="#6b6b66">enumerate + 1</text>
+<text x="396" y="98" font-size="9.5" text-anchor="middle" fill="#6b6b66">(0은 패딩)</text>
+<line x1="446" y1="79" x2="458" y2="79" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a23p)"/>
+<rect x="458" y="40" width="100" height="78" rx="8" fill="#ffffff" stroke="#2f5d8a" stroke-width="2"/>
+<text x="508" y="64" font-size="11.5" text-anchor="middle" font-weight="700" fill="#1d1d1b">문서 → 인덱스 나열</text>
+<text x="508" y="84" font-size="9.5" text-anchor="middle" fill="#6b6b66">단어 → 번호 사전</text>
+<line x1="558" y1="79" x2="570" y2="79" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a23p)"/>
+<rect x="570" y="40" width="100" height="78" rx="8" fill="#ffffff" stroke="#6aa84f" stroke-width="2"/>
+<text x="620" y="64" font-size="11.5" text-anchor="middle" font-weight="700" fill="#1d1d1b">길이 통일</text>
+<text x="620" y="84" font-size="9.5" text-anchor="middle" fill="#6b6b66">pad_sequences</text>
+<text x="620" y="98" font-size="9.5" text-anchor="middle" fill="#6b6b66">(예: 100)</text>
+<g font-size="12" fill="#1d1d1b"><text x="10" y="150">· IMDB는 Keras가 이 작업을 해서 제공했지만, 네이버 영화평 같은 내 데이터는 <tspan font-weight="700">직접</tspan> 해야 한다</text><text x="10" y="172">· 단어 수·문서 길이는 절대값보다 <tspan font-weight="700">분포를 보고</tspan> 정한다(전체 고유 단어의 몇 %, 빈도 곡선의 꺾이는 점, 문서 길이 분포)</text><text x="10" y="194">· 인덱스를 1부터 썼으므로 <tspan font-family="monospace">Embedding(max_features + 1, …)</tspan> (안 하면 에러)</text></g>
+</svg>

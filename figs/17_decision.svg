@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 262" role="img" aria-label="몇 개 층을 다시 학습할지 정하는 기준">
+<text x="400" y="30" font-size="13" text-anchor="middle" font-weight="700" fill="#1d1d1b">내 과제와 사전학습 과제의 유사도</text>
+<text x="285.0" y="44" font-size="12" text-anchor="middle" fill="#1d1d1b">높음</text><text x="515.0" y="44" font-size="12" text-anchor="middle" fill="#1d1d1b">낮음</text>
+<text x="90" y="94.0" font-size="12" text-anchor="middle" fill="#1d1d1b">학습 데이터 적음</text><text x="90" y="174.0" font-size="12" text-anchor="middle" fill="#1d1d1b">학습 데이터 많음</text>
+<rect x="170" y="50" width="224" height="74" rx="8" fill="#ffffff" stroke="#6b6b66" stroke-width="2"/>
+<text x="282.0" y="86.0" font-size="13" text-anchor="middle" font-weight="700" fill="#1d1d1b">적게 재학습</text>
+<text x="282.0" y="104.0" font-size="11" text-anchor="middle" fill="#6b6b66">또는 그대로 사용 / 방식 ①</text>
+<rect x="400" y="50" width="224" height="74" rx="8" fill="#f6e7c8" stroke="#d9822b" stroke-width="2"/>
+<text x="512.0" y="86.0" font-size="13" text-anchor="middle" font-weight="700" fill="#1d1d1b">조금 재학습 + 증강</text>
+<text x="512.0" y="104.0" font-size="11" text-anchor="middle" fill="#6b6b66">데이터를 늘리는 것이 우선</text>
+<rect x="170" y="130" width="224" height="74" rx="8" fill="#e8f3e2" stroke="#6aa84f" stroke-width="2"/>
+<text x="282.0" y="166.0" font-size="13" text-anchor="middle" font-weight="700" fill="#1d1d1b">출력 쪽 몇 개 층 재학습</text>
+<rect x="400" y="130" width="224" height="74" rx="8" fill="#d6ebcc" stroke="#6aa84f" stroke-width="2"/>
+<text x="512.0" y="166.0" font-size="13" text-anchor="middle" font-weight="700" fill="#1d1d1b">많은 층 재학습</text>
+<text x="512.0" y="184.0" font-size="11" text-anchor="middle" fill="#6b6b66">필요하면 전체까지</text>
+<text x="340" y="232" font-size="12" text-anchor="middle" fill="#1d1d1b">데이터가 많을수록 과적합 걱정 없이 더 많이 재학습할 수 있고, 과제가 다를수록 더 많이 재학습해야 한다</text>
+<text x="340" y="250" font-size="11" text-anchor="middle" fill="#6b6b66">재학습은 항상 출력 쪽 층부터 (입력 쪽은 일반적인 특징이라 그대로 둔다)</text>
+</svg>

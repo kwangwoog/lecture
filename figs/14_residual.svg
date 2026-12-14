@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 248" role="img" aria-label="ResNet의 잔차 블록">
+<defs><marker id="a14r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6b6b66"/></marker></defs>
+<text x="40" y="80" font-size="15" font-weight="700" fill="#1d1d1b">x</text>
+<line x1="55" y1="75" x2="120" y2="75" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a14r)"/>
+<rect x="122" y="55" width="140" height="40" rx="7" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="2"/><text x="192.0" y="79.0" font-size="12" font-weight="700" text-anchor="middle" fill="#1d1d1b">가중치 층 (conv)</text>
+<line x1="262" y1="75" x2="290" y2="75" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a14r)"/>
+<text x="303" y="80" font-size="12" text-anchor="middle" fill="#6b6b66">ReLU</text>
+<line x1="318" y1="75" x2="345" y2="75" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a14r)"/>
+<rect x="347" y="55" width="140" height="40" rx="7" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="2"/><text x="417.0" y="79.0" font-size="12" font-weight="700" text-anchor="middle" fill="#1d1d1b">가중치 층 (conv)</text>
+<line x1="487" y1="75" x2="528" y2="75" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a14r)"/>
+<circle cx="545" cy="75" r="15" fill="#ffffff" stroke="#d9822b" stroke-width="2"/><text x="545" y="81" font-size="18" text-anchor="middle" fill="#d9822b">+</text>
+<line x1="560" y1="75" x2="600" y2="75" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a14r)"/>
+<text x="606" y="80" font-size="13" fill="#1d1d1b" font-weight="700">F(x) + x</text>
+<path d="M70 75 C 70 150, 545 150, 545 92" fill="none" stroke="#d9822b" stroke-width="2.5" marker-end="url(#a14r)"/>
+<text x="310" y="150" font-size="12" text-anchor="middle" fill="#d9822b" font-weight="700">skip connection (identity): 입력 x를 그대로 더한다 · 파라미터 없음</text>
+<text x="305" y="45" font-size="12" text-anchor="middle" fill="#2f5d8a">F(x) = H(x) − x : 잔차(residual)만 학습</text>
+<g font-size="12" fill="#1d1d1b"><text x="40" y="190">· 원래 출력 H(x)를 직접 배우지 않고, 입력과의 <tspan font-weight="700">차이(잔차)</tspan> F(x)만 배운다 → Residual Network</text><text x="40" y="212">· 역전파 때 기울기가 skip connection을 타고 그대로 흘러간다 → <tspan font-weight="700">경사 소실 완화</tspan> → 152층까지 쌓을 수 있다</text><text x="40" y="234">· 이론적 근거: 추가한 층이 항등 매핑(x → x)만 해도 얕은 모형보다 나빠지면 안 된다</text></g>
+</svg>
