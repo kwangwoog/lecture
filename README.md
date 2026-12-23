@@ -4,4 +4,5 @@ YouTube 강의를 강의자료 형태로 정리한 노트입니다.
 
 | 폴더 | 내용 | 강의 수 |
 |---|---|---|
-| [Deep-Learning](Deep-Learning/) | 인공지능과 딥러닝 (신경망, CNN, RNN·LSTM, 트랜스포머, BERT, 오토인코더) | 34강 |
+| [딥러닝기초](딥러닝기초/) | 딥러닝 기초(입문): 기계학습의 원리, 비용 함수와 경사하강법, 신경망, Keras 실습(보스턴 집값·MNIST·Fashion-MNIST), 과적합 | 13강 |
+| [Deep-Learning](Deep-Learning/) | 인공지능과 딥러닝: 신경망, CNN, RNN·LSTM, 트랜스포머, BERT, 오토인코더 | 34강 |

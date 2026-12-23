@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 236" role="img" aria-label="지도 학습의 과정">
+<defs><marker id="a01s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6b6b66"/></marker></defs>
+<defs><marker id="a01g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6aa84f"/></marker></defs>
+<rect x="15" y="40" width="250" height="160" rx="10" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="1.8"/>
+<text x="140" y="30" font-size="12" text-anchor="middle" fill="#2f5d8a" font-weight="700">① 학습 데이터 (힌트 + 정답)</text>
+<rect x="30" y="58" width="48" height="48" rx="6" fill="#ffffff" stroke="#6b6b66"/>
+<text x="54" y="88" font-size="22" text-anchor="middle" fill="#1d1d1b">🐶</text>
+<rect x="30" y="112" width="48" height="20" rx="4" fill="#d9822b"/>
+<text x="54" y="126" font-size="10.5" text-anchor="middle" fill="#fff" font-weight="700">dog</text>
+<rect x="88" y="58" width="48" height="48" rx="6" fill="#ffffff" stroke="#6b6b66"/>
+<text x="112" y="88" font-size="22" text-anchor="middle" fill="#1d1d1b">🐶</text>
+<rect x="88" y="112" width="48" height="20" rx="4" fill="#d9822b"/>
+<text x="112" y="126" font-size="10.5" text-anchor="middle" fill="#fff" font-weight="700">dog</text>
+<rect x="146" y="58" width="48" height="48" rx="6" fill="#ffffff" stroke="#6b6b66"/>
+<text x="170" y="88" font-size="22" text-anchor="middle" fill="#1d1d1b">🐱</text>
+<rect x="146" y="112" width="48" height="20" rx="4" fill="#8e7cc3"/>
+<text x="170" y="126" font-size="10.5" text-anchor="middle" fill="#fff" font-weight="700">cat</text>
+<rect x="204" y="58" width="48" height="48" rx="6" fill="#ffffff" stroke="#6b6b66"/>
+<text x="228" y="88" font-size="22" text-anchor="middle" fill="#1d1d1b">🐱</text>
+<rect x="204" y="112" width="48" height="20" rx="4" fill="#8e7cc3"/>
+<text x="228" y="126" font-size="10.5" text-anchor="middle" fill="#fff" font-weight="700">cat</text>
+<text x="140" y="152" font-size="10.2" text-anchor="middle" fill="#1d1d1b">사진 = 힌트 (독립변수 X): 귀 모양, 털, 꼬리…</text>
+<text x="140" y="170" font-size="10.2" text-anchor="middle" fill="#1d1d1b">레이블 = 정답 (종속변수 Y)</text>
+<text x="140" y="188" font-size="10.2" text-anchor="middle" fill="#d9822b" font-weight="700">딥러닝은 힌트(특징)를 스스로 추출</text>
+<line x1="265" y1="120" x2="300" y2="120" stroke="#2f5d8a" stroke-width="2" marker-end="url(#a01s)"/>
+<rect x="300" y="80" width="130" height="80" rx="7" fill="#ffffff" stroke="#2f5d8a" stroke-width="1.8"/><text x="365.0" y="124.0" font-size="11.5" text-anchor="middle" fill="#1d1d1b" font-weight="700"></text>
+<text x="365" y="108" font-size="12.5" text-anchor="middle" fill="#1d1d1b" font-weight="700">② 학습</text>
+<text x="365" y="128" font-size="10.5" text-anchor="middle" fill="#6b6b66">지도 학습 알고리즘</text>
+<text x="365" y="145" font-size="10.5" text-anchor="middle" fill="#2f5d8a" font-weight="700">X ↔ Y 관계 파악</text>
+<line x1="430" y1="120" x2="465" y2="120" stroke="#2f5d8a" stroke-width="2" marker-end="url(#a01s)"/>
+<rect x="465" y="40" width="225" height="160" rx="10" fill="#ffffff" stroke="#6aa84f" stroke-width="1.8"/>
+<text x="577" y="30" font-size="12" text-anchor="middle" fill="#6aa84f" font-weight="700">③ 새 데이터에 적용 → 예측</text>
+<rect x="480" y="56" width="52" height="52" rx="6" fill="#ffffff" stroke="#6b6b66"/>
+<text x="506" y="91" font-size="24" text-anchor="middle" fill="#1d1d1b">🐶</text>
+<text x="542" y="78" font-size="10" text-anchor="start" fill="#6b6b66">힌트만 있고 정답 없음</text>
+<text x="542" y="96" font-size="11" text-anchor="start" fill="#6aa84f" font-weight="700">→ 강아지일 확률 ↑</text>
+<rect x="480" y="126" width="52" height="52" rx="6" fill="#ffffff" stroke="#6b6b66"/>
+<text x="506" y="161" font-size="24" text-anchor="middle" fill="#1d1d1b">🐱</text>
+<text x="542" y="148" font-size="10" text-anchor="start" fill="#6b6b66">힌트만 있고 정답 없음</text>
+<text x="542" y="166" font-size="11" text-anchor="start" fill="#6aa84f" font-weight="700">→ 고양이일 확률 ↑</text>
+<text x="15" y="226" font-size="10.8" text-anchor="start" fill="#1d1d1b">예: 귀가 세모·위로 솟음 → 고양이 확률↑, 귀가 아래로 처짐 → 강아지 확률↑ (학습으로 알아낸 관계를 새 사진에 적용)</text>
+</svg>

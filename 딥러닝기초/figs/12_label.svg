@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 128" role="img" aria-label="학습 데이터 만들기부터 모형 재사용까지">
+<defs><marker id="b12" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6b6b66"/></marker></defs>
+<rect x="8" y="30" width="106" height="60" rx="7" fill="#ffffff" stroke="#6b6b66" stroke-width="1.8"/><text x="61.0" y="57.0" font-size="11.5" text-anchor="middle" fill="#1d1d1b" font-weight="700">원자료</text><text x="61.0" y="73.0" font-size="10" text-anchor="middle" fill="#6b6b66">이미지·텍스트</text>
+<line x1="114" y1="60" x2="124" y2="60" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#b12)"/>
+<rect x="124" y="30" width="106" height="60" rx="7" fill="#ffffff" stroke="#d9822b" stroke-width="1.8"/><text x="177.0" y="57.0" font-size="11.5" text-anchor="middle" fill="#1d1d1b" font-weight="700">사람이 레이블링</text><text x="177.0" y="73.0" font-size="10" text-anchor="middle" fill="#6b6b66">코더 간 신뢰도</text>
+<line x1="230" y1="60" x2="240" y2="60" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#b12)"/>
+<rect x="240" y="30" width="106" height="60" rx="7" fill="#ffffff" stroke="#2f5d8a" stroke-width="1.8"/><text x="293.0" y="57.0" font-size="11.5" text-anchor="middle" fill="#1d1d1b" font-weight="700">학습 데이터</text><text x="293.0" y="73.0" font-size="10" text-anchor="middle" fill="#6b6b66">정답 + 힌트</text>
+<line x1="346" y1="60" x2="356" y2="60" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#b12)"/>
+<rect x="356" y="30" width="106" height="60" rx="7" fill="#ffffff" stroke="#2f5d8a" stroke-width="1.8"/><text x="409.0" y="57.0" font-size="11.5" text-anchor="middle" fill="#1d1d1b" font-weight="700">학습 · 평가</text><text x="409.0" y="73.0" font-size="10" text-anchor="middle" fill="#6b6b66">fit · evaluate</text>
+<line x1="462" y1="60" x2="472" y2="60" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#b12)"/>
+<rect x="472" y="30" width="106" height="60" rx="7" fill="#ffffff" stroke="#6aa84f" stroke-width="1.8"/><text x="525.0" y="57.0" font-size="11.5" text-anchor="middle" fill="#1d1d1b" font-weight="700">저장</text><text x="525.0" y="73.0" font-size="10" text-anchor="middle" fill="#6b6b66">model.save('m.h5')</text>
+<line x1="578" y1="60" x2="588" y2="60" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#b12)"/>
+<rect x="588" y="30" width="106" height="60" rx="7" fill="#ffffff" stroke="#6aa84f" stroke-width="1.8"/><text x="641.0" y="57.0" font-size="11.5" text-anchor="middle" fill="#1d1d1b" font-weight="700">다시 쓰기</text><text x="641.0" y="73.0" font-size="10" text-anchor="middle" fill="#6b6b66">load_model → predict</text>
+<text x="8" y="116" font-size="11" text-anchor="start" fill="#1d1d1b">영어 데이터는 공개된 학습 데이터가 많지만 한국어 텍스트는 적어서 직접 만들어야 하는 경우가 많다</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 130" role="img" aria-label="Keras 실습 순서">
+<defs><marker id="w09" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6b6b66"/></marker></defs>
+<rect x="8" y="34" width="106" height="84" rx="8" fill="#ffffff" stroke="#2f5d8a" stroke-width="1.8"/>
+<text x="61" y="56" font-size="11.5" text-anchor="middle" fill="#2f5d8a" font-weight="700">① 데이터</text>
+<text x="61" y="80" font-size="8.8" text-anchor="middle" fill="#1d1d1b">load_data()</text>
+<text x="61" y="98" font-size="8.8" text-anchor="middle" fill="#6b6b66">학습 404 / 평가, X는 13열</text>
+<line x1="114" y1="76" x2="124" y2="76" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#w09)"/>
+<rect x="124" y="34" width="106" height="84" rx="8" fill="#ffffff" stroke="#2f5d8a" stroke-width="1.8"/>
+<text x="177" y="56" font-size="11.5" text-anchor="middle" fill="#2f5d8a" font-weight="700">② 표준화</text>
+<text x="177" y="80" font-size="8.8" text-anchor="middle" fill="#1d1d1b">(x − 평균) / 표준편차</text>
+<text x="177" y="98" font-size="8.8" text-anchor="middle" fill="#6b6b66"></text>
+<line x1="230" y1="76" x2="240" y2="76" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#w09)"/>
+<rect x="240" y="34" width="106" height="84" rx="8" fill="#ffffff" stroke="#d9822b" stroke-width="1.8"/>
+<text x="293" y="56" font-size="11.5" text-anchor="middle" fill="#d9822b" font-weight="700">③ 모형 쌓기</text>
+<text x="293" y="80" font-size="8.8" text-anchor="middle" fill="#1d1d1b">Sequential + Dense × 3</text>
+<text x="293" y="98" font-size="8.8" text-anchor="middle" fill="#6b6b66">summary()로 확인</text>
+<line x1="346" y1="76" x2="356" y2="76" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#w09)"/>
+<rect x="356" y="34" width="106" height="84" rx="8" fill="#ffffff" stroke="#d9822b" stroke-width="1.8"/>
+<text x="409" y="56" font-size="11.5" text-anchor="middle" fill="#d9822b" font-weight="700">④ compile</text>
+<text x="409" y="80" font-size="8.8" text-anchor="middle" fill="#1d1d1b">optimizer='adam'</text>
+<text x="409" y="98" font-size="8.8" text-anchor="middle" fill="#6b6b66">loss='mse'</text>
+<line x1="462" y1="76" x2="472" y2="76" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#w09)"/>
+<rect x="472" y="34" width="106" height="84" rx="8" fill="#ffffff" stroke="#6aa84f" stroke-width="1.8"/>
+<text x="525" y="56" font-size="11.5" text-anchor="middle" fill="#6aa84f" font-weight="700">⑤ fit (학습)</text>
+<text x="525" y="80" font-size="8.8" text-anchor="middle" fill="#1d1d1b">batch_size, epochs</text>
+<text x="525" y="98" font-size="8.8" text-anchor="middle" fill="#6b6b66"></text>
+<line x1="578" y1="76" x2="588" y2="76" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#w09)"/>
+<rect x="588" y="34" width="106" height="84" rx="8" fill="#ffffff" stroke="#6aa84f" stroke-width="1.8"/>
+<text x="641" y="56" font-size="11.5" text-anchor="middle" fill="#6aa84f" font-weight="700">⑥ evaluate</text>
+<text x="641" y="80" font-size="8.8" text-anchor="middle" fill="#1d1d1b">평가 데이터의 비용</text>
+<text x="641" y="98" font-size="8.8" text-anchor="middle" fill="#6b6b66">+ R² 계산</text>
+<text x="8" y="20" font-size="12" text-anchor="start" fill="#1d1d1b" font-weight="700">Keras로 신경망을 학습하는 순서 (boston_housing 예제)</text>
+</svg>

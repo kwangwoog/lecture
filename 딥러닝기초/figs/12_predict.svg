@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 282" role="img" aria-label="predict 결과와 argmax">
+<defs><marker id="a12" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6b6b66"/></marker></defs>
+<text x="20" y="62" font-size="11" text-anchor="start" fill="#1d1d1b" font-weight="700">test_images[0:1]</text>
+<text x="20" y="80" font-size="11" text-anchor="start" fill="#6b6b66">정답 7</text>
+<line x1="170" y1="70" x2="200" y2="70" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a12)"/>
+<text x="185" y="60" font-size="9.5" text-anchor="middle" fill="#d9822b">predict</text>
+<rect x="210" y="119" width="28" height="1" fill="#e4e3de"/>
+<text x="224" y="136" font-size="10.5" text-anchor="middle" fill="#1d1d1b">0</text>
+<rect x="246" y="119" width="28" height="1" fill="#e4e3de"/>
+<text x="260" y="136" font-size="10.5" text-anchor="middle" fill="#1d1d1b">1</text>
+<rect x="282" y="119" width="28" height="1" fill="#e4e3de"/>
+<text x="296" y="136" font-size="10.5" text-anchor="middle" fill="#1d1d1b">2</text>
+<rect x="318" y="119" width="28" height="1" fill="#e4e3de"/>
+<text x="332" y="136" font-size="10.5" text-anchor="middle" fill="#1d1d1b">3</text>
+<rect x="354" y="119" width="28" height="1" fill="#e4e3de"/>
+<text x="368" y="136" font-size="10.5" text-anchor="middle" fill="#1d1d1b">4</text>
+<rect x="390" y="119" width="28" height="1" fill="#e4e3de"/>
+<text x="404" y="136" font-size="10.5" text-anchor="middle" fill="#1d1d1b">5</text>
+<rect x="426" y="119" width="28" height="1" fill="#e4e3de"/>
+<text x="440" y="136" font-size="10.5" text-anchor="middle" fill="#1d1d1b">6</text>
+<rect x="462" y="50.007000000000005" width="28" height="69.993" fill="#6aa84f"/>
+<text x="476" y="136" font-size="10.5" text-anchor="middle" fill="#1d1d1b" font-weight="700">7</text>
+<rect x="498" y="119" width="28" height="1" fill="#e4e3de"/>
+<text x="512" y="136" font-size="10.5" text-anchor="middle" fill="#1d1d1b">8</text>
+<rect x="534" y="119" width="28" height="1" fill="#e4e3de"/>
+<text x="548" y="136" font-size="10.5" text-anchor="middle" fill="#1d1d1b">9</text>
+<line x1="580" y1="90" x2="612" y2="90" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a12)"/>
+<text x="596" y="80" font-size="9.5" text-anchor="middle" fill="#d9822b">argmax</text>
+<text x="620" y="96" font-size="13" text-anchor="start" fill="#6aa84f" font-weight="700">예측 7</text>
+<text x="20" y="182" font-size="11" text-anchor="start" fill="#1d1d1b" font-weight="700">test_images[1:2]</text>
+<text x="20" y="200" font-size="11" text-anchor="start" fill="#6b6b66">정답 2</text>
+<line x1="170" y1="190" x2="200" y2="190" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a12)"/>
+<text x="185" y="180" font-size="9.5" text-anchor="middle" fill="#d9822b">predict</text>
+<rect x="210" y="239" width="28" height="1" fill="#e4e3de"/>
+<text x="224" y="256" font-size="10.5" text-anchor="middle" fill="#1d1d1b">0</text>
+<rect x="246" y="239" width="28" height="1" fill="#e4e3de"/>
+<text x="260" y="256" font-size="10.5" text-anchor="middle" fill="#1d1d1b">1</text>
+<rect x="282" y="170.028" width="28" height="69.97200000000001" fill="#6aa84f"/>
+<text x="296" y="256" font-size="10.5" text-anchor="middle" fill="#1d1d1b" font-weight="700">2</text>
+<rect x="318" y="239" width="28" height="1" fill="#e4e3de"/>
+<text x="332" y="256" font-size="10.5" text-anchor="middle" fill="#1d1d1b">3</text>
+<rect x="354" y="239" width="28" height="1" fill="#e4e3de"/>
+<text x="368" y="256" font-size="10.5" text-anchor="middle" fill="#1d1d1b">4</text>
+<rect x="390" y="239" width="28" height="1" fill="#e4e3de"/>
+<text x="404" y="256" font-size="10.5" text-anchor="middle" fill="#1d1d1b">5</text>
+<rect x="426" y="239" width="28" height="1" fill="#e4e3de"/>
+<text x="440" y="256" font-size="10.5" text-anchor="middle" fill="#1d1d1b">6</text>
+<rect x="462" y="239" width="28" height="1" fill="#e4e3de"/>
+<text x="476" y="256" font-size="10.5" text-anchor="middle" fill="#1d1d1b">7</text>
+<rect x="498" y="239" width="28" height="1" fill="#e4e3de"/>
+<text x="512" y="256" font-size="10.5" text-anchor="middle" fill="#1d1d1b">8</text>
+<rect x="534" y="239" width="28" height="1" fill="#e4e3de"/>
+<text x="548" y="256" font-size="10.5" text-anchor="middle" fill="#1d1d1b">9</text>
+<line x1="580" y1="210" x2="612" y2="210" stroke="#6b6b66" stroke-width="1.5" marker-end="url(#a12)"/>
+<text x="596" y="200" font-size="9.5" text-anchor="middle" fill="#d9822b">argmax</text>
+<text x="620" y="216" font-size="13" text-anchor="start" fill="#6aa84f" font-weight="700">예측 2</text>
+<text x="20" y="22" font-size="12.5" text-anchor="start" fill="#1d1d1b" font-weight="700">predict()는 10개 확률을 돌려준다 → 가장 큰 확률의 숫자가 예측값</text>
+</svg>
