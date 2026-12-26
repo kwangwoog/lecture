@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 226" role="img" aria-label="행렬 곱셈: 앞 행렬의 행과 뒤 행렬의 열의 내적">
+<defs><marker id="a05" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6b6b66"/></marker></defs>
+<text x="70" y="22" font-size="11.5" text-anchor="middle" fill="#8e7cc3" font-weight="700">A (2×2)</text>
+<rect x="36" y="34" width="34" height="28" fill="#ffffff" stroke="#8e7cc3" stroke-width="0.8"/>
+<text x="53.0" y="52.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b">1</text>
+<rect x="70" y="34" width="34" height="28" fill="#ffffff" stroke="#8e7cc3" stroke-width="0.8"/>
+<text x="87.0" y="52.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b">2</text>
+<rect x="36" y="62" width="34" height="28" fill="#ffffff" stroke="#8e7cc3" stroke-width="0.8"/>
+<text x="53.0" y="80.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b">3</text>
+<rect x="70" y="62" width="34" height="28" fill="#ffffff" stroke="#8e7cc3" stroke-width="0.8"/>
+<text x="87.0" y="80.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b">4</text>
+<rect x="34" y="32" width="72" height="32" fill="none" stroke="#d9822b" stroke-width="2.5" rx="3"/>
+<text x="124" y="70" font-size="15" text-anchor="middle" fill="#1d1d1b">×</text>
+<text x="193" y="22" font-size="11.5" text-anchor="middle" fill="#6aa84f" font-weight="700">B (2×3)</text>
+<rect x="142" y="34" width="34" height="28" fill="#ffffff" stroke="#6aa84f" stroke-width="0.8"/>
+<text x="159.0" y="52.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b">1</text>
+<rect x="176" y="34" width="34" height="28" fill="#ffffff" stroke="#6aa84f" stroke-width="0.8"/>
+<text x="193.0" y="52.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b">0</text>
+<rect x="210" y="34" width="34" height="28" fill="#ffffff" stroke="#6aa84f" stroke-width="0.8"/>
+<text x="227.0" y="52.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b">2</text>
+<rect x="142" y="62" width="34" height="28" fill="#ffffff" stroke="#6aa84f" stroke-width="0.8"/>
+<text x="159.0" y="80.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b">4</text>
+<rect x="176" y="62" width="34" height="28" fill="#ffffff" stroke="#6aa84f" stroke-width="0.8"/>
+<text x="193.0" y="80.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b">1</text>
+<rect x="210" y="62" width="34" height="28" fill="#ffffff" stroke="#6aa84f" stroke-width="0.8"/>
+<text x="227.0" y="80.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b">1</text>
+<rect x="140" y="32" width="38" height="60" fill="none" stroke="#d9822b" stroke-width="2.5" rx="3"/>
+<text x="262" y="70" font-size="15" text-anchor="middle" fill="#1d1d1b">=</text>
+<text x="331" y="22" font-size="11.5" text-anchor="middle" fill="#2f5d8a" font-weight="700">AB (2×3)</text>
+<rect x="280" y="34" width="34" height="28" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="297.0" y="52.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b">9</text>
+<rect x="314" y="34" width="34" height="28" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="331.0" y="52.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b">2</text>
+<rect x="348" y="34" width="34" height="28" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="365.0" y="52.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b">4</text>
+<rect x="280" y="62" width="34" height="28" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="297.0" y="80.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b">19</text>
+<rect x="314" y="62" width="34" height="28" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="331.0" y="80.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b">4</text>
+<rect x="348" y="62" width="34" height="28" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="365.0" y="80.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b">10</text>
+<rect x="280" y="34" width="34" height="28" fill="#f6e7c8" stroke="#d9822b" stroke-width="2.5"/>
+<text x="297" y="52" font-size="10.5" text-anchor="middle" fill="#1d1d1b" font-weight="700">9</text>
+<text x="36" y="124" font-size="11" text-anchor="start" fill="#d9822b" font-weight="700">AB의 (0, 0) 원소 = A의 첫 번째 행 · B의 첫 번째 열 (내적)</text>
+<text x="36" y="144" font-size="11" text-anchor="start" fill="#1d1d1b">= 1×1 + 2×4 = 9</text>
+<text x="36" y="172" font-size="11.5" text-anchor="start" fill="#1d1d1b" font-weight="700">모양 규칙:  (m × n)(n × k) = (m × k)</text>
+<text x="36" y="192" font-size="11" text-anchor="start" fill="#1d1d1b">앞 행렬의 열 수 = 뒤 행렬의 행 수 여야 곱할 수 있다 (내적이 가능해야 하므로)</text>
+<text x="36" y="212" font-size="11" text-anchor="start" fill="#c0504d">BA는 (2×3)(2×2) → 3 ≠ 2 이라 곱할 수 없다 → 행렬 곱은 교환 법칙이 성립하지 않는다</text>
+<text x="430" y="40" font-size="11.5" text-anchor="start" fill="#2f5d8a" font-weight="700">NumPy</text>
+<text x="430" y="60" font-size="11" text-anchor="start" fill="#1d1d1b">np.dot(A, B)  또는  A @ B</text>
+<text x="430" y="80" font-size="10.5" text-anchor="start" fill="#c0504d">np.dot(B, A) → shapes not aligned</text>
+</svg>

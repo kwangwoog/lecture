@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 300" role="img" aria-label="대칭 행렬의 고유벡터는 서로 수직">
+<defs><marker id="a14a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#2f5d8a"/></marker></defs>
+<defs><marker id="a14b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6aa84f"/></marker></defs>
+<rect x="60" y="20" width="240" height="240" fill="#ffffff" stroke="#6b6b66"/>
+<line x1="60" y1="232.3" x2="300" y2="232.3" stroke="#e4e3de"/>
+<text x="54" y="236.30769230769232" font-size="10" text-anchor="end" fill="#6b6b66">-1</text>
+<line x1="60" y1="140.0" x2="300" y2="140.0" stroke="#e4e3de"/>
+<text x="54" y="144.0" font-size="10" text-anchor="end" fill="#6b6b66">0</text>
+<line x1="60" y1="47.7" x2="300" y2="47.7" stroke="#e4e3de"/>
+<text x="54" y="51.692307692307736" font-size="10" text-anchor="end" fill="#6b6b66">1</text>
+<text x="87.6923076923077" y="275" font-size="10" text-anchor="middle" fill="#6b6b66">-1</text>
+<text x="180.0" y="275" font-size="10" text-anchor="middle" fill="#6b6b66">0</text>
+<text x="272.30769230769226" y="275" font-size="10" text-anchor="middle" fill="#6b6b66">1</text>
+<text x="180.0" y="292" font-size="11" text-anchor="middle" fill="#1d1d1b">1차원 축</text>
+<text x="22" y="140.0" font-size="11" fill="#1d1d1b" text-anchor="middle" transform="rotate(-90 22 140.0)">2차원 축</text>
+<line x1="60.0" y1="140.0" x2="300.0" y2="140.0" stroke="#e4e3de"/>
+<line x1="180.0" y1="260.0" x2="180.0" y2="20.0" stroke="#e4e3de"/>
+<line x1="180.0" y1="140.0" x2="245.27139518645055" y2="74.72860481354948" stroke="#2f5d8a" stroke-width="3" marker-end="url(#a14a)"/>
+<line x1="180.0" y1="140.0" x2="114.72860481354948" y2="74.72860481354945" stroke="#6aa84f" stroke-width="3" marker-end="url(#a14b)"/>
+<polyline points="188.5,131.5 180.0,123.0 171.5,131.5" fill="none" stroke="#d9822b" stroke-width="1.8"/>
+<text x="69.23076923076924" y="213.84615384615387" font-size="10.5" text-anchor="start" fill="#2f5d8a" font-weight="700" stroke="#ffffff" stroke-width="4" paint-order="stroke">λ=3: (0.707, 0.707)</text>
+<text x="69.23076923076924" y="232.30769230769232" font-size="10.5" text-anchor="start" fill="#6aa84f" font-weight="700" stroke="#ffffff" stroke-width="4" paint-order="stroke">λ=-1: (-0.707, 0.707)</text>
+<text x="340" y="40" font-size="12" text-anchor="start" fill="#1d1d1b" font-weight="700">대칭 행렬 S = [[1, 2], [2, 1]]  (S = Sᵀ)</text>
+<text x="340" y="66" font-size="11.5" text-anchor="start" fill="#d9822b" font-weight="700">대칭 행렬의 고유벡터들은 서로 수직이다</text>
+<text x="340" y="94" font-size="11" text-anchor="start" fill="#1d1d1b">확인: cos θ = (v₁ · v₂) / (‖v₁‖‖v₂‖)</text>
+<text x="340" y="114" font-size="11" text-anchor="start" fill="#1d1d1b">v₁ · v₂ = 0  →  cos θ = 0  →  θ = 90°</text>
+<text x="340" y="142" font-size="10.5" text-anchor="start" fill="#6b6b66">분자(내적)만 0인지 보면 된다</text>
+<text x="340" y="174" font-size="11" text-anchor="start" fill="#6aa84f" font-weight="700">PCA에서 다루는 행렬(공분산 행렬)이 대칭 행렬</text>
+<text x="340" y="194" font-size="11" text-anchor="start" fill="#6aa84f">→ 서로 수직인 고유벡터들을 새 축으로 사용</text>
+</svg>

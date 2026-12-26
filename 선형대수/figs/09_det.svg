@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 192" role="img" aria-label="행렬식과 역행렬의 존재">
+<text x="20" y="24" font-size="12.5" text-anchor="start" fill="#2f5d8a" font-weight="700">행렬식(determinant)</text>
+<rect x="20" y="40" width="30" height="26" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="35.0" y="57.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b">a</text>
+<rect x="50" y="40" width="30" height="26" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="65.0" y="57.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b">b</text>
+<rect x="20" y="66" width="30" height="26" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="35.0" y="83.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b">c</text>
+<rect x="50" y="66" width="30" height="26" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="65.0" y="83.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b">d</text>
+<text x="92" y="72" font-size="12" text-anchor="start" fill="#1d1d1b">→  det(A) = ad − bc</text>
+<text x="20" y="118" font-size="11" text-anchor="start" fill="#1d1d1b">A⁻¹ = (1 / det A) × [[d, −b], [−c, a]] 이므로</text>
+<text x="20" y="138" font-size="11" text-anchor="start" fill="#c0504d" font-weight="700">det A = 0 이면 분모가 0 → 역행렬이 정의되지 않는다</text>
+<text x="380" y="24" font-size="12" text-anchor="start" fill="#1d1d1b" font-weight="700">왜 풀 랭크가 아니면 0인가?</text>
+<text x="380" y="48" font-size="11" text-anchor="start" fill="#1d1d1b">2행 = k × 1행:  c = ka,  d = kb</text>
+<text x="380" y="70" font-size="11" text-anchor="start" fill="#d9822b" font-weight="700">det = a(kb) − b(ka) = kab − kab = 0</text>
+<rect x="380" y="88" width="30" height="22" fill="#ffffff" stroke="#6aa84f" stroke-width="0.8"/>
+<text x="395.0" y="103.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b">1</text>
+<rect x="410" y="88" width="30" height="22" fill="#ffffff" stroke="#6aa84f" stroke-width="0.8"/>
+<text x="425.0" y="103.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b">2</text>
+<rect x="380" y="110" width="30" height="22" fill="#ffffff" stroke="#6aa84f" stroke-width="0.8"/>
+<text x="395.0" y="125.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b">2</text>
+<rect x="410" y="110" width="30" height="22" fill="#ffffff" stroke="#6aa84f" stroke-width="0.8"/>
+<text x="425.0" y="125.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b">5</text>
+<text x="448" y="106" font-size="10.5" text-anchor="start" fill="#6aa84f">det = 5 − 4 = 1 ≠ 0</text>
+<rect x="380" y="136" width="30" height="22" fill="#ffffff" stroke="#c0504d" stroke-width="0.8"/>
+<text x="395.0" y="151.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b">1</text>
+<rect x="410" y="136" width="30" height="22" fill="#ffffff" stroke="#c0504d" stroke-width="0.8"/>
+<text x="425.0" y="151.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b">2</text>
+<rect x="380" y="158" width="30" height="22" fill="#ffffff" stroke="#c0504d" stroke-width="0.8"/>
+<text x="395.0" y="173.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b">2</text>
+<rect x="410" y="158" width="30" height="22" fill="#ffffff" stroke="#c0504d" stroke-width="0.8"/>
+<text x="425.0" y="173.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b">4</text>
+<text x="448" y="154" font-size="10.5" text-anchor="start" fill="#c0504d">det = 4 − 4 = 0</text>
+<text x="20" y="166" font-size="10.5" text-anchor="start" fill="#6b6b66">np.linalg.det(A),  np.linalg.matrix_rank(A)</text>
+</svg>

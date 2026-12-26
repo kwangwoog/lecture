@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 172" role="img" aria-label="특성 선택과 PCA의 정보 손실 비교">
+<text x="20" y="22" font-size="12" text-anchor="start" fill="#1d1d1b" font-weight="700">전체 분산 1.333 중 잃어버리는 정보 (예제 데이터, 2차원 → 1차원)</text>
+<text x="20" y="62" font-size="11" text-anchor="start" fill="#1d1d1b">특성 선택: x₂만 사용</text>
+<rect x="190" y="44" width="175.7" height="26" fill="#c0504d" opacity="0.85"/>
+<rect x="190" y="44" width="380" height="26" fill="none" stroke="#e4e3de"/>
+<text x="371.7476246041007" y="62" font-size="11" text-anchor="start" fill="#c0504d" font-weight="700">46.2%</text>
+<text x="590" y="62" font-size="9.5" text-anchor="start" fill="#6b6b66">x₁의 분산 0.617 손실</text>
+<text x="20" y="102" font-size="11" text-anchor="start" fill="#1d1d1b">특성 선택: x₁만 사용</text>
+<rect x="190" y="84" width="204.3" height="26" fill="#c0504d" opacity="0.85"/>
+<rect x="190" y="84" width="380" height="26" fill="none" stroke="#e4e3de"/>
+<text x="400.2523753958993" y="102" font-size="11" text-anchor="start" fill="#c0504d" font-weight="700">53.8%</text>
+<text x="590" y="102" font-size="9.5" text-anchor="start" fill="#6b6b66">x₂의 분산 0.717 손실</text>
+<text x="20" y="142" font-size="11" text-anchor="start" fill="#1d1d1b">PCA: v₂(PC1)만 사용</text>
+<rect x="190" y="124" width="14.0" height="26" fill="#6aa84f" opacity="0.85"/>
+<rect x="190" y="124" width="380" height="26" fill="none" stroke="#e4e3de"/>
+<text x="209.99110054751452" y="142" font-size="11" text-anchor="start" fill="#6aa84f" font-weight="700">3.7%</text>
+<text x="590" y="142" font-size="9.5" text-anchor="start" fill="#6b6b66">v₁의 분산 0.049 손실</text>
+</svg>

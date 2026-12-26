@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 230" role="img" aria-label="사전 교육에서 다루는 세 가지 기초 수학 주제">
+<defs><marker id="a00b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6b6b66"/></marker></defs>
+<rect x="20" y="30" width="200" height="160" rx="7" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="1.8"/><text x="120.0" y="114.0" font-size="11.5" text-anchor="middle" fill="#1d1d1b" font-weight="700"></text>
+<text x="120" y="54" font-size="13" text-anchor="middle" fill="#2f5d8a" font-weight="700">① 선형대수</text>
+<text x="34" y="82" font-size="10.5" text-anchor="start" fill="#1d1d1b">· 벡터: 기하학적 의미, 거리·내적</text>
+<text x="34" y="104" font-size="10.5" text-anchor="start" fill="#1d1d1b">· 행렬: 선형 변환, 역행렬</text>
+<text x="34" y="126" font-size="10.5" text-anchor="start" fill="#1d1d1b">· 고유값·고유벡터</text>
+<text x="34" y="148" font-size="10.5" text-anchor="start" fill="#1d1d1b">· 행렬 분해(고유값 분해)</text>
+<text x="34" y="170" font-size="10.5" text-anchor="start" fill="#1d1d1b">· 차원 축소: PCA</text>
+<rect x="250" y="30" width="200" height="160" rx="7" fill="#e8f3e2" stroke="#6aa84f" stroke-width="1.8"/><text x="350.0" y="114.0" font-size="11.5" text-anchor="middle" fill="#1d1d1b" font-weight="700"></text>
+<text x="350" y="54" font-size="13" text-anchor="middle" fill="#6aa84f" font-weight="700">② 최적화</text>
+<text x="264" y="82" font-size="10.5" text-anchor="start" fill="#1d1d1b">· 기계학습의 최적화 문제</text>
+<text x="264" y="104" font-size="10.5" text-anchor="start" fill="#1d1d1b">· 최소화(minimization) 문제 위주</text>
+<text x="264" y="126" font-size="10.5" text-anchor="start" fill="#1d1d1b">· 비용 함수 = 손실 함수</text>
+<text x="264" y="148" font-size="10.5" text-anchor="start" fill="#1d1d1b">· 목표: 비용 함수를 최소화하는</text>
+<text x="264" y="170" font-size="10.5" text-anchor="start" fill="#1d1d1b">   파라미터 최적값 찾기</text>
+<rect x="480" y="30" width="200" height="160" rx="7" fill="#efe9f8" stroke="#8e7cc3" stroke-width="1.8"/><text x="580.0" y="114.0" font-size="11.5" text-anchor="middle" fill="#1d1d1b" font-weight="700"></text>
+<text x="580" y="54" font-size="13" text-anchor="middle" fill="#8e7cc3" font-weight="700">③ 확률</text>
+<text x="494" y="82" font-size="10.5" text-anchor="start" fill="#1d1d1b">· 확률 기반 모형에서 중요</text>
+<text x="494" y="104" font-size="10.5" text-anchor="start" fill="#1d1d1b">· 나이브 베이즈</text>
+<text x="494" y="126" font-size="10.5" text-anchor="start" fill="#1d1d1b">· 로지스틱 회귀</text>
+<text x="494" y="148" font-size="10.5" text-anchor="start" fill="#1d1d1b">· 생성 모형, 베이지안 모형</text>
+<text x="494" y="170" font-size="10.5" text-anchor="start" fill="#1d1d1b">· (일반적으론 선형대수가 더 중요)</text>
+<text x="350" y="216" font-size="10.5" text-anchor="middle" fill="#6b6b66">사전 교육: 2시간 × 8회 = 16시간. 베이지안, 머신 비전 등 고급 주제는 다루지 않음</text>
+</svg>

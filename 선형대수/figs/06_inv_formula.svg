@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 152" role="img" aria-label="2×2 역행렬 공식과 검산">
+<text x="20" y="24" font-size="12" text-anchor="start" fill="#2f5d8a" font-weight="700">2 × 2 역행렬 공식</text>
+<rect x="20" y="40" width="30" height="26" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="35.0" y="57.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b">a</text>
+<rect x="50" y="40" width="30" height="26" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="65.0" y="57.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b">b</text>
+<rect x="20" y="66" width="30" height="26" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="35.0" y="83.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b">c</text>
+<rect x="50" y="66" width="30" height="26" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="65.0" y="83.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b">d</text>
+<text x="92" y="72" font-size="13" text-anchor="start" fill="#1d1d1b">⁻¹ =</text>
+<text x="128" y="72" font-size="12" text-anchor="start" fill="#1d1d1b">1 / (ad − bc) ×</text>
+<rect x="236" y="40" width="34" height="26" fill="#ffffff" stroke="#c0504d" stroke-width="0.8"/>
+<text x="253.0" y="57.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b">d</text>
+<rect x="270" y="40" width="34" height="26" fill="#ffffff" stroke="#c0504d" stroke-width="0.8"/>
+<text x="287.0" y="57.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b">−b</text>
+<rect x="236" y="66" width="34" height="26" fill="#ffffff" stroke="#c0504d" stroke-width="0.8"/>
+<text x="253.0" y="83.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b">−c</text>
+<rect x="270" y="66" width="34" height="26" fill="#ffffff" stroke="#c0504d" stroke-width="0.8"/>
+<text x="287.0" y="83.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b">a</text>
+<text x="20" y="120" font-size="10.5" text-anchor="start" fill="#1d1d1b">· a와 d는 자리를 바꾸고, b와 c는 그대로 두되 부호(−)를 붙인다</text>
+<text x="20" y="138" font-size="10.5" text-anchor="start" fill="#6b6b66">· ad − bc = 0 이면 역행렬이 없다</text>
+<text x="390" y="24" font-size="12" text-anchor="start" fill="#6aa84f" font-weight="700">확인: A · A⁻¹ = I</text>
+<rect x="390" y="40" width="30" height="26" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="405.0" y="57.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b">1</text>
+<rect x="420" y="40" width="30" height="26" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="435.0" y="57.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b">2</text>
+<rect x="390" y="66" width="30" height="26" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="405.0" y="83.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b">2</text>
+<rect x="420" y="66" width="30" height="26" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="435.0" y="83.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b">5</text>
+<text x="458" y="72" font-size="13" text-anchor="middle" fill="#1d1d1b">×</text>
+<rect x="470" y="40" width="32" height="26" fill="#ffffff" stroke="#c0504d" stroke-width="0.8"/>
+<text x="486.0" y="57.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b">5</text>
+<rect x="502" y="40" width="32" height="26" fill="#ffffff" stroke="#c0504d" stroke-width="0.8"/>
+<text x="518.0" y="57.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b">-2</text>
+<rect x="470" y="66" width="32" height="26" fill="#ffffff" stroke="#c0504d" stroke-width="0.8"/>
+<text x="486.0" y="83.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b">-2</text>
+<rect x="502" y="66" width="32" height="26" fill="#ffffff" stroke="#c0504d" stroke-width="0.8"/>
+<text x="518.0" y="83.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b">1</text>
+<text x="546" y="72" font-size="13" text-anchor="middle" fill="#1d1d1b">=</text>
+<rect x="560" y="40" width="30" height="26" fill="#ffffff" stroke="#6aa84f" stroke-width="0.8"/>
+<text x="575.0" y="57.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b">1</text>
+<rect x="590" y="40" width="30" height="26" fill="#ffffff" stroke="#6aa84f" stroke-width="0.8"/>
+<text x="605.0" y="57.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b">0</text>
+<rect x="560" y="66" width="30" height="26" fill="#ffffff" stroke="#6aa84f" stroke-width="0.8"/>
+<text x="575.0" y="83.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b">0</text>
+<rect x="590" y="66" width="30" height="26" fill="#ffffff" stroke="#6aa84f" stroke-width="0.8"/>
+<text x="605.0" y="83.0" font-size="10.5" text-anchor="middle" fill="#1d1d1b">1</text>
+<text x="390" y="120" font-size="10.5" text-anchor="start" fill="#1d1d1b">순서를 바꾼 A⁻¹ · A 도 I</text>
+<text x="390" y="138" font-size="10.5" text-anchor="start" fill="#6b6b66">np.linalg.inv(A),  np.dot(A_inv, y)</text>
+</svg>

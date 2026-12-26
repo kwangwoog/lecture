@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 285" role="img" aria-label="L1 노름(맨해튼 거리)과 L2 노름(유클리드 거리)">
+<defs><marker id="a04" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#1d1d1b"/></marker></defs>
+<line x1="60" y1="30" x2="60" y2="270" stroke="#e4e3de" stroke-width="1"/>
+<line x1="60" y1="30" x2="300" y2="30" stroke="#e4e3de" stroke-width="1"/>
+<line x1="100" y1="30" x2="100" y2="270" stroke="#e4e3de" stroke-width="1"/>
+<line x1="60" y1="70" x2="300" y2="70" stroke="#e4e3de" stroke-width="1"/>
+<line x1="140" y1="30" x2="140" y2="270" stroke="#e4e3de" stroke-width="1"/>
+<line x1="60" y1="110" x2="300" y2="110" stroke="#e4e3de" stroke-width="1"/>
+<line x1="180" y1="30" x2="180" y2="270" stroke="#e4e3de" stroke-width="1"/>
+<line x1="60" y1="150" x2="300" y2="150" stroke="#e4e3de" stroke-width="1"/>
+<line x1="220" y1="30" x2="220" y2="270" stroke="#e4e3de" stroke-width="1"/>
+<line x1="60" y1="190" x2="300" y2="190" stroke="#e4e3de" stroke-width="1"/>
+<line x1="260" y1="30" x2="260" y2="270" stroke="#e4e3de" stroke-width="1"/>
+<line x1="60" y1="230" x2="300" y2="230" stroke="#e4e3de" stroke-width="1"/>
+<line x1="300" y1="30" x2="300" y2="270" stroke="#e4e3de" stroke-width="1"/>
+<line x1="60" y1="270" x2="300" y2="270" stroke="#e4e3de" stroke-width="1"/>
+<rect x="65" y="35" width="30" height="30" fill="#f7f7f5" stroke="#e4e3de"/>
+<rect x="65" y="75" width="30" height="30" fill="#f7f7f5" stroke="#e4e3de"/>
+<rect x="65" y="115" width="30" height="30" fill="#f7f7f5" stroke="#e4e3de"/>
+<rect x="65" y="155" width="30" height="30" fill="#f7f7f5" stroke="#e4e3de"/>
+<rect x="65" y="195" width="30" height="30" fill="#f7f7f5" stroke="#e4e3de"/>
+<rect x="65" y="235" width="30" height="30" fill="#f7f7f5" stroke="#e4e3de"/>
+<rect x="105" y="35" width="30" height="30" fill="#f7f7f5" stroke="#e4e3de"/>
+<rect x="105" y="75" width="30" height="30" fill="#f7f7f5" stroke="#e4e3de"/>
+<rect x="105" y="115" width="30" height="30" fill="#f7f7f5" stroke="#e4e3de"/>
+<rect x="105" y="155" width="30" height="30" fill="#f7f7f5" stroke="#e4e3de"/>
+<rect x="105" y="195" width="30" height="30" fill="#f7f7f5" stroke="#e4e3de"/>
+<rect x="105" y="235" width="30" height="30" fill="#f7f7f5" stroke="#e4e3de"/>
+<rect x="145" y="35" width="30" height="30" fill="#f7f7f5" stroke="#e4e3de"/>
+<rect x="145" y="75" width="30" height="30" fill="#f7f7f5" stroke="#e4e3de"/>
+<rect x="145" y="115" width="30" height="30" fill="#f7f7f5" stroke="#e4e3de"/>
+<rect x="145" y="155" width="30" height="30" fill="#f7f7f5" stroke="#e4e3de"/>
+<rect x="145" y="195" width="30" height="30" fill="#f7f7f5" stroke="#e4e3de"/>
+<rect x="145" y="235" width="30" height="30" fill="#f7f7f5" stroke="#e4e3de"/>
+<rect x="185" y="35" width="30" height="30" fill="#f7f7f5" stroke="#e4e3de"/>
+<rect x="185" y="75" width="30" height="30" fill="#f7f7f5" stroke="#e4e3de"/>
+<rect x="185" y="115" width="30" height="30" fill="#f7f7f5" stroke="#e4e3de"/>
+<rect x="185" y="155" width="30" height="30" fill="#f7f7f5" stroke="#e4e3de"/>
+<rect x="185" y="195" width="30" height="30" fill="#f7f7f5" stroke="#e4e3de"/>
+<rect x="185" y="235" width="30" height="30" fill="#f7f7f5" stroke="#e4e3de"/>
+<rect x="225" y="35" width="30" height="30" fill="#f7f7f5" stroke="#e4e3de"/>
+<rect x="225" y="75" width="30" height="30" fill="#f7f7f5" stroke="#e4e3de"/>
+<rect x="225" y="115" width="30" height="30" fill="#f7f7f5" stroke="#e4e3de"/>
+<rect x="225" y="155" width="30" height="30" fill="#f7f7f5" stroke="#e4e3de"/>
+<rect x="225" y="195" width="30" height="30" fill="#f7f7f5" stroke="#e4e3de"/>
+<rect x="225" y="235" width="30" height="30" fill="#f7f7f5" stroke="#e4e3de"/>
+<rect x="265" y="35" width="30" height="30" fill="#f7f7f5" stroke="#e4e3de"/>
+<rect x="265" y="75" width="30" height="30" fill="#f7f7f5" stroke="#e4e3de"/>
+<rect x="265" y="115" width="30" height="30" fill="#f7f7f5" stroke="#e4e3de"/>
+<rect x="265" y="155" width="30" height="30" fill="#f7f7f5" stroke="#e4e3de"/>
+<rect x="265" y="195" width="30" height="30" fill="#f7f7f5" stroke="#e4e3de"/>
+<rect x="265" y="235" width="30" height="30" fill="#f7f7f5" stroke="#e4e3de"/>
+<polyline points="100,230 260,230 260,110" fill="none" stroke="#d9822b" stroke-width="3.5"/>
+<polyline points="100,230 100,150 180,150 180,110 260,110" fill="none" stroke="#8e7cc3" stroke-width="2.5" stroke-dasharray="6 4"/>
+<line x1="100" y1="230" x2="260" y2="110" stroke="#6aa84f" stroke-width="3"/>
+<circle cx="100" cy="230" r="6" fill="#2f5d8a" stroke="#2f5d8a" stroke-width="1.8"/>
+<circle cx="260" cy="110" r="6" fill="#c0504d" stroke="#c0504d" stroke-width="1.8"/>
+<text x="92" y="248" font-size="11" text-anchor="middle" fill="#2f5d8a" font-weight="700" stroke="#ffffff" stroke-width="4" paint-order="stroke">x = (1, 1)</text>
+<text x="268" y="100" font-size="11" text-anchor="start" fill="#c0504d" font-weight="700" stroke="#ffffff" stroke-width="4" paint-order="stroke">y = (5, 4)</text>
+<text x="350" y="40" font-size="12" text-anchor="start" fill="#1d1d1b" font-weight="700">도로(격자)를 따라가야 하는 맨해튼</text>
+<line x1="350" y1="64" x2="380" y2="64" stroke="#6aa84f" stroke-width="3"/>
+<text x="388" y="68" font-size="11" text-anchor="start" fill="#1d1d1b">L2 노름 = 유클리드 거리 (직선)</text>
+<text x="388" y="86" font-size="11" text-anchor="start" fill="#6b6b66">√(4² + 3²) = 5</text>
+<line x1="350" y1="108" x2="380" y2="108" stroke="#d9822b" stroke-width="3.5"/>
+<text x="388" y="112" font-size="11" text-anchor="start" fill="#1d1d1b">L1 노름 = 맨해튼(시티 블록) 거리</text>
+<text x="388" y="130" font-size="11" text-anchor="start" fill="#6b6b66">|5−1| + |4−1| = 4 + 3 = 7</text>
+<line x1="350" y1="152" x2="380" y2="152" stroke="#8e7cc3" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="388" y="156" font-size="11" text-anchor="start" fill="#1d1d1b">격자를 따라가는 다른 길도 길이는 7</text>
+<text x="350" y="196" font-size="11.5" text-anchor="start" fill="#2f5d8a" font-weight="700">Lp 노름:  ‖x − y‖ₚ = (Σ |xᵢ − yᵢ|ᵖ)^(1/p)</text>
+<text x="350" y="218" font-size="11" text-anchor="start" fill="#d9822b" font-weight="700">데이터 분석에서는 p = 1, 2만 사용</text>
+</svg>

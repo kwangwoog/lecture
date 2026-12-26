@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 312" role="img" aria-label="2차원 데이터의 주성분 축">
+<defs><marker id="a18a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6aa84f"/></marker></defs>
+<defs><marker id="a18b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#d9822b"/></marker></defs>
+<rect x="60" y="20" width="260" height="260" fill="#ffffff" stroke="#6b6b66"/>
+<line x1="60" y1="280.0" x2="320" y2="280.0" stroke="#e4e3de"/>
+<text x="54" y="284.0" font-size="10" text-anchor="end" fill="#6b6b66">0</text>
+<line x1="60" y1="150.0" x2="320" y2="150.0" stroke="#e4e3de"/>
+<text x="54" y="154.0" font-size="10" text-anchor="end" fill="#6b6b66">5</text>
+<line x1="60" y1="20.0" x2="320" y2="20.0" stroke="#e4e3de"/>
+<text x="54" y="24.0" font-size="10" text-anchor="end" fill="#6b6b66">10</text>
+<text x="60.0" y="295" font-size="10" text-anchor="middle" fill="#6b6b66">0</text>
+<text x="190.0" y="295" font-size="10" text-anchor="middle" fill="#6b6b66">5</text>
+<text x="320.0" y="295" font-size="10" text-anchor="middle" fill="#6b6b66">10</text>
+<text x="190.0" y="312" font-size="11" text-anchor="middle" fill="#1d1d1b">x₁</text>
+<text x="22" y="150.0" font-size="11" fill="#1d1d1b" text-anchor="middle" transform="rotate(-90 22 150.0)">x₂</text>
+<circle cx="186.93900755267515" cy="145.50577250134862" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="186.4521039335084" cy="172.2715198905226" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="179.04806318756232" cy="179.70112857384515" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="178.8274292893728" cy="128.0460852153274" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="173.41461300974166" cy="175.3989848247979" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="209.2262166748369" cy="128.6083078037255" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="204.65247774369544" cy="160.41345438275934" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="181.37105790428967" cy="140.59373612490742" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="131.7932520392723" cy="200.92415530017652" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="114.37886574181773" cy="231.6015635079543" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="106.15872732861033" cy="213.92956881283948" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="127.78141191034979" cy="187.53894642036906" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="199.296039226793" cy="147.6440932143515" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="77.69943732478967" cy="240.60243182117955" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="186.5446212694469" cy="149.90197213410357" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="123.29203832349391" cy="207.32418649974562" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="152.594527999987" cy="194.16241812439355" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="248.13886027042398" cy="127.23261593936635" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="179.24395292334768" cy="137.88200492920768" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="163.82117854570816" cy="170.8124129322689" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="194.51002857064813" cy="145.42493431718307" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="131.80456567768013" cy="189.0571907385106" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="269.8191309745557" cy="128.48465412744923" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="229.020855350791" cy="120.02548355419628" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="139.06105526767556" cy="141.2223831918487" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="238.23554375615916" cy="142.87102642847407" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="187.47137980434655" cy="138.9576135161325" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="174.0255571837827" cy="146.0124583677644" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="179.91783980817317" cy="142.23463319418607" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="264.4559907010505" cy="112.87728382661021" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="204.35467055422458" cy="150.24256438459628" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="208.35645653092513" cy="163.52387455182048" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="164.9046434633145" cy="171.93105907695804" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="220.15695093982154" cy="103.43922138405154" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="136.2807916615833" cy="205.27003620263218" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="241.11003305185255" cy="158.48014663546311" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="169.3135328970684" cy="166.64635060591706" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="241.70131126198777" cy="98.48110902861109" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="178.51584994333643" cy="166.2303435965675" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="162.37270791004664" cy="135.49491339470384" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="173.11482586794068" cy="168.5703266934714" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="207.78146964437835" cy="140.23257044047537" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="192.38599790676122" cy="173.0817587048316" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="194.09074070497985" cy="156.9911633895838" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="237.82184603793095" cy="102.00439887389737" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="181.89144859545726" cy="140.827514064986" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="163.09200031388508" cy="145.46493818824803" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="183.65701933582514" cy="141.47975684179548" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="125.89553087527604" cy="187.18386138141847" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="132.14534151523856" cy="235.73140496628898" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="185.12801090667568" cy="173.40608283170008" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="174.25355625182453" cy="111.15155698672896" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="157.54260099006433" cy="186.58975490519293" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="194.47769328186007" cy="135.9108680252337" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="183.88413160626274" cy="158.8577573109499" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="217.48688763122377" cy="119.20211550004313" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="142.39318622195555" cy="185.09390813594194" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="202.66124390621934" cy="164.56314373499202" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="211.13117604556956" cy="154.26595191558346" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="233.5345765029464" cy="115.23431387790407" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="200.35429861280812" cy="155.8813676365989" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="205.2971333904642" cy="183.67495383395215" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="133.19962300103253" cy="181.71044210696533" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="81.42710998252667" cy="207.21352534776196" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="100.28611975315701" cy="196.0050453849859" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="142.25185744084672" cy="166.12590947983745" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="212.1789439166869" cy="168.6156848485656" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="233.479373008228" cy="87.52342509287132" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="189.77611535908036" cy="156.24266415945678" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="192.6890578406416" cy="169.7831308292249" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="247.14212690815233" cy="122.05067786911277" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="195.8827412304406" cy="163.50639709013615" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="174.00332310800695" cy="189.58961576341832" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="250.50914159421222" cy="111.05457565254542" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="235.11964076258272" cy="118.11084022315251" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="160.8736748410005" cy="177.65279740027154" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="163.6670099694087" cy="168.26172208119556" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="175.54759587239406" cy="166.78337224720133" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="133.82893629075969" cy="207.25798373830457" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="274.5087531270841" cy="105.73985907000787" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="137.08853143635616" cy="179.5542597943255" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="271.1171304463689" cy="125.50682752588617" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="186.82765939553082" cy="166.26430208323842" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="99.81459052078091" cy="196.81983026086064" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="188.1557356221545" cy="149.70406595664173" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="150.00253878264036" cy="167.90208497169405" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="166.22273431286686" cy="169.8240580937986" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="150.76689740196022" cy="204.49080390162635" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="257.87072097938085" cy="113.74331132249321" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="204.01956947099248" cy="140.93415094870755" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="174.6325731705433" cy="172.04631448187098" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="222.67405636764616" cy="133.8283033017775" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="182.67205974667644" cy="154.63735828023522" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="238.02196590455839" cy="101.25499827923983" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="213.81009881122714" cy="145.84947350130582" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="115.33493937872699" cy="181.18428967075874" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="236.75222853654776" cy="120.39001008357258" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="207.23268141700345" cy="120.57136859424415" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="219.32715451930213" cy="108.99351747362175" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="152.83686752359415" cy="142.36208804133577" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="122.59465704083586" cy="178.05188189965168" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="204.0236434651827" cy="120.77038447685794" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="262.54560637955444" cy="66.22146526513382" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="153.97036347169723" cy="212.7472929380482" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="238.87154992053948" cy="138.33141717697848" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="180.65274768371583" cy="137.887869562899" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="135.00533652201534" cy="235.3874294181505" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="201.68623610515277" cy="140.83103936213493" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="178.08050703154424" cy="157.48994968896847" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="165.47961965771833" cy="200.79632148530754" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="192.33505973459125" cy="169.95449202602316" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="107.71501514492988" cy="196.38129532105455" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="182.87934830868727" cy="145.9536433214984" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="150.51562961036464" cy="192.2680681962186" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="152.44507776198813" cy="195.9957351115193" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="207.3294784723268" cy="155.26197491829242" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="203.136919832545" cy="133.25269942199859" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="299.4293762010713" cy="104.32184872195481" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="232.53728013197494" cy="122.20332806034955" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="204.47789060264736" cy="172.07568764190722" r="2.6" fill="#eaf0f6" stroke="#6b6b66" stroke-width="1.8"/>
+<line x1="184.94455595403736" y1="156.98062513569903" x2="312.12790583923834" y2="64.17804254845305" stroke="#6aa84f" stroke-width="3" marker-end="url(#a18a)"/>
+<line x1="184.94455595403736" y1="156.98062513569903" x2="213.38415874443606" y2="195.95630718513922" stroke="#d9822b" stroke-width="3" marker-end="url(#a18b)"/>
+<text x="316.12790583923834" y="58.17804254845305" font-size="11" text-anchor="start" fill="#6aa84f" font-weight="700" stroke="#ffffff" stroke-width="4" paint-order="stroke">PC1</text>
+<text x="207.38415874443606" y="191.95630718513922" font-size="11" text-anchor="end" fill="#d9822b" font-weight="700" stroke="#ffffff" stroke-width="4" paint-order="stroke">PC2</text>
+<text x="350" y="40" font-size="12.5" text-anchor="start" fill="#1d1d1b" font-weight="700">PCA = 특성 추출 (주성분 분석)</text>
+<text x="350" y="64" font-size="11" text-anchor="start" fill="#1d1d1b">정보 = 분산 (데이터가 흩어진 정도)</text>
+<text x="350" y="90" font-size="11" text-anchor="start" fill="#6aa84f" font-weight="700">PC1: 분산을 가장 많이 설명하는 축 (91%)</text>
+<text x="350" y="110" font-size="11" text-anchor="start" fill="#d9822b" font-weight="700">PC2: PC1과 수직, 나머지 분산 설명 (9%)</text>
+<text x="350" y="138" font-size="10.5" text-anchor="start" fill="#1d1d1b">· 주성분 수 = 원래 특성 수 (여기선 2개)</text>
+<text x="350" y="156" font-size="10.5" text-anchor="start" fill="#1d1d1b">· 주성분들은 서로 수직</text>
+<text x="350" y="174" font-size="10.5" text-anchor="start" fill="#1d1d1b">· 설명하는 분산 크기 순으로 정렬</text>
+<text x="350" y="204" font-size="11" text-anchor="start" fill="#2f5d8a" font-weight="700">PC1만 쓰면: 특성 2개 → 1개, 정보 91% 유지</text>
+</svg>

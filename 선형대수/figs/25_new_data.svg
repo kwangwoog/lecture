@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 240" role="img" aria-label="PCA로 만든 1차원 새 데이터">
+<rect x="20" y="20" width="78" height="19" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="59.0" y="33.5" font-size="9.5" text-anchor="middle" fill="#1d1d1b">관측치</text>
+<rect x="98" y="20" width="78" height="19" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="137.0" y="33.5" font-size="9.5" text-anchor="middle" fill="#1d1d1b">x₁ − x̄₁</text>
+<rect x="176" y="20" width="78" height="19" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="215.0" y="33.5" font-size="9.5" text-anchor="middle" fill="#1d1d1b">x₂ − x̄₂</text>
+<rect x="254" y="20" width="78" height="19" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="293.0" y="33.5" font-size="9.5" text-anchor="middle" fill="#1d1d1b">새 특성 (PC1)</text>
+<rect x="20" y="39" width="78" height="19" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="59.0" y="52.5" font-size="9.5" text-anchor="middle" fill="#1d1d1b">1</text>
+<rect x="98" y="39" width="78" height="19" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="137.0" y="52.5" font-size="9.5" text-anchor="middle" fill="#1d1d1b">0.69</text>
+<rect x="176" y="39" width="78" height="19" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="215.0" y="52.5" font-size="9.5" text-anchor="middle" fill="#1d1d1b">0.49</text>
+<rect x="254" y="39" width="78" height="19" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="293.0" y="52.5" font-size="9.5" text-anchor="middle" fill="#1d1d1b">-0.8280</text>
+<rect x="20" y="58" width="78" height="19" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="59.0" y="71.5" font-size="9.5" text-anchor="middle" fill="#1d1d1b">2</text>
+<rect x="98" y="58" width="78" height="19" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="137.0" y="71.5" font-size="9.5" text-anchor="middle" fill="#1d1d1b">-1.31</text>
+<rect x="176" y="58" width="78" height="19" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="215.0" y="71.5" font-size="9.5" text-anchor="middle" fill="#1d1d1b">-1.21</text>
+<rect x="254" y="58" width="78" height="19" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="293.0" y="71.5" font-size="9.5" text-anchor="middle" fill="#1d1d1b">1.7776</text>
+<rect x="20" y="77" width="78" height="19" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="59.0" y="90.5" font-size="9.5" text-anchor="middle" fill="#1d1d1b">3</text>
+<rect x="98" y="77" width="78" height="19" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="137.0" y="90.5" font-size="9.5" text-anchor="middle" fill="#1d1d1b">0.39</text>
+<rect x="176" y="77" width="78" height="19" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="215.0" y="90.5" font-size="9.5" text-anchor="middle" fill="#1d1d1b">0.99</text>
+<rect x="254" y="77" width="78" height="19" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="293.0" y="90.5" font-size="9.5" text-anchor="middle" fill="#1d1d1b">-0.9922</text>
+<rect x="20" y="96" width="78" height="19" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="59.0" y="109.5" font-size="9.5" text-anchor="middle" fill="#1d1d1b">4</text>
+<rect x="98" y="96" width="78" height="19" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="137.0" y="109.5" font-size="9.5" text-anchor="middle" fill="#1d1d1b">0.09</text>
+<rect x="176" y="96" width="78" height="19" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="215.0" y="109.5" font-size="9.5" text-anchor="middle" fill="#1d1d1b">0.29</text>
+<rect x="254" y="96" width="78" height="19" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="293.0" y="109.5" font-size="9.5" text-anchor="middle" fill="#1d1d1b">-0.2742</text>
+<rect x="20" y="115" width="78" height="19" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="59.0" y="128.5" font-size="9.5" text-anchor="middle" fill="#1d1d1b">5</text>
+<rect x="98" y="115" width="78" height="19" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="137.0" y="128.5" font-size="9.5" text-anchor="middle" fill="#1d1d1b">1.29</text>
+<rect x="176" y="115" width="78" height="19" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="215.0" y="128.5" font-size="9.5" text-anchor="middle" fill="#1d1d1b">1.09</text>
+<rect x="254" y="115" width="78" height="19" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="293.0" y="128.5" font-size="9.5" text-anchor="middle" fill="#1d1d1b">-1.6758</text>
+<rect x="20" y="134" width="78" height="19" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="59.0" y="147.5" font-size="9.5" text-anchor="middle" fill="#1d1d1b">6</text>
+<rect x="98" y="134" width="78" height="19" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="137.0" y="147.5" font-size="9.5" text-anchor="middle" fill="#1d1d1b">0.49</text>
+<rect x="176" y="134" width="78" height="19" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="215.0" y="147.5" font-size="9.5" text-anchor="middle" fill="#1d1d1b">0.79</text>
+<rect x="254" y="134" width="78" height="19" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="293.0" y="147.5" font-size="9.5" text-anchor="middle" fill="#1d1d1b">-0.9129</text>
+<rect x="20" y="153" width="78" height="19" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="59.0" y="166.5" font-size="9.5" text-anchor="middle" fill="#1d1d1b">7</text>
+<rect x="98" y="153" width="78" height="19" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="137.0" y="166.5" font-size="9.5" text-anchor="middle" fill="#1d1d1b">0.19</text>
+<rect x="176" y="153" width="78" height="19" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="215.0" y="166.5" font-size="9.5" text-anchor="middle" fill="#1d1d1b">-0.31</text>
+<rect x="254" y="153" width="78" height="19" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="293.0" y="166.5" font-size="9.5" text-anchor="middle" fill="#1d1d1b">0.0991</text>
+<rect x="20" y="172" width="78" height="19" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="59.0" y="185.5" font-size="9.5" text-anchor="middle" fill="#1d1d1b">8</text>
+<rect x="98" y="172" width="78" height="19" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="137.0" y="185.5" font-size="9.5" text-anchor="middle" fill="#1d1d1b">-0.81</text>
+<rect x="176" y="172" width="78" height="19" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="215.0" y="185.5" font-size="9.5" text-anchor="middle" fill="#1d1d1b">-0.81</text>
+<rect x="254" y="172" width="78" height="19" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="293.0" y="185.5" font-size="9.5" text-anchor="middle" fill="#1d1d1b">1.1446</text>
+<rect x="20" y="191" width="78" height="19" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="59.0" y="204.5" font-size="9.5" text-anchor="middle" fill="#1d1d1b">9</text>
+<rect x="98" y="191" width="78" height="19" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="137.0" y="204.5" font-size="9.5" text-anchor="middle" fill="#1d1d1b">-0.31</text>
+<rect x="176" y="191" width="78" height="19" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="215.0" y="204.5" font-size="9.5" text-anchor="middle" fill="#1d1d1b">-0.31</text>
+<rect x="254" y="191" width="78" height="19" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="293.0" y="204.5" font-size="9.5" text-anchor="middle" fill="#1d1d1b">0.4380</text>
+<rect x="20" y="210" width="78" height="19" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="59.0" y="223.5" font-size="9.5" text-anchor="middle" fill="#1d1d1b">10</text>
+<rect x="98" y="210" width="78" height="19" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="137.0" y="223.5" font-size="9.5" text-anchor="middle" fill="#1d1d1b">-0.71</text>
+<rect x="176" y="210" width="78" height="19" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="215.0" y="223.5" font-size="9.5" text-anchor="middle" fill="#1d1d1b">-1.01</text>
+<rect x="254" y="210" width="78" height="19" fill="#ffffff" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="293.0" y="223.5" font-size="9.5" text-anchor="middle" fill="#1d1d1b">1.2238</text>
+<text x="360" y="40" font-size="11.5" text-anchor="start" fill="#1d1d1b" font-weight="700">new_data = np.dot(centered, v₂)</text>
+<text x="360" y="62" font-size="10.5" text-anchor="start" fill="#1d1d1b">v₂ = (-0.678, -0.735)</text>
+<text x="360" y="84" font-size="10.5" text-anchor="start" fill="#6b6b66">(10 × 2) · (2,) → (10,)</text>
+<text x="360" y="112" font-size="10.5" text-anchor="start" fill="#1d1d1b">1번: 0.69×(−0.678) + 0.49×(−0.735)</text>
+<text x="360" y="130" font-size="10.5" text-anchor="start" fill="#c0504d" font-weight="700">      = -0.8280</text>
+<text x="360" y="162" font-size="11" text-anchor="start" fill="#6aa84f" font-weight="700">특성 2개 → 1개 (정보 96.3% 유지)</text>
+<text x="360" y="190" font-size="10.5" text-anchor="start" fill="#1d1d1b">sklearn: PCA(n_components=1)</text>
+<text x="360" y="208" font-size="10.5" text-anchor="start" fill="#1d1d1b">         .fit_transform(data)</text>
+<text x="360" y="226" font-size="10.5" text-anchor="start" fill="#6b6b66">→ 같은 값 (부호는 반대일 수 있음)</text>
+</svg>

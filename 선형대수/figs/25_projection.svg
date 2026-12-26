@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 262" role="img" aria-label="사영 벡터와 그 길이">
+<defs><marker id="a25a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#2f5d8a"/></marker></defs>
+<defs><marker id="a25b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#6aa84f"/></marker></defs>
+<defs><marker id="a25c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#c0504d"/></marker></defs>
+<line x1="90" y1="230" x2="306.9610219686283" y2="142.3420571406766" stroke="#6aa84f" stroke-width="1.6" marker-end="url(#a25b)"/>
+<line x1="90" y1="230" x2="246.0" y2="86.0" stroke="#2f5d8a" stroke-width="2.6" marker-end="url(#a25a)"/>
+<line x1="246.0" y1="86.0" x2="274.1" y2="155.6" stroke="#6b6b66" stroke-dasharray="4 3"/>
+<line x1="90" y1="230" x2="274.1239070994626" y2="155.6091127285811" stroke="#c0504d" stroke-width="4" marker-end="url(#a25c)"/>
+<polyline points="264.1,159.7 260.1,149.6 270.1,145.6" fill="none" stroke="#6b6b66"/>
+<text x="240.0" y="78.0" font-size="11" text-anchor="end" fill="#2f5d8a" font-weight="700" stroke="#ffffff" stroke-width="4" paint-order="stroke">x (관측치 벡터)</text>
+<text x="310.9610219686283" y="146.3420571406766" font-size="10.5" text-anchor="start" fill="#6aa84f" font-weight="700" stroke="#ffffff" stroke-width="4" paint-order="stroke">v (주성분, ‖v‖ = 1)</text>
+<text x="195.26814890470445" y="209.0850120007196" font-size="11" text-anchor="start" fill="#c0504d" font-weight="700" stroke="#ffffff" stroke-width="4" paint-order="stroke">x₁ (사영 벡터)</text>
+<text x="126" y="224" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="700">θ</text>
+<text x="440" y="40" font-size="12.5" text-anchor="start" fill="#1d1d1b" font-weight="700">x를 v 위로 사영(projection)</text>
+<text x="440" y="64" font-size="11" text-anchor="start" fill="#1d1d1b">‖x₁‖ = ‖x‖ cos θ  (직각삼각형)</text>
+<text x="440" y="84" font-size="11" text-anchor="start" fill="#1d1d1b">cos θ = (x · v) / (‖x‖ ‖v‖)</text>
+<text x="440" y="104" font-size="11" text-anchor="start" fill="#c0504d" font-weight="700">→ ‖x₁‖ = (x · v) / ‖v‖ = x · v</text>
+<text x="452" y="122" font-size="10" text-anchor="start" fill="#6b6b66">(고유벡터는 길이 1)</text>
+<text x="440" y="150" font-size="10.5" text-anchor="start" fill="#1d1d1b">x₁ = ‖x₁‖ · v / ‖v‖  (방향은 v와 같다)</text>
+<text x="440" y="180" font-size="11" text-anchor="start" fill="#2f5d8a" font-weight="700">관측치의 새 특성 값 = 사영 벡터의 길이</text>
+<text x="440" y="198" font-size="11" text-anchor="start" fill="#2f5d8a">= 관측치 벡터 · 주성분 고유벡터</text>
+</svg>

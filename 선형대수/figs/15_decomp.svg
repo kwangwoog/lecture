@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 256" role="img" aria-label="행렬 분해 방법 개관">
+<text x="20" y="22" font-size="12" text-anchor="start" fill="#1d1d1b" font-weight="700">행렬 분해: 하나의 행렬을 여러 행렬의 곱으로 표현 (A = BC …)</text>
+<text x="20" y="50" font-size="11.5" text-anchor="start" fill="#2f5d8a" font-weight="700">LU 분해</text>
+<text x="90" y="50" font-size="10" text-anchor="start" fill="#6b6b66">A = LU (정사각)</text>
+<rect x="20" y="62" width="16" height="16" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="0.8"/>
+<rect x="36" y="62" width="16" height="16" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="0.8"/>
+<rect x="52" y="62" width="16" height="16" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="0.8"/>
+<rect x="20" y="78" width="16" height="16" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="0.8"/>
+<rect x="36" y="78" width="16" height="16" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="0.8"/>
+<rect x="52" y="78" width="16" height="16" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="0.8"/>
+<rect x="20" y="94" width="16" height="16" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="0.8"/>
+<rect x="36" y="94" width="16" height="16" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="0.8"/>
+<rect x="52" y="94" width="16" height="16" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="77" y="90.0" font-size="12" text-anchor="middle" fill="#1d1d1b">=</text>
+<rect x="86" y="62" width="16" height="16" fill="#efe9f8" stroke="#8e7cc3" stroke-width="0.8"/>
+<rect x="102" y="62" width="16" height="16" fill="#ffffff" stroke="#8e7cc3" stroke-width="0.8"/>
+<text x="110.0" y="74.0" font-size="9" text-anchor="middle" fill="#6b6b66">0</text>
+<rect x="118" y="62" width="16" height="16" fill="#ffffff" stroke="#8e7cc3" stroke-width="0.8"/>
+<text x="126.0" y="74.0" font-size="9" text-anchor="middle" fill="#6b6b66">0</text>
+<rect x="86" y="78" width="16" height="16" fill="#efe9f8" stroke="#8e7cc3" stroke-width="0.8"/>
+<rect x="102" y="78" width="16" height="16" fill="#efe9f8" stroke="#8e7cc3" stroke-width="0.8"/>
+<rect x="118" y="78" width="16" height="16" fill="#ffffff" stroke="#8e7cc3" stroke-width="0.8"/>
+<text x="126.0" y="90.0" font-size="9" text-anchor="middle" fill="#6b6b66">0</text>
+<rect x="86" y="94" width="16" height="16" fill="#efe9f8" stroke="#8e7cc3" stroke-width="0.8"/>
+<rect x="102" y="94" width="16" height="16" fill="#efe9f8" stroke="#8e7cc3" stroke-width="0.8"/>
+<rect x="118" y="94" width="16" height="16" fill="#efe9f8" stroke="#8e7cc3" stroke-width="0.8"/>
+<text x="143" y="90.0" font-size="12" text-anchor="middle" fill="#1d1d1b">×</text>
+<rect x="152" y="62" width="16" height="16" fill="#e8f3e2" stroke="#6aa84f" stroke-width="0.8"/>
+<rect x="168" y="62" width="16" height="16" fill="#e8f3e2" stroke="#6aa84f" stroke-width="0.8"/>
+<rect x="184" y="62" width="16" height="16" fill="#e8f3e2" stroke="#6aa84f" stroke-width="0.8"/>
+<rect x="152" y="78" width="16" height="16" fill="#ffffff" stroke="#6aa84f" stroke-width="0.8"/>
+<text x="160.0" y="90.0" font-size="9" text-anchor="middle" fill="#6b6b66">0</text>
+<rect x="168" y="78" width="16" height="16" fill="#e8f3e2" stroke="#6aa84f" stroke-width="0.8"/>
+<rect x="184" y="78" width="16" height="16" fill="#e8f3e2" stroke="#6aa84f" stroke-width="0.8"/>
+<rect x="152" y="94" width="16" height="16" fill="#ffffff" stroke="#6aa84f" stroke-width="0.8"/>
+<text x="160.0" y="106.0" font-size="9" text-anchor="middle" fill="#6b6b66">0</text>
+<rect x="168" y="94" width="16" height="16" fill="#ffffff" stroke="#6aa84f" stroke-width="0.8"/>
+<text x="176.0" y="106.0" font-size="9" text-anchor="middle" fill="#6b6b66">0</text>
+<rect x="184" y="94" width="16" height="16" fill="#e8f3e2" stroke="#6aa84f" stroke-width="0.8"/>
+<text x="20" y="128" font-size="10" text-anchor="start" fill="#1d1d1b">L: 아래 삼각, U: 위 삼각</text>
+<text x="250" y="50" font-size="11.5" text-anchor="start" fill="#2f5d8a" font-weight="700">QR 분해</text>
+<text x="320" y="50" font-size="10" text-anchor="start" fill="#6b6b66">A = QR (사각 가능)</text>
+<rect x="250" y="62" width="16" height="16" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="0.8"/>
+<rect x="266" y="62" width="16" height="16" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="0.8"/>
+<rect x="282" y="62" width="16" height="16" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="0.8"/>
+<rect x="250" y="78" width="16" height="16" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="0.8"/>
+<rect x="266" y="78" width="16" height="16" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="0.8"/>
+<rect x="282" y="78" width="16" height="16" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="0.8"/>
+<rect x="250" y="94" width="16" height="16" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="0.8"/>
+<rect x="266" y="94" width="16" height="16" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="0.8"/>
+<rect x="282" y="94" width="16" height="16" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="307" y="90.0" font-size="12" text-anchor="middle" fill="#1d1d1b">=</text>
+<rect x="316" y="62" width="16" height="16" fill="#f6e7c8" stroke="#d9822b" stroke-width="0.8"/>
+<rect x="332" y="62" width="16" height="16" fill="#f6e7c8" stroke="#d9822b" stroke-width="0.8"/>
+<rect x="348" y="62" width="16" height="16" fill="#f6e7c8" stroke="#d9822b" stroke-width="0.8"/>
+<rect x="316" y="78" width="16" height="16" fill="#f6e7c8" stroke="#d9822b" stroke-width="0.8"/>
+<rect x="332" y="78" width="16" height="16" fill="#f6e7c8" stroke="#d9822b" stroke-width="0.8"/>
+<rect x="348" y="78" width="16" height="16" fill="#f6e7c8" stroke="#d9822b" stroke-width="0.8"/>
+<rect x="316" y="94" width="16" height="16" fill="#f6e7c8" stroke="#d9822b" stroke-width="0.8"/>
+<rect x="332" y="94" width="16" height="16" fill="#f6e7c8" stroke="#d9822b" stroke-width="0.8"/>
+<rect x="348" y="94" width="16" height="16" fill="#f6e7c8" stroke="#d9822b" stroke-width="0.8"/>
+<line x1="324.0" y1="64" x2="324.0" y2="108" stroke="#d9822b" stroke-width="2"/>
+<line x1="340.0" y1="64" x2="340.0" y2="108" stroke="#d9822b" stroke-width="2"/>
+<line x1="356.0" y1="64" x2="356.0" y2="108" stroke="#d9822b" stroke-width="2"/>
+<text x="373" y="90.0" font-size="12" text-anchor="middle" fill="#1d1d1b">×</text>
+<rect x="382" y="62" width="16" height="16" fill="#e8f3e2" stroke="#6aa84f" stroke-width="0.8"/>
+<rect x="398" y="62" width="16" height="16" fill="#e8f3e2" stroke="#6aa84f" stroke-width="0.8"/>
+<rect x="414" y="62" width="16" height="16" fill="#e8f3e2" stroke="#6aa84f" stroke-width="0.8"/>
+<rect x="382" y="78" width="16" height="16" fill="#ffffff" stroke="#6aa84f" stroke-width="0.8"/>
+<text x="390.0" y="90.0" font-size="9" text-anchor="middle" fill="#6b6b66">0</text>
+<rect x="398" y="78" width="16" height="16" fill="#e8f3e2" stroke="#6aa84f" stroke-width="0.8"/>
+<rect x="414" y="78" width="16" height="16" fill="#e8f3e2" stroke="#6aa84f" stroke-width="0.8"/>
+<rect x="382" y="94" width="16" height="16" fill="#ffffff" stroke="#6aa84f" stroke-width="0.8"/>
+<text x="390.0" y="106.0" font-size="9" text-anchor="middle" fill="#6b6b66">0</text>
+<rect x="398" y="94" width="16" height="16" fill="#ffffff" stroke="#6aa84f" stroke-width="0.8"/>
+<text x="406.0" y="106.0" font-size="9" text-anchor="middle" fill="#6b6b66">0</text>
+<rect x="414" y="94" width="16" height="16" fill="#e8f3e2" stroke="#6aa84f" stroke-width="0.8"/>
+<text x="250" y="128" font-size="10" text-anchor="start" fill="#1d1d1b">Q: 열끼리 수직(직교), R: 위 삼각</text>
+<text x="480" y="50" font-size="11.5" text-anchor="start" fill="#2f5d8a" font-weight="700">NMF</text>
+<text x="550" y="50" font-size="10" text-anchor="start" fill="#6b6b66">A = BC (원소 ≥ 0)</text>
+<rect x="480" y="62" width="16" height="16" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="0.8"/>
+<rect x="496" y="62" width="16" height="16" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="0.8"/>
+<rect x="512" y="62" width="16" height="16" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="0.8"/>
+<rect x="480" y="78" width="16" height="16" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="0.8"/>
+<rect x="496" y="78" width="16" height="16" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="0.8"/>
+<rect x="512" y="78" width="16" height="16" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="0.8"/>
+<rect x="480" y="94" width="16" height="16" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="0.8"/>
+<rect x="496" y="94" width="16" height="16" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="0.8"/>
+<rect x="512" y="94" width="16" height="16" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="0.8"/>
+<text x="537" y="90.0" font-size="12" text-anchor="middle" fill="#1d1d1b">=</text>
+<rect x="546" y="62" width="16" height="16" fill="#f8dcdc" stroke="#c0504d" stroke-width="0.8"/>
+<rect x="562" y="62" width="16" height="16" fill="#f8dcdc" stroke="#c0504d" stroke-width="0.8"/>
+<rect x="578" y="62" width="16" height="16" fill="#f8dcdc" stroke="#c0504d" stroke-width="0.8"/>
+<rect x="546" y="78" width="16" height="16" fill="#f8dcdc" stroke="#c0504d" stroke-width="0.8"/>
+<rect x="562" y="78" width="16" height="16" fill="#f8dcdc" stroke="#c0504d" stroke-width="0.8"/>
+<rect x="578" y="78" width="16" height="16" fill="#f8dcdc" stroke="#c0504d" stroke-width="0.8"/>
+<rect x="546" y="94" width="16" height="16" fill="#f8dcdc" stroke="#c0504d" stroke-width="0.8"/>
+<rect x="562" y="94" width="16" height="16" fill="#f8dcdc" stroke="#c0504d" stroke-width="0.8"/>
+<rect x="578" y="94" width="16" height="16" fill="#f8dcdc" stroke="#c0504d" stroke-width="0.8"/>
+<text x="603" y="90.0" font-size="12" text-anchor="middle" fill="#1d1d1b">×</text>
+<rect x="612" y="62" width="16" height="16" fill="#f8dcdc" stroke="#c0504d" stroke-width="0.8"/>
+<rect x="628" y="62" width="16" height="16" fill="#f8dcdc" stroke="#c0504d" stroke-width="0.8"/>
+<rect x="644" y="62" width="16" height="16" fill="#f8dcdc" stroke="#c0504d" stroke-width="0.8"/>
+<rect x="612" y="78" width="16" height="16" fill="#f8dcdc" stroke="#c0504d" stroke-width="0.8"/>
+<rect x="628" y="78" width="16" height="16" fill="#f8dcdc" stroke="#c0504d" stroke-width="0.8"/>
+<rect x="644" y="78" width="16" height="16" fill="#f8dcdc" stroke="#c0504d" stroke-width="0.8"/>
+<rect x="612" y="94" width="16" height="16" fill="#f8dcdc" stroke="#c0504d" stroke-width="0.8"/>
+<rect x="628" y="94" width="16" height="16" fill="#f8dcdc" stroke="#c0504d" stroke-width="0.8"/>
+<rect x="644" y="94" width="16" height="16" fill="#f8dcdc" stroke="#c0504d" stroke-width="0.8"/>
+<text x="480" y="128" font-size="10" text-anchor="start" fill="#1d1d1b">세 행렬 모두 음수 원소 없음</text>
+<line x1="20" y1="146" x2="680" y2="146" stroke="#e4e3de"/>
+<text x="20" y="168" font-size="11.5" text-anchor="start" fill="#d9822b" font-weight="700">★ 데이터 분석에서 꼭 알아야 할 두 가지</text>
+<rect x="20" y="178" width="320" height="44" rx="7" fill="#e8f3e2" stroke="#6aa84f" stroke-width="1.8"/><text x="180.0" y="197.0" font-size="11.5" text-anchor="middle" fill="#1d1d1b" font-weight="700">고유값 분해 (eigendecomposition)</text><text x="180.0" y="213.0" font-size="10" text-anchor="middle" fill="#6b6b66">A = VΛV⁻¹ (정사각, 16강)</text>
+<rect x="360" y="178" width="320" height="44" rx="7" fill="#efe9f8" stroke="#8e7cc3" stroke-width="1.8"/><text x="520.0" y="197.0" font-size="11.5" text-anchor="middle" fill="#1d1d1b" font-weight="700">특이값 분해 (SVD)</text><text x="520.0" y="213.0" font-size="10" text-anchor="middle" fill="#6b6b66">A = UΣVᵀ (사각 가능)</text>
+<text x="350" y="244" font-size="10.5" text-anchor="middle" fill="#6b6b66">활용: 계산 단순화(Aⁿ) · 추천 시스템 · 토픽 모델링(LSA) · 군집화 …</text>
+</svg>
