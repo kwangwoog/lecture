@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 256" role="img" aria-label="결정계수 R²의 의미 (예시 데이터)">
+<rect x="50" y="20" width="300" height="200" fill="#ffffff" stroke="#6b6b66"/>
+<text x="200.0" y="252" font-size="11" text-anchor="middle" fill="#1d1d1b">x</text>
+<text x="12" y="120.0" font-size="11" fill="#1d1d1b" text-anchor="middle" transform="rotate(-90 12 120.0)">y</text>
+<polyline points="50.0,187.6 350.0,41.1" fill="none" stroke="#6aa84f" stroke-width="2.2"/>
+<polyline points="50.0,114.3 350.0,114.3" fill="none" stroke="#6b6b66" stroke-width="2.2" stroke-dasharray="5 4"/>
+<line x1="285.0" y1="74.5" x2="285.0" y2="114.3" stroke="#2f5d8a" stroke-width="2.5"/>
+<line x1="295.0" y1="70.4" x2="295.0" y2="114.3" stroke="#6aa84f" stroke-width="2.5"/>
+<circle cx="80.0" cy="181.53836687715852" r="3.6" fill="#ffffff" stroke="#2f5d8a" stroke-width="1.8"/>
+<circle cx="110.0" cy="139.47171586046744" r="3.6" fill="#ffffff" stroke="#2f5d8a" stroke-width="1.8"/>
+<circle cx="140.0" cy="126.61668953939247" r="3.6" fill="#ffffff" stroke="#2f5d8a" stroke-width="1.8"/>
+<circle cx="170.0" cy="145.76169709130892" r="3.6" fill="#ffffff" stroke="#2f5d8a" stroke-width="1.8"/>
+<circle cx="200.0" cy="125.95939022212895" r="3.6" fill="#ffffff" stroke="#2f5d8a" stroke-width="1.8"/>
+<circle cx="230.0" cy="114.99212830511297" r="3.6" fill="#ffffff" stroke="#2f5d8a" stroke-width="1.8"/>
+<circle cx="260.0" cy="77.49436173744968" r="3.6" fill="#ffffff" stroke="#2f5d8a" stroke-width="1.8"/>
+<circle cx="290.0" cy="74.45462211424567" r="3.6" fill="#ffffff" stroke="#2f5d8a" stroke-width="1.8"/>
+<circle cx="320.0" cy="42.84006545264688" r="3.6" fill="#ffffff" stroke="#2f5d8a" stroke-width="1.8"/>
+<text x="59.0" y="108.34767079999018" font-size="10" text-anchor="start" fill="#6b6b66" stroke="#ffffff" stroke-width="4" paint-order="stroke">ȳ (평균)</text>
+<text x="281.0" y="94.40114645711793" font-size="10" text-anchor="end" fill="#2f5d8a" font-weight="700" stroke="#ffffff" stroke-width="4" paint-order="stroke">yᵢ − ȳ</text>
+<text x="299.0" y="104.37620301682034" font-size="10" text-anchor="start" fill="#6aa84f" font-weight="700" stroke="#ffffff" stroke-width="4" paint-order="stroke">ŷᵢ − ȳ</text>
+<text x="380" y="44" font-size="12.5" text-anchor="start" fill="#1d1d1b" font-weight="700">R² = ESS / TSS   (0 ≤ R² ≤ 1)</text>
+<text x="380" y="72" font-size="11.5" text-anchor="start" fill="#2f5d8a" font-weight="700">TSS = Σ (yᵢ − ȳ)²</text>
+<text x="380" y="90" font-size="10.5" text-anchor="start" fill="#6b6b66">종속변수 전체의 흩어진 정도</text>
+<text x="380" y="116" font-size="11.5" text-anchor="start" fill="#6aa84f" font-weight="700">ESS = Σ (ŷᵢ − ȳ)²</text>
+<text x="380" y="134" font-size="10.5" text-anchor="start" fill="#6b6b66">그중 모형이 설명하는 정도</text>
+<text x="380" y="164" font-size="11" text-anchor="start" fill="#1d1d1b">R² = 0.72 → 평가 데이터 종속변수의</text>
+<text x="380" y="182" font-size="11" text-anchor="start" fill="#1d1d1b">흩어진 정도의 약 72%를 모형이 설명</text>
+<text x="380" y="208" font-size="11" text-anchor="start" fill="#d9822b" font-weight="700">여러 모형 비교: R² 최대 / MSE 최소 선택</text>
+</svg>

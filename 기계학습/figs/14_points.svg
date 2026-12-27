@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 250" role="img" aria-label="DBSCAN의 데이터 포인트 종류">
+<rect x="30" y="20" width="320" height="210" fill="#ffffff" stroke="#6b6b66"/>
+<circle cx="145.2" cy="130.8" r="58.3" fill="#2f5d8a" fill-opacity="0.07" stroke="#2f5d8a" stroke-dasharray="3 3"/>
+<circle cx="190.0" cy="101.7" r="58.3" fill="#2f5d8a" fill-opacity="0.07" stroke="#2f5d8a" stroke-dasharray="3 3"/>
+<line x1="94.0" y1="148.3" x2="145.2" y2="130.8" stroke="#6aa84f" stroke-width="2"/>
+<line x1="145.2" y1="130.8" x2="190.0" y2="101.7" stroke="#6aa84f" stroke-width="2"/>
+<line x1="190.0" y1="101.7" x2="241.2" y2="78.3" stroke="#6aa84f" stroke-width="2"/>
+<circle cx="94.0" cy="148.33333333333334" r="6" fill="#f6e7c8" stroke="#d9822b" stroke-width="1.8"/>
+<text x="96.0" y="168.33333333333334" font-size="10.5" text-anchor="middle" fill="#1d1d1b" font-weight="700" stroke="#ffffff" stroke-width="4" paint-order="stroke">p1</text>
+<circle cx="145.2" cy="130.83333333333334" r="6" fill="#c0504d" stroke="#c0504d" stroke-width="1.8"/>
+<text x="147.2" y="150.83333333333334" font-size="10.5" text-anchor="middle" fill="#1d1d1b" font-weight="700" stroke="#ffffff" stroke-width="4" paint-order="stroke">p2</text>
+<circle cx="190.0" cy="101.66666666666666" r="6" fill="#c0504d" stroke="#c0504d" stroke-width="1.8"/>
+<text x="192.0" y="121.66666666666666" font-size="10.5" text-anchor="middle" fill="#1d1d1b" font-weight="700" stroke="#ffffff" stroke-width="4" paint-order="stroke">p3</text>
+<circle cx="241.2" cy="78.33333333333334" r="6" fill="#f6e7c8" stroke="#d9822b" stroke-width="1.8"/>
+<text x="243.2" y="98.33333333333334" font-size="10.5" text-anchor="middle" fill="#1d1d1b" font-weight="700" stroke="#ffffff" stroke-width="4" paint-order="stroke">q1</text>
+<circle cx="62.0" cy="43.333333333333314" r="6" fill="#6b6b66" stroke="#6b6b66" stroke-width="1.8"/>
+<circle cx="311.6" cy="183.33333333333331" r="6" fill="#6b6b66" stroke="#6b6b66" stroke-width="1.8"/>
+<text x="72.0" y="47.333333333333314" font-size="10" text-anchor="start" fill="#6b6b66" stroke="#ffffff" stroke-width="4" paint-order="stroke">이상치</text>
+<text x="380" y="36" font-size="11" text-anchor="start" fill="#1d1d1b" font-weight="700">ε = 반경 (사용자 지정), MinPts = 3 (자기 자신 포함)</text>
+<circle cx="388" cy="62" r="6" fill="#c0504d" stroke="#c0504d" stroke-width="1.8"/>
+<text x="402" y="66" font-size="11" text-anchor="start" fill="#1d1d1b">코어 포인트: ε 반경 안에 MinPts개 이상</text>
+<text x="402" y="84" font-size="10.5" text-anchor="start" fill="#6b6b66">→ 코어 포인트만 다른 점으로 연결을 만들 수 있다</text>
+<circle cx="388" cy="110" r="6" fill="#f6e7c8" stroke="#d9822b" stroke-width="1.8"/>
+<text x="402" y="114" font-size="11" text-anchor="start" fill="#1d1d1b">도달 가능한 점(p1, q1): 코어는 아니지만 코어에서 도달</text>
+<text x="402" y="132" font-size="10.5" text-anchor="start" fill="#6b6b66">q1은 p3에서 직접, p2에서는 p3를 거쳐 간접적으로 도달 가능</text>
+<circle cx="388" cy="158" r="6" fill="#6b6b66" stroke="#6b6b66" stroke-width="1.8"/>
+<text x="402" y="162" font-size="11" text-anchor="start" fill="#1d1d1b">이상치(노이즈): 어떤 코어에서도 도달 불가</text>
+<text x="380" y="196" font-size="11" text-anchor="start" fill="#6aa84f" font-weight="700">직·간접으로 연결된 점들 = 하나의 군집 (p1, p2, p3, q1)</text>
+</svg>

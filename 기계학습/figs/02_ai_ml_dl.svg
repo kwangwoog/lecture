@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 262" role="img" aria-label="인공지능, 기계학습, 딥러닝의 관계">
+<ellipse cx="200" cy="130" rx="185" ry="115" fill="#eaf0f6" stroke="#2f5d8a" stroke-width="1.8"/>
+<ellipse cx="235" cy="150" rx="135" ry="80" fill="#e8f3e2" stroke="#6aa84f" stroke-width="1.8"/>
+<ellipse cx="285" cy="165" rx="70" ry="44" fill="#f6e7c8" stroke="#d9822b" stroke-width="1.8"/>
+<text x="95" y="50" font-size="13" text-anchor="start" fill="#2f5d8a" font-weight="700">인공지능 (AI)</text>
+<text x="125" y="112" font-size="12.5" text-anchor="start" fill="#6aa84f" font-weight="700">기계학습</text>
+<text x="130" y="130" font-size="10.5" text-anchor="start" fill="#6b6b66">(전통적 기계학습)</text>
+<text x="285" y="170" font-size="12.5" text-anchor="middle" fill="#d9822b" font-weight="700">딥러닝</text>
+<text x="410" y="52" font-size="11" text-anchor="start" fill="#1d1d1b">AI = 사람의 지능이 필요한 태스크를</text>
+<text x="410" y="78" font-size="11" text-anchor="start" fill="#1d1d1b">스스로 해결하는 똑똑한 컴퓨터</text>
+<text x="410" y="118" font-size="11" text-anchor="start" fill="#6aa84f" font-weight="700">기계학습 = AI 구현에 가장 많이 쓰이는 방법</text>
+<text x="410" y="144" font-size="11" text-anchor="start" fill="#d9822b" font-weight="700">딥러닝 = 기계학습의 한 종류</text>
+<text x="410" y="170" font-size="11" text-anchor="start" fill="#6b6b66">  기계학습의 작동 원리가 그대로 적용</text>
+<text x="410" y="210" font-size="11" text-anchor="start" fill="#1d1d1b">전통적 기계학습 → 정형 데이터(표)</text>
+<text x="410" y="236" font-size="11" text-anchor="start" fill="#1d1d1b">딥러닝 → 비정형 데이터(텍스트·이미지·오디오)</text>
+</svg>
